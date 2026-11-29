@@ -1,5 +1,5 @@
 import RandomSandpile.Proofs.HessianAdapterDefs
-import LatticeProb.Analysis.HessianLpReduction
+import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianLpReduction
 import Mathlib.Analysis.InnerProductSpace.Laplacian
 
 /-!

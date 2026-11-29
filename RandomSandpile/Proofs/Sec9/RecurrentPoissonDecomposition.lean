@@ -1,4 +1,4 @@
-import LatticeProb.Walk.Harmonic
+import LatticeProb.Walk.SimpleRandomWalkKernels.Harmonic
 
 /-! # Finite-volume Poisson decomposition -/
 

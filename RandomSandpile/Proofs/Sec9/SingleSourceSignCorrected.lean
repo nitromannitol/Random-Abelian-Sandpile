@@ -5,7 +5,7 @@ import RandomSandpile.Proofs.Alexandrov
 import RandomSandpile.Proofs.PegdenSmart
 import RandomSandpile.Proofs.PegdenSmartProp24
 import RandomSandpile.Proofs.ViscosityWeakLaplace
-import LatticeProb.External.FeyLevinePeresRadiusProved
+import LatticeProb.Sandpile.FeyLevinePeresRadiusProved
 
 /-!
 # The single-source theorem with the original operator in dimension two

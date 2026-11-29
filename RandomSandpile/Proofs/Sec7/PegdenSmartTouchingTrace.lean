@@ -1,5 +1,5 @@
 import RandomSandpile.Proofs.PegdenSmartProp24
-import LatticeProb.Analysis.PegdenSmartProp24Printed
+import LatticeProb.Analysis.HessianAndViscosityEstimates.PegdenSmartProp24Printed
 import RandomSandpile.Proofs.BilinearMatrix
 
 /-!

@@ -1,8 +1,8 @@
 import RandomSandpile.Draft.Section7
-import LatticeProb.Walk.SRWGreenGrad
-import LatticeProb.Walk.Ball
+import LatticeProb.Walk.SimpleRandomWalkKernels.SRWGreenGrad
+import LatticeProb.Walk.GreenAndPotential.Ball
 import LatticeProb.Walk.GreenTwoSided.PointwiseBounds
-import LatticeProb.ParticleHoleLemmas
+import LatticeProb.Parking.ParticleHoleLemmas
 
 /-!
 # Step of Lemma 7.2: discrete gradient estimate from a bounded Laplacian

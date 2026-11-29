@@ -1,4 +1,4 @@
-import LatticeProb.External.PotentialKernelAsymptoticsProved
+import LatticeProb.Walk.GreenAndPotential.PotentialKernelAsymptoticsProved
 import RandomSandpile.Proofs.Sec9.SingleSourceCompactnessSteps
 import RandomSandpile.Proofs.Sec7.CompactnessGradient
 import RandomSandpile.Steps.Sec5.ABP

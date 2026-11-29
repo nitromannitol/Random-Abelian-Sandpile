@@ -251,7 +251,7 @@ the modules of them that the library uses. They are public repositories, pinned 
 [`lake-manifest.json`](lake-manifest.json):
 
 - Lattice-Probability: `https://github.com/nitromannitol/Lattice-Probability` at
-  `6c5bebe06b65795cd9daed01d9b2d84795be8ac7`;
+  `4813e841be22ce80bb1ad2d24ba606a63eb98b8a`;
 - EllipticRegularityLean: `https://github.com/scottnarmstrong/EllipticRegularityLean` at
   `1e29da02bcc6e3c2359a5b8e0559e76d02ec4002`.
 

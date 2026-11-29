@@ -1,5 +1,5 @@
 import RandomSandpile.Draft.Section7
-import LatticeProb.Walk.SRWPos
+import LatticeProb.Walk.SimpleRandomWalkKernels.SRWPos
 
 /-!
 # Steps of Lemma 7.2 (compactness of the rescaled free odometers)

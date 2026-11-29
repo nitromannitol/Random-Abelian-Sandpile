@@ -10,7 +10,7 @@ import RandomSandpile.Proofs.Sec9.RecurrentViscositySuper
 import RandomSandpile.Proofs.Sec9.RecurrentIdentificationFinal
 import RandomSandpile.Proofs.Sec9.RecurrentZeroComparison
 import RandomSandpile.Proofs.ViscosityWeakLaplace
-import LatticeProb.External.FeyLevinePeresRadiusProved
+import LatticeProb.Sandpile.FeyLevinePeresRadiusProved
 import RandomSandpile.Proofs.Sec9.SingleSourceSignCorrected
 import RandomSandpile.Proofs.Sec9.RecurrentElliptic
 import RandomSandpile.Proofs.Sec9.RecurrentOperatorShift

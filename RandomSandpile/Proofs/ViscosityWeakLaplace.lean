@@ -1,8 +1,8 @@
 import RandomSandpile.Proofs.PegdenSmart
-import LatticeProb.Analysis.ViscositySubharmonic
-import LatticeProb.Analysis.ViscositySubMean
-import LatticeProb.Analysis.SubMeanValueDistribution
-import LatticeProb.Analysis.BoundedLaplacianDensity
+import LatticeProb.Analysis.HessianAndViscosityEstimates.ViscositySubharmonic
+import LatticeProb.Analysis.HessianAndViscosityEstimates.ViscositySubMean
+import LatticeProb.Analysis.HessianAndViscosityEstimates.SubMeanValueDistribution
+import LatticeProb.Analysis.HessianAndViscosityEstimates.BoundedLaplacianDensity
 import Mathlib.Analysis.Calculus.BumpFunction.Normed
 
 /-!

@@ -1,4 +1,4 @@
-import LatticeProb.Analysis.HessianLpReduction
+import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianLpReduction
 import RandomSandpile.Proofs.HessianAdapterDefs
 
 /-!

@@ -1,5 +1,5 @@
 import RandomSandpile.Proofs.Sec9.RecurrentPoissonDecomposition
-import LatticeProb.Walk.ExitBox
+import LatticeProb.Walk.SimpleRandomWalkKernels.ExitBox
 
 /-! # Boundary control for lattice Poisson equations -/
 

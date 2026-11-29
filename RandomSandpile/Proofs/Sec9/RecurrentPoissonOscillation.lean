@@ -1,6 +1,6 @@
 import RandomSandpile.Proofs.Sec9.RecurrentPoissonDecomposition
 import RandomSandpile.Proofs.Sec9.RecurrentHarmonicOscillation
-import LatticeProb.Walk.ExitBox
+import LatticeProb.Walk.SimpleRandomWalkKernels.ExitBox
 
 /-! # Oscillation estimate for bounded discrete Laplacians -/
 

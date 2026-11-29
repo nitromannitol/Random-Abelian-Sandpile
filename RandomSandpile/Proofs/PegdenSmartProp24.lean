@@ -1,6 +1,6 @@
 import RandomSandpile.Proofs.PegdenSmart
 import RandomSandpile.Proofs.HessianLpAdapter
-import LatticeProb.Analysis.PegdenSmartProp24Peano
+import LatticeProb.Analysis.HessianAndViscosityEstimates.PegdenSmartProp24Peano
 
 /-! # Peano differentiability of weak Poisson solutions
 

@@ -1,9 +1,9 @@
-import LatticeProb.Analysis.HessianLpReduction
-import LatticeProb.Analysis.HessianLpCover
-import LatticeProb.Analysis.HessianLpScale
-import LatticeProb.Analysis.HessianLpL2
-import LatticeProb.Analysis.HessianLpEnergy
-import LatticeProb.Analysis.HessianLpIdentity
+import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianLpReduction
+import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianLpCover
+import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianLpScale
+import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianLpL2
+import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianLpEnergy
+import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianLpIdentity
 import RandomSandpile.Proofs.HessianAdapterL6
 import RandomSandpile.Proofs.HessianAdapterL7
 import RandomSandpile.Proofs.HessianAdapterL8

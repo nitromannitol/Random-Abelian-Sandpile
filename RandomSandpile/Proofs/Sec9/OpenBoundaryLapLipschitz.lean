@@ -1,6 +1,6 @@
 import RandomSandpile.Proofs.Sec7.CompactnessGradient
 import RandomSandpile.Steps.Sec9.OpenBoundary
-import LatticeProb.Walk.Shells
+import LatticeProb.Walk.GreenAndPotential.Shells
 
 /-!
 # Theorem 9.1: interior Lipschitz estimate (`LapLipschitzInteriorStmt`)
