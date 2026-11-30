@@ -148,8 +148,10 @@ Further forms of these results are proved as well:
 Propositions 3.1, 3.2, 3.4, 5.1, 5.2, 5.3 and 8.1 and Lemmas 7.1 and 7.6 are quoted in the paper
 from other works. The proofs also use Alexandrov's theorem, Propositions 2.4 and 2.5 of Pegden and
 Smart, Ishii's equivalence of viscosity and weak solutions, a difference estimate for discrete
-harmonic functions from Lawler and Limic, and the radius bound of Fey, Levine and Peres. All of these
-are proved in Lean.
+harmonic functions from Lawler and Limic, and the radius bound of Fey, Levine and Peres. The main
+proofs supply all six inputs. The [cited-result correspondence](CORRESPONDENCE.md) records the
+full Peano matrix trace statement of Pegden and Smart’s Proposition 2.4 and the boundary-relative
+threshold in Proposition 2.5.
 
 ## Corrections
 
@@ -209,8 +211,8 @@ the Lean proofs do not follow the printed argument.
   [`RandomSandpileAudit/`](RandomSandpileAudit/) contains one intentional `sorry` at the statement,
   which the matching solution file proves.
 - **Standard axioms only.** [`RandomSandpileAudit/Axioms.lean`](RandomSandpileAudit/Axioms.lean)
-  prints the axioms of the 36 theorems of `Main.lean`, and
-  [`scripts/check_axioms.py`](scripts/check_axioms.py) fails on any axiom other than `propext`,
+  prints the axioms of the 36 theorems of `Main.lean` and both cited Pegden–Smart exports. The
+  script [`check_axioms.py`](scripts/check_axioms.py) fails on any axiom other than `propext`,
   `Classical.choice` and `Quot.sound`, on `sorryAx`, and on a missing report.
 - **Independent check of the statements.** Theorem 1.1 and Theorem 9.2 (corrected, `η ≤ 2d − 2`)
   each have a comparator pair, in [`RandomSandpileAudit/MainTheoremFinal/`](RandomSandpileAudit/MainTheoremFinal/)

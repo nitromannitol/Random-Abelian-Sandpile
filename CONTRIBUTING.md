@@ -28,12 +28,12 @@ lake env lean RandomSandpileAudit/Axioms.lean 2>&1 | tee axioms-audit.log
 python3 scripts/check_axioms.py axioms-audit.log
 ```
 
-`RandomSandpileAudit/Axioms.lean` prints the axiom report of each of the 33 theorems of
-`Main.lean`. It is not imported by the root module, because a `#print axioms` command runs again
-whenever its module is rebuilt. `scripts/check_axioms.py` fails on an error or a warning in the
+`RandomSandpileAudit/Axioms.lean` prints axiom reports for the 36 theorems of `Main.lean` and both
+Pegden–Smart exports in [the cited-result correspondence](CORRESPONDENCE.md). The separate audit
+module runs the `#print axioms` commands on demand. `scripts/check_axioms.py` fails on an error or a warning in the
 log, on `sorryAx`, on any axiom other than `propext`, `Classical.choice` and `Quot.sound`, and on
-a missing, unexpected or repeated report. The literature inputs are hypotheses of the theorems
-that use them, not axioms, so they do not appear in the reports.
+a missing, unexpected or repeated report. Conditional forms take literature inputs as explicit
+hypotheses.
 
 ## Conventions for Lean files
 

@@ -88,9 +88,11 @@ status:
     in the directory LatticeProb/External/ of Lattice-Probability, each with its source in its
     docstring. All six formalized inputs are proved and used as theorems: Alexandrov's theorem,
     Pegden-Smart Proposition 2.4 and Proposition 2.5 (from 2.4), the viscosity input of Ishii and the
-    Fey-Levine-Peres radius bound, and the Lawler-Limic harmonic difference estimate. The formalized
-    Proposition 2.4 omits the source's almost-everywhere Laplacian trace identification. README.md
-    lists all six with the results that use them. RandomSandpile/Inputs/ also states further propositions that no theorem of
+    Fey-Levine-Peres radius bound, and the Lawler-Limic harmonic difference estimate. The legacy
+    Proposition 2.4 input uses the Peano conclusion. The separate peano_matrix_trace_ae export
+    also proves the same-matrix trace equality. The Proposition 2.5 export uses the boundary-relative
+    threshold with closed-ball continuity, as recorded in CORRESPONDENCE.md. README.md lists
+    all six with the results that use them. RandomSandpile/Inputs/ also states further propositions that no theorem of
     RandomSandpile/Assembly/Main.lean assumes.
   main_results:
     - declaration: "RandomSandpile.mainTheorem_final"
