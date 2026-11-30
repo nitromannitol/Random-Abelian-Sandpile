@@ -1,6 +1,9 @@
 import RandomSandpile.Assembly.Main
+import RandomSandpile.Proofs.Sec7.PegdenSmartTouchingTrace
+import RandomSandpile.Proofs.PegdenSmartProp25
 
-/-! The axiom report of every numbered result of the paper; `scripts/check_axioms.py` checks it.
+/-! The axiom report of every numbered result of the paper and selected cited results;
+`scripts/check_axioms.py` checks it.
 
 Each numbered result is reported through its theorems in `RandomSandpile/Assembly/Main.lean`: Theorem
 1.1, Lemma 6.2 and Theorem 9.2 have three, two and five theorems. The `_final` theorems apply
@@ -55,3 +58,7 @@ proved formalized literature inputs internally; compatibility reductions retain 
 #print axioms RandomSandpile.recurrentOperatorZeroBackgroundDifference_final  -- Theorem 9.2, zero background
 #print axioms RandomSandpile.recurrentOperatorProperties_final         -- Theorem 9.2, the recurrent operator
 #print axioms RandomSandpile.singleSourceTheoremD2_final                -- original operator, d = 2
+
+-- Cited results: Pegden–Smart, Propositions 2.4 and 2.5
+#print axioms RandomSandpile.peano_matrix_trace_ae
+#print axioms RandomSandpile.pegden_smart_prop25_boundary_relative

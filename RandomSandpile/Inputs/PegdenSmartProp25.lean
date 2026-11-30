@@ -28,15 +28,15 @@ def IsWeakSolutionLaplace (U : Set (Rd d)) (u s : Rd d → ℝ) : Prop :=
   ∀ φ : Rd d → ℝ, ContDiff ℝ (⊤ : ℕ∞) φ → HasCompactSupport φ → tsupport φ ⊆ U →
     ∫ x, u x * Matrix.trace (hessian φ x) = ∫ x, s x * φ x
 
-/-- **Literature input. Pegden-Smart, Proposition 2.5** (the paper cites Caffarelli-Cabré,
-*Fully Nonlinear Elliptic Equations*, Theorem 3.2, for it). Source text (arXiv:1105.0111v2, Proposition 2.5, p. 6):
-"If `s ∈ L^∞(B_1)` and `u ∈ C(B_1)` is a weak solution of `Δu = s` in `B_1`, and
-`sup_{B_1} u > sup_{∂B_1} u`, then the set `{x ∈ B_1 | u(x) > sup_{∂B_1} u, u is twice
-differentiable at x, and D²u(x) < 0}` has positive measure."
+/-- **Boundary-relative form of Pegden-Smart, Proposition 2.5.** The printed proposition
+(arXiv:1105.0111v2, p. 6, citing Caffarelli–Cabré, Theorem 3.2) uses the threshold `u(x) > 0`. This input instead uses the corrected
+threshold `u(x) > sup_{∂B₁} u`. The printed conclusion fails for `u(x) = −1 − |x|²` and weak
+density `s = −2d`: the supremum on the ball is −1, the supremum on its boundary is −2, but the
+positive set is empty.
 
-Reading. `sup_{∂B_1} u` presupposes the boundary values, so `u` is taken continuous on the closed
-ball `B̄_1`; both suprema are then finite. `s ∈ L^∞(B_1)` is `MemLp s ∞` for Lebesgue measure on
-`B_1`. Stated for `d ≥ 2`, as in the source. -/
+The boundary-value convention is continuity on the closed ball; it also ensures that the two
+suprema are finite. The legacy input assumes `d ≥ 2`, a restriction not explicit in the printed
+proposition. `s ∈ L^∞(B₁)` is `MemLp s ∞` for restricted Lebesgue measure. -/
 def PegdenSmartProp25Stmt : Prop :=
   ∀ (d : ℕ), 2 ≤ d → ∀ s u : Rd d → ℝ,
     MemLp s ⊤ (volume.restrict (Metric.ball (0 : Rd d) 1)) →

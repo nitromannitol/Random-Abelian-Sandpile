@@ -112,6 +112,7 @@ import RandomSandpile.Proofs.Sec7.MainTheoremViscEff
 import RandomSandpile.Proofs.Sec7.MainTheoremWeakStar
 import RandomSandpile.Proofs.Sec7.OdometerLowerBound
 import RandomSandpile.Proofs.Sec7.OneDimToppling
+import RandomSandpile.Proofs.Sec7.PegdenSmartTouchingTrace
 import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityBoxes
 import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityFinite
 import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityHessianTrace
@@ -148,6 +149,7 @@ import RandomSandpile.Proofs.Sec9.SingleSource
 import RandomSandpile.Proofs.Sec9.SingleSourceMinPrinciple
 import RandomSandpile.Proofs.Alexandrov
 import RandomSandpile.Proofs.PegdenSmart
+import RandomSandpile.Proofs.PegdenSmartProp25
 import RandomSandpile.Proofs.ViscosityWeakLaplace
 import RandomSandpile.Steps.Sec3.Abelian
 import RandomSandpile.Steps.Sec3.Burning

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Require one axiom report for each theorem of RandomSandpileAudit/Axioms.lean, listing no axiom
+"""Require one axiom report for each theorem in RandomSandpileAudit/Axioms.lean, listing no axiom
 other than propext, Classical.choice and Quot.sound.
 
     lake env lean RandomSandpileAudit/Axioms.lean 2>&1 | tee axioms-audit.log
@@ -53,7 +53,11 @@ standard = {'propext', 'Classical.choice', 'Quot.sound'}
 
 if len(results) != 28:
     raise SystemExit(f'The list must have the 28 numbered results, not {len(results)}')
-expected = [name for names in results.values() for name in names]
+cited_results = [
+    'RandomSandpile.peano_matrix_trace_ae',
+    'RandomSandpile.pegden_smart_prop25_boundary_relative',
+]
+expected = [name for names in results.values() for name in names] + cited_results
 if len(set(expected)) != len(expected):
     raise SystemExit('A theorem is listed twice')
 if len(sys.argv) != 2:
@@ -76,5 +80,6 @@ for name, axioms, _ in reports:
 missing = [name for name in expected if name not in seen]
 if missing:
     raise SystemExit('Missing axiom reports: ' + ', '.join(missing))
-print(f'All {len(results)} numbered results checked: the {len(expected)} theorems use only propext, '
+print(f'All {len(results)} numbered results and {len(cited_results)} cited results checked: '
+      f'the {len(expected)} theorems use only propext, '
       'Classical.choice and Quot.sound.')
