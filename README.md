@@ -10,12 +10,9 @@ A Lean 4 formalization of the paper
 > Annals of Probability 49(6) (2021), 3168–3196,
 > [doi:10.1214/21-AOP1528](https://doi.org/10.1214/21-AOP1528).
 
-The paper proves that the abelian sandpile, started on a large domain from a random stationary and
-ergodic configuration of chips, has a deterministic scaling limit, given by an elliptic obstacle
-problem. All 28 numbered results are proved in Lean with only the standard axioms, and so are the
-results the paper quotes from other works and the two theorems of Section 9 that it states without
-proof. Nothing is assumed beyond the setting of the paper. The statements follow a corrected draft;
-Theorem 9.2 is false as printed and is proved in a corrected form.
+Start the abelian sandpile on a large domain from a stationary and ergodic configuration of chips.
+The paper proves that its rescaled odometer converges to the solution of a deterministic elliptic obstacle problem.
+Lean proves all 28 numbered results, including the two theorems stated without proof in Section 9. The statements follow the [corrected paper](#corrections).
 
 ## The paper
 
@@ -143,7 +140,7 @@ Further forms of these results are proved as well:
 | Lemma 8.1 | `RandomSandpile.divisibleHomogenizeDomain_final` | Lemma 7.3 on the domains `W_n`. |
 | Theorem 8.2 | `RandomSandpile.divisibleTheorem_final` | The divisible sandpile on `W_n` has the scaling limit of the averaged divisible sandpile. |
 | Theorem 9.1 | `RandomSandpile.openBoundaryTheorem_final` | With the open boundary condition, the limit solves the Dirichlet problem for `F̄_η`. |
-| Theorem 9.2 | `RandomSandpile.singleSourceTheoremRecurrent_final` | Single-source sandpiles on a random background converge, with the operator `F̄ᴿ_η`. |
+| Theorem 9.2 | `RandomSandpile.singleSourceTheoremRecurrent_final` | Single-source sandpiles on a random background converge, with the operator `F̄ᴿ_η` in the [corrected statement](#corrections). |
 
 Propositions 3.1, 3.2, 3.4, 5.1, 5.2, 5.3 and 8.1 and Lemmas 7.1 and 7.6 are quoted in the paper
 from other works. The proofs also use Alexandrov's theorem, Propositions 2.4 and 2.5 of Pegden and
