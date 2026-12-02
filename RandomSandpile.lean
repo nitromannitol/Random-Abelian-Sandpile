@@ -2,6 +2,7 @@ import RandomSandpile.Assembly.Audit
 import RandomSandpile.Assembly.FeyLevinePeresRadiusProved
 import RandomSandpile.Assembly.Main
 import RandomSandpile.Assembly.MainReducedInputs
+import RandomSandpile.Assembly.OpenOdometer
 import RandomSandpile.Basic
 import RandomSandpile.Defs.Divisible
 import RandomSandpile.Defs.Domain

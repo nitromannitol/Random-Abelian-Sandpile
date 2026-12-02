@@ -1,4 +1,13 @@
-# Correspondence for cited results
+# Correspondence
+
+## Open-boundary odometer
+
+| Source | Lean export | Proven scope and conventions |
+| --- | --- | --- |
+| Proposition 3.1 (`prop:least_action`) | `RandomSandpile.least_action_openOdometer` | For a finite connected domain in dimension at least two, `openOdometer η A` is the greatest legal toppling and the least stabilizing toppling with zero boundary. It is the unique zero-boundary toppling with both properties. |
+| Proposition 3.2 (`Abelian`) | `RandomSandpile.abelian_decomposition_openOdometer` | The first summand is `openOdometer η A`. The boundary summand is legal and stabilizing for the pile after applying that odometer, with boundary values `f`. |
+
+## Cited results
 
 | Source | Lean export | Proven scope and conventions |
 | --- | --- | --- |

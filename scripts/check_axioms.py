@@ -11,13 +11,13 @@ are proved. Lean may wrap a long report over several lines; each report is joine
 import re
 import sys
 
-# Numbered result -> its Lean theorems in RandomSandpile/Assembly/Main.lean. None of the `_final`
-# theorems takes a literature-input hypothesis.
+# Numbered results and their Lean theorems. These exports supply the literature inputs internally.
 results = {
     'Theorem 1.1': ['RandomSandpile.mainTheoremLawRadius_final', 'RandomSandpile.mainTheorem_final',
                     'RandomSandpile.mainTheoremPrinted_final'],
-    'Proposition 3.1': ['RandomSandpile.leastAction_final'],
-    'Proposition 3.2': ['RandomSandpile.abelianDecomposition_final'],
+    'Proposition 3.1': ['RandomSandpile.leastAction_final', 'RandomSandpile.least_action_openOdometer'],
+    'Proposition 3.2': ['RandomSandpile.abelianDecomposition_final',
+                        'RandomSandpile.abelian_decomposition_openOdometer'],
     'Proposition 3.3': ['RandomSandpile.burning_final'],
     'Proposition 3.4': ['RandomSandpile.recurrentOfToppled_final'],
     'Lemma 5.1': ['RandomSandpile.stabilizingLegal_final'],

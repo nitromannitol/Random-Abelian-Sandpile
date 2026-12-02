@@ -1,4 +1,5 @@
 import RandomSandpile.Assembly.Main
+import RandomSandpile.Assembly.OpenOdometer
 import RandomSandpile.Proofs.Sec7.PegdenSmartTouchingTrace
 import RandomSandpile.Proofs.PegdenSmartProp25
 
@@ -7,7 +8,9 @@ import RandomSandpile.Proofs.PegdenSmartProp25
 
 Each numbered result is reported through its theorems in `RandomSandpile/Assembly/Main.lean`: Theorem
 1.1, Lemma 6.2 and Theorem 9.2 have three, two and five theorems. The `_final` theorems apply
-proved formalized literature inputs internally; compatibility reductions retain their arguments. -/
+proved formalized literature inputs internally; compatibility reductions retain their arguments.
+The named-odometer statements of Propositions 3.1 and 3.2 are in
+`RandomSandpile/Assembly/OpenOdometer.lean`. -/
 
 -- Theorem 1.1
 #print axioms RandomSandpile.mainTheoremLawRadius_final               -- Theorem 1.1, weaker form
@@ -17,6 +20,8 @@ proved formalized literature inputs internally; compatibility reductions retain 
 -- Section 3
 #print axioms RandomSandpile.leastAction_final                        -- Proposition 3.1
 #print axioms RandomSandpile.abelianDecomposition_final               -- Proposition 3.2
+#print axioms RandomSandpile.least_action_openOdometer                 -- Proposition 3.1, named odometer
+#print axioms RandomSandpile.abelian_decomposition_openOdometer        -- Proposition 3.2, named odometer
 #print axioms RandomSandpile.burning_final                            -- Proposition 3.3
 #print axioms RandomSandpile.recurrentOfToppled_final                 -- Proposition 3.4
 
