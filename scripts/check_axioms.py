@@ -56,6 +56,7 @@ if len(results) != 28:
 cited_results = [
     'RandomSandpile.peano_matrix_trace_ae',
     'RandomSandpile.pegden_smart_prop25_boundary_relative',
+    'RandomSandpile.feyLevinePeres_radius_of_stabilization',
 ]
 expected = [name for names in results.values() for name in names] + cited_results
 if len(set(expected)) != len(expected):

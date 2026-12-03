@@ -1,4 +1,5 @@
 import RandomSandpile.Assembly.Main
+import RandomSandpile.Assembly.FeyLevinePeresTerminal
 import RandomSandpile.Assembly.OpenOdometer
 import RandomSandpile.Proofs.Sec7.PegdenSmartTouchingTrace
 import RandomSandpile.Proofs.PegdenSmartProp25
@@ -67,3 +68,5 @@ The named-odometer statements of Propositions 3.1 and 3.2 are in
 -- Cited results: Pegden–Smart, Propositions 2.4 and 2.5
 #print axioms RandomSandpile.peano_matrix_trace_ae
 #print axioms RandomSandpile.pegden_smart_prop25_boundary_relative
+
+#print axioms RandomSandpile.feyLevinePeres_radius_of_stabilization

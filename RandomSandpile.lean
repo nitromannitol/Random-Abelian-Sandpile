@@ -1,5 +1,6 @@
 import RandomSandpile.Assembly.Audit
 import RandomSandpile.Assembly.FeyLevinePeresRadiusProved
+import RandomSandpile.Assembly.FeyLevinePeresTerminal
 import RandomSandpile.Assembly.Main
 import RandomSandpile.Assembly.MainReducedInputs
 import RandomSandpile.Assembly.OpenOdometer
