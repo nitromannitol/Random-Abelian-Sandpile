@@ -3,6 +3,7 @@ import RandomSandpile.Assembly.FeyLevinePeresTerminal
 import RandomSandpile.Assembly.OpenOdometer
 import RandomSandpile.Proofs.Sec7.PegdenSmartTouchingTrace
 import RandomSandpile.Proofs.PegdenSmartProp25
+import RandomSandpile.Proofs.IshiiLaplacian
 
 /-! The axiom report of every numbered result of the paper and selected cited results;
 `scripts/check_axioms.py` checks it.
@@ -70,3 +71,7 @@ The named-odometer statements of Propositions 3.1 and 3.2 are in
 #print axioms RandomSandpile.pegden_smart_prop25_boundary_relative
 
 #print axioms RandomSandpile.feyLevinePeres_radius_of_stabilization
+
+-- Ishii, Theorem 1 for the Laplacian
+#print axioms RandomSandpile.neg_integral_mul_le_integral_mul_laplacian_of_local_bound
+#print axioms RandomSandpile.neg_integral_mul_le_integral_mul_laplacian
