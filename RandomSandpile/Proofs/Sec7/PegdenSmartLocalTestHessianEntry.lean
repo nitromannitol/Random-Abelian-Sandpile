@@ -67,6 +67,7 @@ private theorem zeroExtension (g : U → ℝ)
     ext v
     rfl
 
+
 end LocalTestFirstDerivative
 
 namespace LocalTestSecondDerivative

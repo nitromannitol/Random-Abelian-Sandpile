@@ -184,4 +184,3 @@ public import RandomSandpile.Steps.Sec9.OpenBoundary
 public import RandomSandpile.Steps.Sec9.SingleSource
 
 @[expose] public section
-

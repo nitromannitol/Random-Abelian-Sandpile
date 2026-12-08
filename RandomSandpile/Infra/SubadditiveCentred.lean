@@ -278,6 +278,7 @@ theorem ae_eventually_le_centredCube (hd : 1 ≤ d) (E : RandomEnvironment d)
 
 end Upper
 
+
 /-! ### A discrete Vitali covering lemma -/
 
 section Vitali
@@ -585,6 +586,7 @@ theorem covering_le {C : ℝ} {g : Set (Site d) → ℝ} (hg : g ∈ subadditive
 
 end Covering
 
+
 /-! ### The lower bound -/
 
 section Lower
@@ -735,6 +737,7 @@ theorem covering_integral_le (E : RandomEnvironment d) (hf : IsSubadditiveProces
   linarith
 
 end Lower
+
 
 /-! ### Limits and the almost sure lower bound -/
 

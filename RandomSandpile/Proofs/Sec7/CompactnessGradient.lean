@@ -66,6 +66,7 @@ lemma tsum_shift_sub (p U : Site d → ℝ) (x e : Site d) :
   refine tsum_congr fun y => ?_
   simp [sub_right_comm]
 
+
 /-- One step of the heat kernel against a finitely supported function:
 `∑ P^{m+1}(y - x) U y = (2d)⁻¹ ∑ P^m(y - x) (nbrSum U) y`. -/
 lemma tsum_walkOp_nbr (p U : Site d → ℝ) (hU : (Function.support U).Finite)
@@ -103,6 +104,7 @@ lemma tsum_walkOp_nbr (p U : Site d → ℝ) (hU : (Function.support U).Finite)
   refine Finset.sum_congr rfl fun i _ => ?_
   rw [(hs1 i).tsum_add (hs2 i), (hs4 i).tsum_add (hs3 i), tsum_shift_add, tsum_shift_sub]
   ring
+
 
 /-- The Green representation in `tsum` form, for finitely supported `U` with finitely
 supported Laplacian `F`. -/
@@ -170,6 +172,7 @@ lemma greenRep (hd : 0 < d) (S : Finset (Site d)) (U F : Site d → ℝ)
   rw [greenRep_tsum hd U F hF hU hFs x m,
     tsum_eq_sum (s := S) (fun y hy => by simp [hUS y hy]),
     tsum_eq_sum (s := S) (fun y hy => by simp [hFS y hy])]
+
 
 /-- `|unit i j| ≤ 1`. -/
 lemma abs_unit_le (i j : Fin d) : |(unit i : Site d) j| ≤ 1 := by
@@ -252,6 +255,7 @@ lemma sum_shifted_box_le (hd : 1 ≤ d) (R : ℕ) (x : Site d)
         Finset.sum_le_sum_of_subset_of_nonneg hsub (fun z _ _ => by positivity)
     _ ≤ _ := sum_box_one_add_graphNorm_rpow_le hd (2 * R + 2)
 
+
 /-- The Green-function difference sum against a bounded Laplacian, by the gradient bound and
 the shifted box sum. -/
 lemma green_diff_sum_le {Cg : ℝ} (hCg : 0 < Cg)
@@ -308,6 +312,7 @@ lemma heat_diff_sum_le {Ch : ℝ}
         constructor <;> linarith
     _ = _ := by rw [Finset.mul_sum]
 
+
 /-- Moving by at most one unit step lowers the modulus by at most one. -/
 lemma le_abs_add_of_le_abs {R : ℕ} {a b : ℤ} (hb : |b| ≤ 1) (h : (R : ℤ) + 1 ≤ |a|) :
     (R : ℤ) ≤ |a + b| ∧ (R : ℤ) ≤ |a - b| := by
@@ -339,6 +344,7 @@ lemma lap_eq_zero_of_not_mem_box (u : Site d → ℤ) (R : ℕ)
       simpa using this⟩
   rw [lap_eq, hy0, nbrSumZ]
   simp [hp, hn]
+
 
 end LapGradient
 

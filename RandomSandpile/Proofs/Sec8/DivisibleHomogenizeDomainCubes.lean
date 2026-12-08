@@ -157,6 +157,7 @@ theorem arith_exit_dom {R n D : ℝ} (hR : 0 ≤ R) (hn : 1 ≤ n) (hD : 1 ≤ D
     div_le_self (by positivity) (by linarith)
   nlinarith
 
+
 /-- The points within `s₀ ≤ s` of a point outside the interior `I` lie within `t + s` of
 `ℤ^d ∖ A`, if every point outside `I` lies within `t` of `ℤ^d ∖ A`. -/
 theorem layer_subset {A : Set (Site d)} {I : Finset (Site d)} {t s₀ s : ℝ} (hs : s₀ ≤ s)

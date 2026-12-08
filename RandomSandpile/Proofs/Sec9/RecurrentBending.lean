@@ -72,6 +72,7 @@ theorem recurrent_upper_bending (hd : 2 ≤ d) (E : RandomEnvironment d)
     exact h.mono fun n hn => hn (w n) ⟨r n, hr n, rfl⟩
   exact ⟨r, hr, hnear, hbend _ hα w hlap hnear hballs hann⟩
 
+
 /-- Positive recurrent lower density produces recurrent near-maximizers with
 strict convex bending at all interior supergradient contact points. -/
 theorem recurrent_lower_bending (hd : 2 ≤ d) (E : RandomEnvironment d)

@@ -42,6 +42,7 @@ private theorem euclideanBall_zero_eq_preimage {R : ℝ} (hR : 0 < R) :
     mem_ball_zero_iff, ← vecEuclideanNorm_eq_norm, vecEuclideanNorm]
   exact (Real.sqrt_lt' hR).symm
 
+
 /-- Differentiating after the identification `toLp` evaluates at the image direction. -/
 private theorem fderiv_comp_toLp {F : Type*} [NormedAddCommGroup F] [NormedSpace ℝ F]
     (f : Euc d → F) (x u : Vec d) :

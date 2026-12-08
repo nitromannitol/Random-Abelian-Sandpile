@@ -192,6 +192,8 @@ theorem principle_generic_on (hd : 1 ≤ d) {σ : ℝ} {Q v : Rd d → ℝ} (hQ 
   rw [add_zero] at hR
   exact le_of_tendsto_of_tendsto hL hR (Eventually.of_forall fun j => hres (kj j) (Nat.le_add_left _ _))
 
+
+
 /-- The fundamental solution is continuous off the origin. -/
 theorem continuousOn_fundamentalSolution (d : ℕ) :
     ContinuousOn (fundamentalSolution d) {x : Rd d | x ≠ 0} := by

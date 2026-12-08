@@ -556,6 +556,7 @@ theorem tendsto_rectBox_div_pow_centred {C : ℝ} {g : Set (Site d) → ℝ}
             ring
         _ ≤ g ↑(rectBox p q N) / (N : ℝ) ^ d := div_le_div_of_nonneg_right hlow hNpos.le
 
+
 end CentredBoxes
 
 /-! ### Almost sure limits along every rational box -/

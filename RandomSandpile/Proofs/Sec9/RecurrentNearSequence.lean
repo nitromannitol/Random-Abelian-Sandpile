@@ -58,6 +58,7 @@ theorem recurrent_upper_nearMax_sequence (hd : 2 ≤ d) (E : RandomEnvironment d
   refine (ENNReal.ofReal_le_ofReal ?_).trans (hvol n)
   nlinarith
 
+
 /-- Recurrent near-maximizers can be selected with asymptotically maximal lower mass. -/
 theorem recurrent_lower_nearMax_sequence (hd : 2 ≤ d) (E : RandomEnvironment d)
     (l : ℝ) (M : Matrix (Fin d) (Fin d) ℝ) :
