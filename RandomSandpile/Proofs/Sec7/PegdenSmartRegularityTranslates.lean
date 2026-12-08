@@ -1,7 +1,11 @@
-import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityTrace
-import RandomSandpile.Proofs.Sec5.MuConvergenceStationary
-import RandomSandpile.Steps.Sec7.OdometerLowerBound
-import RandomSandpile.Defs.Divisible
+module
+
+public import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityTrace
+public import RandomSandpile.Proofs.Sec5.MuConvergenceStationary
+public import RandomSandpile.Steps.Sec7.OdometerLowerBound
+public import RandomSandpile.Defs.Divisible
+
+@[expose] public section
 
 /-!
 # Lemma 7.6(2): Pegden-Smart's minimum of integer-corrected translates

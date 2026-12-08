@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.OpenBoundaryVisc
-import RandomSandpile.Proofs.Sec7.MainTheoremEnvLimit
+module
+
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryVisc
+public import RandomSandpile.Proofs.Sec7.MainTheoremEnvLimit
+
+@[expose] public section
 
 /-!
 # Theorem 9.1 (open boundary) from its steps

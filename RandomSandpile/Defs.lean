@@ -1,14 +1,18 @@
-import RandomSandpile.Defs.Lattice
-import RandomSandpile.Defs.Domain
-import RandomSandpile.Defs.Toppling
-import RandomSandpile.Defs.Environment
-import RandomSandpile.Defs.Mu
-import RandomSandpile.Defs.Effective
-import RandomSandpile.Defs.Viscosity
-import RandomSandpile.Defs.Odometer
-import RandomSandpile.Defs.Subadditive
-import RandomSandpile.Defs.Green
-import RandomSandpile.Defs.Divisible
+module
+
+public import RandomSandpile.Defs.Lattice
+public import RandomSandpile.Defs.Domain
+public import RandomSandpile.Defs.Toppling
+public import RandomSandpile.Defs.Environment
+public import RandomSandpile.Defs.Mu
+public import RandomSandpile.Defs.Effective
+public import RandomSandpile.Defs.Viscosity
+public import RandomSandpile.Defs.Odometer
+public import RandomSandpile.Defs.Subadditive
+public import RandomSandpile.Defs.Green
+public import RandomSandpile.Defs.Divisible
+
+@[expose] public section
 
 /-! # Foundational definitions of the paper (Sections 1-6)
 

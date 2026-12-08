@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Planar
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Planar
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: the equation-quadratic loop and Theorem 4.1

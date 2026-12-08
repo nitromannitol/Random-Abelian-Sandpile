@@ -1,20 +1,24 @@
-import RandomSandpile.Inputs.LawlerLimicHarmonicDifference
-import RandomSandpile.Inputs.PegdenSmartProp25
-import RandomSandpile.Proofs.Alexandrov
-import RandomSandpile.Proofs.FinalSteps
-import RandomSandpile.Proofs.Sec7.ConfinementSupport
-import RandomSandpile.Proofs.PegdenSmart
-import RandomSandpile.Proofs.PegdenSmartProp24
-import RandomSandpile.Proofs.Sec7.PegdenSmartAdapter
-import RandomSandpile.Proofs.Sec9.RecurrentViscositySuper
-import RandomSandpile.Proofs.Sec9.RecurrentIdentificationFinal
-import RandomSandpile.Proofs.Sec9.RecurrentZeroComparison
-import RandomSandpile.Proofs.ViscosityWeakLaplace
-import LatticeProb.Sandpile.FeyLevinePeresRadiusProved
-import RandomSandpile.Proofs.Sec9.SingleSourceSignCorrected
-import RandomSandpile.Proofs.Sec9.RecurrentElliptic
-import RandomSandpile.Proofs.Sec9.RecurrentOperatorShift
-import RandomSandpile.Proofs.Sec9.RecurrentOperatorBasic
+module
+
+public import RandomSandpile.Inputs.LawlerLimicHarmonicDifference
+public import RandomSandpile.Inputs.PegdenSmartProp25
+public import RandomSandpile.Proofs.Alexandrov
+public import RandomSandpile.Proofs.FinalSteps
+public import RandomSandpile.Proofs.Sec7.ConfinementSupport
+public import RandomSandpile.Proofs.PegdenSmart
+public import RandomSandpile.Proofs.PegdenSmartProp24
+public import RandomSandpile.Proofs.Sec7.PegdenSmartAdapter
+public import RandomSandpile.Proofs.Sec9.RecurrentViscositySuper
+public import RandomSandpile.Proofs.Sec9.RecurrentIdentificationFinal
+public import RandomSandpile.Proofs.Sec9.RecurrentZeroComparison
+public import RandomSandpile.Proofs.ViscosityWeakLaplace
+public import LatticeProb.Sandpile.FeyLevinePeresRadiusProved
+public import RandomSandpile.Proofs.Sec9.SingleSourceSignCorrected
+public import RandomSandpile.Proofs.Sec9.RecurrentElliptic
+public import RandomSandpile.Proofs.Sec9.RecurrentOperatorShift
+public import RandomSandpile.Proofs.Sec9.RecurrentOperatorBasic
+
+@[expose] public section
 
 /-! # Main results of "Convergence of the random Abelian sandpile"
 

@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.RecurrentPoissonOscillation
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentPoissonOscillation
+
+@[expose] public section
 
 /-! # Iteration of lattice oscillation estimates -/
 

@@ -1,5 +1,9 @@
-import RandomSandpile.Steps.Sec5.StabilizingLegal
-import RandomSandpile.Proofs.Sec3.LeastAction
+module
+
+public import RandomSandpile.Steps.Sec5.StabilizingLegal
+public import RandomSandpile.Proofs.Sec3.LeastAction
+
+@[expose] public section
 
 /-! # Lemma 5.1 (stabilizing-legal): proofs of the steps
 

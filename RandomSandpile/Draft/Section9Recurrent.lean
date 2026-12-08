@@ -1,7 +1,11 @@
-import RandomSandpile.Defs.Recurrent
-import RandomSandpile.Defs.Obstacle
-import RandomSandpile.Defs.Odometer
-import RandomSandpile.Defs.Viscosity
+module
+
+public import RandomSandpile.Defs.Recurrent
+public import RandomSandpile.Defs.Obstacle
+public import RandomSandpile.Defs.Odometer
+public import RandomSandpile.Defs.Viscosity
+
+@[expose] public section
 
 /-! # Corrected single-source theorem (C13)
 

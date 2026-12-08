@@ -1,7 +1,11 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceH0Equal
-import RandomSandpile.Proofs.Sec9.SingleSourceFstarFinal
-import RandomSandpile.Proofs.Sec9.SingleSourceCompactness
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Main
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceH0Equal
+public import RandomSandpile.Proofs.Sec9.SingleSourceFstarFinal
+public import RandomSandpile.Proofs.Sec9.SingleSourceCompactness
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Main
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 for `d ≥ 3` with `H(0) = 0`

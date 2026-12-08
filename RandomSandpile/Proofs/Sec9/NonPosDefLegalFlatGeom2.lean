@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.NonPosDefLegalFlatGeom
+module
+
+public import RandomSandpile.Proofs.Sec9.NonPosDefLegalFlatGeom
+
+@[expose] public section
 
 noncomputable section
 

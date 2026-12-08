@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec7.PegdenSmartLocalTestHessianTrace
-import RandomSandpile.Proofs.PegdenSmart
+module
+
+public import RandomSandpile.Proofs.Sec7.PegdenSmartLocalTestHessianTrace
+public import RandomSandpile.Proofs.PegdenSmart
+
+@[expose] public section
 
 /-! # Laplacian of a zero extension
 

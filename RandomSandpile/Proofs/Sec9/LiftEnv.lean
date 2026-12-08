@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.FlatCorrectorExtract
+module
+
+public import RandomSandpile.Proofs.Sec9.FlatCorrectorExtract
+
+@[expose] public section
 
 /-!
 # Operator fact (11): the lifted environment `η + K`

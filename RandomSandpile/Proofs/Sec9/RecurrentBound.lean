@@ -1,7 +1,11 @@
-import RandomSandpile.Proofs.Sec9.RecurrentInf
-import RandomSandpile.Proofs.Sec3.RecurrentOfToppled
-import RandomSandpile.Proofs.Sec7.OdometerLowerBound
-import RandomSandpile.Steps.Sec9.RecurrentHomogenization
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentInf
+public import RandomSandpile.Proofs.Sec3.RecurrentOfToppled
+public import RandomSandpile.Proofs.Sec7.OdometerLowerBound
+public import RandomSandpile.Steps.Sec9.RecurrentHomogenization
+
+@[expose] public section
 
 /-! Finite-domain lower bounds and fixed-boundary recurrentization. -/
 

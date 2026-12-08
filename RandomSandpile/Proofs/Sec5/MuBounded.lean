@@ -1,5 +1,9 @@
-import RandomSandpile.Steps.Sec5.MuBounded
-import RandomSandpile.Proofs.Sec3.LeastAction
+module
+
+public import RandomSandpile.Steps.Sec5.MuBounded
+public import RandomSandpile.Proofs.Sec3.LeastAction
+
+@[expose] public section
 
 /-!
 # Proof of Lemma 5.4 (bounds on `μ` and `μ*`)

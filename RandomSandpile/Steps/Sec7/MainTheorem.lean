@@ -1,7 +1,11 @@
-import RandomSandpile.Draft.Section1
-import RandomSandpile.Draft.Section5
-import RandomSandpile.Draft.Section6
-import RandomSandpile.Draft.Section7
+module
+
+public import RandomSandpile.Draft.Section1
+public import RandomSandpile.Draft.Section5
+public import RandomSandpile.Draft.Section6
+public import RandomSandpile.Draft.Section7
+
+@[expose] public section
 
 /-!
 # Steps of Theorem 1.1 (convergence of the random Abelian sandpile)

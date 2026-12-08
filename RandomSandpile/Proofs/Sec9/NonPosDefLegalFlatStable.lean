@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.NonPosDefLegalFlat
-import RandomSandpile.Infra.SupConvolution
+module
+
+public import RandomSandpile.Proofs.Sec9.NonPosDefLegalFlat
+public import RandomSandpile.Infra.SupConvolution
+
+@[expose] public section
 
 /-!
 # Operator fact (11): from and

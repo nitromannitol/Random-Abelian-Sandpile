@@ -1,5 +1,9 @@
-import RandomSandpile.Defs.Lattice
-import Mathlib.Topology.ContinuousMap.Bounded.ArzelaAscoli
+module
+
+public import RandomSandpile.Defs.Lattice
+public import Mathlib.Topology.ContinuousMap.Bounded.ArzelaAscoli
+
+@[expose] public section
 
 /-!
 # Arzelà-Ascoli on the exhaustion of the unit ball

@@ -1,5 +1,9 @@
-import RandomSandpile.Inputs.PegdenSmartProp25
-import RandomSandpile.Proofs.Sec7.MainTheoremWeakStar
+module
+
+public import RandomSandpile.Inputs.PegdenSmartProp25
+public import RandomSandpile.Proofs.Sec7.MainTheoremWeakStar
+
+@[expose] public section
 
 /-!
 # Weak solutions of `Δu = s`: linearity

@@ -1,5 +1,9 @@
-import RandomSandpile.Draft.Section9Partial
-import RandomSandpile.Draft.Section6
+module
+
+public import RandomSandpile.Draft.Section9Partial
+public import RandomSandpile.Draft.Section6
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 (single source on a random background), partial variant: the decomposition

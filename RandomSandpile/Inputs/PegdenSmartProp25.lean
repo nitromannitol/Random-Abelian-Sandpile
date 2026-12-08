@@ -1,5 +1,9 @@
-import RandomSandpile.Defs.Viscosity
-import Mathlib.MeasureTheory.Integral.Average
+module
+
+public import RandomSandpile.Defs.Viscosity
+public import Mathlib.MeasureTheory.Integral.Average
+
+@[expose] public section
 
 /-! # Pegden-Smart, Propositions 2.4 and 2.5
 

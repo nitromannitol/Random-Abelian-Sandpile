@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceH0Equal
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceH0Equal
+
+@[expose] public section
 
 /-!
 # Operator fact (11): the step statements

@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec6.EffectiveOperatorBasicPos
-import RandomSandpile.Proofs.Sec6.EffectiveOperatorBasicLip
-import RandomSandpile.Proofs.Sec5.SubadditiveErgodic
+module
+
+public import RandomSandpile.Proofs.Sec6.EffectiveOperatorBasicPos
+public import RandomSandpile.Proofs.Sec6.EffectiveOperatorBasicLip
+public import RandomSandpile.Proofs.Sec5.SubadditiveErgodic
+
+@[expose] public section
 
 /-! # Lemma 6.4 (`EffectiveOperatorBasicStmt`) from Lemma 5.5
 

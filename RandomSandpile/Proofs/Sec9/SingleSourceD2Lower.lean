@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2PS25
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Algebra
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2PS25
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Algebra
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: no positive definite lower tests

@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec5.MuConvergenceBall
+module
+
+public import RandomSandpile.Proofs.Sec5.MuConvergenceBall
+
+@[expose] public section
 
 /-!
 # Open balls are bounded Lipschitz domains

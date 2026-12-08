@@ -1,35 +1,39 @@
-import RandomSandpile.Infra.ConcaveEnvelope
-import RandomSandpile.Infra.SubadditiveCentredBoxes
-import RandomSandpile.Proofs.FinalSingleSource
-import RandomSandpile.Proofs.Sec3.Abelian
-import RandomSandpile.Proofs.Sec3.Burning
-import RandomSandpile.Proofs.Sec3.LeastAction
-import RandomSandpile.Proofs.Sec3.RecurrentOfToppled
-import RandomSandpile.Proofs.Sec5.ABP
-import RandomSandpile.Proofs.Sec5.HarnackQuadratic
-import RandomSandpile.Proofs.Sec5.MongeAmpereRep
-import RandomSandpile.Proofs.Sec5.MuBounded
-import RandomSandpile.Proofs.Sec5.StabilizingLegal
-import RandomSandpile.Proofs.Sec5.SubadditiveErgodicFinal
-import RandomSandpile.Proofs.Sec6.EffectiveOperatorBasicFinal
-import RandomSandpile.Proofs.Sec6.MuLipschitzShell
-import RandomSandpile.Proofs.Sec6.MuMonotone
-import RandomSandpile.Proofs.Sec6.StrictConcavityFinal
-import RandomSandpile.Proofs.Sec7.Compactness
-import RandomSandpile.Proofs.Sec7.DivisibleHomogenize
-import RandomSandpile.Proofs.Sec7.FreeOdometerLimitRegular
-import RandomSandpile.Proofs.Sec7.MainTheorem
-import RandomSandpile.Proofs.Sec7.MainTheoremUAssembly
-import RandomSandpile.Proofs.Sec7.MainTheoremC12
-import RandomSandpile.Proofs.Sec7.OdometerLowerBound
-import RandomSandpile.Proofs.Sec7.OneDimToppling
-import RandomSandpile.Proofs.Sec7.PegdenSmartRegularity
-import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainFinal
-import RandomSandpile.Proofs.Sec8.DivisibleLeastAction
-import RandomSandpile.Proofs.Sec9.OpenBoundaryFinal
-import RandomSandpile.Proofs.Sec9.OpenBoundaryVanish
-import RandomSandpile.Proofs.Sec9.SingleSource
-import RandomSandpile.Proofs.Sec9.SingleSourceMinPrinciple
+module
+
+public import RandomSandpile.Infra.ConcaveEnvelope
+public import RandomSandpile.Infra.SubadditiveCentredBoxes
+public import RandomSandpile.Proofs.FinalSingleSource
+public import RandomSandpile.Proofs.Sec3.Abelian
+public import RandomSandpile.Proofs.Sec3.Burning
+public import RandomSandpile.Proofs.Sec3.LeastAction
+public import RandomSandpile.Proofs.Sec3.RecurrentOfToppled
+public import RandomSandpile.Proofs.Sec5.ABP
+public import RandomSandpile.Proofs.Sec5.HarnackQuadratic
+public import RandomSandpile.Proofs.Sec5.MongeAmpereRep
+public import RandomSandpile.Proofs.Sec5.MuBounded
+public import RandomSandpile.Proofs.Sec5.StabilizingLegal
+public import RandomSandpile.Proofs.Sec5.SubadditiveErgodicFinal
+public import RandomSandpile.Proofs.Sec6.EffectiveOperatorBasicFinal
+public import RandomSandpile.Proofs.Sec6.MuLipschitzShell
+public import RandomSandpile.Proofs.Sec6.MuMonotone
+public import RandomSandpile.Proofs.Sec6.StrictConcavityFinal
+public import RandomSandpile.Proofs.Sec7.Compactness
+public import RandomSandpile.Proofs.Sec7.DivisibleHomogenize
+public import RandomSandpile.Proofs.Sec7.FreeOdometerLimitRegular
+public import RandomSandpile.Proofs.Sec7.MainTheorem
+public import RandomSandpile.Proofs.Sec7.MainTheoremUAssembly
+public import RandomSandpile.Proofs.Sec7.MainTheoremC12
+public import RandomSandpile.Proofs.Sec7.OdometerLowerBound
+public import RandomSandpile.Proofs.Sec7.OneDimToppling
+public import RandomSandpile.Proofs.Sec7.PegdenSmartRegularity
+public import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainFinal
+public import RandomSandpile.Proofs.Sec8.DivisibleLeastAction
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryFinal
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryVanish
+public import RandomSandpile.Proofs.Sec9.SingleSource
+public import RandomSandpile.Proofs.Sec9.SingleSourceMinPrinciple
+
+@[expose] public section
 
 /-! # Closures of the steps (generated from the theorem graph)
 

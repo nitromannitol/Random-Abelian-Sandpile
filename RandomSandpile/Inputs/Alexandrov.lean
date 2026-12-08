@@ -1,6 +1,10 @@
-import RandomSandpile.Defs.Viscosity
-import Mathlib.Analysis.Convex.Function
-import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+module
+
+public import RandomSandpile.Defs.Viscosity
+public import Mathlib.Analysis.Convex.Function
+public import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
+
+@[expose] public section
 
 /-! # Alexandrov's theorem
 

@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec9.RecurrentCenterBound
-import RandomSandpile.Proofs.Sec9.RecurrentSymmetric
-import RandomSandpile.Proofs.Sec9.RecurrentCommonZeroExists
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentCenterBound
+public import RandomSandpile.Proofs.Sec9.RecurrentSymmetric
+public import RandomSandpile.Proofs.Sec9.RecurrentCommonZeroExists
+
+@[expose] public section
 
 /-! Uniqueness of the common zero of recurrent curvature densities. -/
 

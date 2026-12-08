@@ -1,5 +1,9 @@
-import RandomSandpile.Steps.Sec9.RecurrentTail
-import RandomSandpile.Steps.Sec9.RecurrentComparison
+module
+
+public import RandomSandpile.Steps.Sec9.RecurrentTail
+public import RandomSandpile.Steps.Sec9.RecurrentComparison
+
+@[expose] public section
 
 /-! # Assembly of the C13 single-source theorem from its comparison steps -/
 

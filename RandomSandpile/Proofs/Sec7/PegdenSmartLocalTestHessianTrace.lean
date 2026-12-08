@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec7.PegdenSmartLocalTestHessianEntry
+module
+
+public import RandomSandpile.Proofs.Sec7.PegdenSmartLocalTestHessianEntry
+
+@[expose] public section
 
 /-! # Trace of the Hessian of a zero extension
 

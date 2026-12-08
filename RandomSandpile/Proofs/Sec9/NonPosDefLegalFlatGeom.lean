@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.NonPosDefLegalFlatPsi
+module
+
+public import RandomSandpile.Proofs.Sec9.NonPosDefLegalFlatPsi
+
+@[expose] public section
 
 noncomputable section
 

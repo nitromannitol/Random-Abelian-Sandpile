@@ -1,5 +1,9 @@
-import RandomSandpile.Draft.Section7
-import RandomSandpile.Steps.Sec6.MuLipschitz
+module
+
+public import RandomSandpile.Draft.Section7
+public import RandomSandpile.Steps.Sec6.MuLipschitz
+
+@[expose] public section
 
 /-! # Lemma 7.5 (`flat`): proof steps
 

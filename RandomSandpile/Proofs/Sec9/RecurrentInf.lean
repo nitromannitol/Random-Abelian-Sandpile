@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.RecurrentLeast
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentLeast
+
+@[expose] public section
 
 /-! The pointwise infimum of bounded-below signed stabilizers is a least stabilizer. -/
 

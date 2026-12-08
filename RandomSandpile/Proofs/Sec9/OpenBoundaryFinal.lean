@@ -1,9 +1,13 @@
-import RandomSandpile.Proofs.Sec9.OpenBoundaryCompactness
-import RandomSandpile.Proofs.Sec9.OpenBoundaryVanish
-import RandomSandpile.Proofs.Sec9.OpenBoundaryMaxPrinciple
-import RandomSandpile.Proofs.Sec9.OpenBoundaryComparison
-import RandomSandpile.Proofs.Sec9.OpenBoundaryLapLipschitz
-import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainBoundaryExit
+module
+
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryCompactness
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryVanish
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryMaxPrinciple
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryComparison
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryLapLipschitz
+public import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainBoundaryExit
+
+@[expose] public section
 
 /-! # Theorem 9.1 (`OpenBoundaryTheoremStmt`): assembly
 

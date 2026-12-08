@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec9.RecurrentNearSequence
-import RandomSandpile.Proofs.Sec9.RecurrentMassUniform
-import RandomSandpile.Proofs.Sec6.StrictConcavityFinal
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentNearSequence
+public import RandomSandpile.Proofs.Sec9.RecurrentMassUniform
+public import RandomSandpile.Proofs.Sec6.StrictConcavityFinal
+
+@[expose] public section
 
 /-! Bending of recurrent upper near-maximizers. -/
 
@@ -67,7 +71,6 @@ theorem recurrent_upper_bending (hd : 2 ≤ d) (E : RandomEnvironment d)
       (1 - ρ ^ d) hθ hvol ε hε
     exact h.mono fun n hn => hn (w n) ⟨r n, hr n, rfl⟩
   exact ⟨r, hr, hnear, hbend _ hα w hlap hnear hballs hann⟩
-
 
 /-- Positive recurrent lower density produces recurrent near-maximizers with
 strict convex bending at all interior supergradient contact points. -/

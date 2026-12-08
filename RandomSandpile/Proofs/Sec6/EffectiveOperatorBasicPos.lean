@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec6.EffectiveOperatorBasic
+module
+
+public import RandomSandpile.Proofs.Sec6.EffectiveOperatorBasic
+
+@[expose] public section
 
 /-! # Lemma 6.4, step 4: positivity of `μ(l, M)` for large `l`
 

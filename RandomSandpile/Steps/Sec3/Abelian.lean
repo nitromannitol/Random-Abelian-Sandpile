@@ -1,5 +1,9 @@
-import RandomSandpile.Steps.Sec3.Burning
-import LatticeProb.Sandpile.LeastAction
+module
+
+public import RandomSandpile.Steps.Sec3.Burning
+public import LatticeProb.Sandpile.LeastAction
+
+@[expose] public section
 
 /-!
 # Steps of Proposition 3.2 (Abelian decomposition)

@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentCommonZero
-import RandomSandpile.Steps.Sec9.RecurrentViscosity
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentCommonZero
+public import RandomSandpile.Steps.Sec9.RecurrentViscosity
+
+@[expose] public section
 
 /-! Trace shifts of recurrent curvature measures and their effective operator. -/
 

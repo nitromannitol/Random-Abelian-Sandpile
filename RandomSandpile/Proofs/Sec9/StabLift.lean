@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.LiftEnv
+module
+
+public import RandomSandpile.Proofs.Sec9.LiftEnv
+
+@[expose] public section
 
 /-!
 # Operator fact (11): the shift identity for `μ*`

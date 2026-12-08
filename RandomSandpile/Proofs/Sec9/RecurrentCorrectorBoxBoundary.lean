@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentCorrectorAnnulus
-import LatticeProb.Walk.SimpleRandomWalkKernels.Lazy
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentCorrectorAnnulus
+public import LatticeProb.Walk.SimpleRandomWalkKernels.Lazy
+
+@[expose] public section
 
 /-! # Macroscopic box boundary bounds for recurrent correctors -/
 

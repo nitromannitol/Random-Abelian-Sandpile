@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceFlatnessStar
-import RandomSandpile.Proofs.Sec7.LimitObstacleGamma
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceFlatnessStar
+public import RandomSandpile.Proofs.Sec7.LimitObstacleGamma
+
+@[expose] public section
 
 /-!
 # Theorem 9.2, `F*`-variant: minimality by dilation, the origin included

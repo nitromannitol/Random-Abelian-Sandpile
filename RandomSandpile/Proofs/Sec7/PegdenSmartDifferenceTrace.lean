@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec7.PegdenSmartAdapterPeano
-import RandomSandpile.Proofs.Sec7.LimitObstacleGamma
+module
+
+public import RandomSandpile.Proofs.Sec7.PegdenSmartAdapterPeano
+public import RandomSandpile.Proofs.Sec7.LimitObstacleGamma
+
+@[expose] public section
 
 /-!
 # Trace of a difference expansion

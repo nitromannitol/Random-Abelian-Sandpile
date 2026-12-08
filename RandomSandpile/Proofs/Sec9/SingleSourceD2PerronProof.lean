@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2PerronEnvelope
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2PerronEnvelope
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: Perron's method

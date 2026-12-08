@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentCorrectorLaplacian
-import RandomSandpile.Proofs.Sec9.RecurrentCompactnessDyadic
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentCorrectorLaplacian
+public import RandomSandpile.Proofs.Sec9.RecurrentCompactnessDyadic
+
+@[expose] public section
 
 /-! # Dyadic oscillation bounds for recurrent correctors -/
 

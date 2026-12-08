@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec7.ConfinementBarrier
-import RandomSandpile.Proofs.Sec7.ConfinementHomogenize
-import RandomSandpile.Proofs.Sec7.SandpileSupport
+module
+
+public import RandomSandpile.Proofs.Sec7.ConfinementBarrier
+public import RandomSandpile.Proofs.Sec7.ConfinementHomogenize
+public import RandomSandpile.Proofs.Sec7.SandpileSupport
+
+@[expose] public section
 
 /-!
 # Theorem 1.1: a support radius depending only on `W` and `E η(0)`

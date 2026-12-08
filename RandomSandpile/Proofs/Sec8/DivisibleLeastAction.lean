@@ -1,4 +1,8 @@
-import RandomSandpile.Steps.Sec8.DivisibleLeastAction
+module
+
+public import RandomSandpile.Steps.Sec8.DivisibleLeastAction
+
+@[expose] public section
 
 /-!
 # Proof of Proposition 8.1 (least action principle for the divisible sandpile)

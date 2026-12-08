@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentDecayComparison
-import RandomSandpile.Steps.Sec9.RecurrentAssembly
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentDecayComparison
+public import RandomSandpile.Steps.Sec9.RecurrentAssembly
+
+@[expose] public section
 
 /-! # C13 assembly with decay and comparison discharged -/
 

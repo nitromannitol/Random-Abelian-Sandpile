@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.RecurrentAffineComparison
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentAffineComparison
+
+@[expose] public section
 
 /-! Comparison of bent upper and lower supporting planes. -/
 

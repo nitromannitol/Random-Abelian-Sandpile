@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentBending
-import RandomSandpile.Proofs.Sec9.RecurrentCenter
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentBending
+public import RandomSandpile.Proofs.Sec9.RecurrentCenter
+
+@[expose] public section
 
 /-! Central contacts for recurrent near-maximizers. -/
 

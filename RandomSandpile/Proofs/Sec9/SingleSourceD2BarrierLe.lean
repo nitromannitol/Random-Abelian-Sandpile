@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Barrier
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Barrier
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: the barrier lies below the source profile

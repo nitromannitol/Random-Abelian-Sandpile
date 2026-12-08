@@ -1,5 +1,9 @@
-import RandomSandpile.Steps.Sec6.MuLipschitz
-import RandomSandpile.Proofs.Sec6.MuMonotone
+module
+
+public import RandomSandpile.Steps.Sec6.MuLipschitz
+public import RandomSandpile.Proofs.Sec6.MuMonotone
+
+@[expose] public section
 
 /-! # Lemma 6.3 (Lipschitz continuity of `μ` and `μ*` in `l`): proofs of the steps
 

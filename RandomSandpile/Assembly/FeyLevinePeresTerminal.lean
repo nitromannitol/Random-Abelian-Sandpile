@@ -1,5 +1,9 @@
-import LatticeProb.Sandpile.FLP.LowStabilize
-import LatticeProb.Sandpile.FeyLevinePeresRadiusProved
+module
+
+public import LatticeProb.Sandpile.FLP.LowStabilize
+public import LatticeProb.Sandpile.FeyLevinePeresRadiusProved
+
+@[expose] public section
 
 /-!
 # The radius of the stabilized centrally seeded sandpile

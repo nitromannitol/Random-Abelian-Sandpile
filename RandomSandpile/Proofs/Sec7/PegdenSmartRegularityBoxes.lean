@@ -1,5 +1,9 @@
-import RandomSandpile.Steps.Sec7.DivisibleHomogenize
-import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityTent
+module
+
+public import RandomSandpile.Steps.Sec7.DivisibleHomogenize
+public import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityTent
+
+@[expose] public section
 
 /-!
 # Uniform box sums from dyadic cube averages

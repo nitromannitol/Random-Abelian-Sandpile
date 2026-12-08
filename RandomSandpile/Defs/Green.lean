@@ -1,5 +1,9 @@
-import RandomSandpile.Defs.Environment
-import LatticeProb.Walk.Harnack.Basics
+module
+
+public import RandomSandpile.Defs.Environment
+public import LatticeProb.Walk.Harnack.Basics
+
+@[expose] public section
 
 /-!
 # The Green's function of simple random walk killed on exiting a set (Sections 7.2 and 8.2)

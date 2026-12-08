@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec7.MainTheoremUExterior
+module
+
+public import RandomSandpile.Proofs.Sec7.MainTheoremUExterior
+
+@[expose] public section
 
 /-! # Theorem 1.1, step: the subsolution property outside `W̄` where `v > 0`
 

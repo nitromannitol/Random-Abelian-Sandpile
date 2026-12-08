@@ -1,6 +1,10 @@
-import RandomSandpile.Steps.Sec8.DivisibleHomogenizeDomain
-import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeReflect
-import RandomSandpile.Infra.SubadditiveCubes
+module
+
+public import RandomSandpile.Steps.Sec8.DivisibleHomogenizeDomain
+public import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeReflect
+public import RandomSandpile.Infra.SubadditiveCubes
+
+@[expose] public section
 
 /-!
 # Lemma 8.1: `CubeErgodicRealStmt` for real random environments

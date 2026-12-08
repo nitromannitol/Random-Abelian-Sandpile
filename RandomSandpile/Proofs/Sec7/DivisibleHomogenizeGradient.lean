@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeSymm
-import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeLatticeSum
-import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeRadial
+module
+
+public import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeSymm
+public import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeLatticeSum
+public import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeRadial
+
+@[expose] public section
 
 /-!
 # The summed (difference) estimate from the Harnack gradient bound (Lemma 7.3)

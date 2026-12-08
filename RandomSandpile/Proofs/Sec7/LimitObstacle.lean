@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec7.LimitObstacleGamma
+module
+
+public import RandomSandpile.Proofs.Sec7.LimitObstacleGamma
+
+@[expose] public section
 
 /-!
 # Theorem 1.1, steps and: the limit solves the obstacle problem

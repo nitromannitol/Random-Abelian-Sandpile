@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.ViscosityWeakLaplace
-import Mathlib.Geometry.Manifold.PartitionOfUnity
+module
+
+public import RandomSandpile.Proofs.ViscosityWeakLaplace
+public import Mathlib.Geometry.Manifold.PartitionOfUnity
+
+@[expose] public section
 
 /-!
 # Distributional Laplacian with continuous forcing
@@ -50,7 +54,6 @@ theorem neg_integral_mul_le_integral_mul_laplacian_of_local_bound
       simp [hzero]
   linarith
 
-
 private theorem finite_oscillation_cover {d : ℕ} {U : Set (Rd d)} (hU : IsOpen U) {f ψ : Rd d → ℝ}
     (hf : ContinuousOn f U) (hc : HasCompactSupport ψ) (hψU : tsupport ψ ⊆ U)
     {ε : ℝ} (hε : 0 < ε) :
@@ -68,7 +71,6 @@ private theorem finite_oscillation_cover {d : ℕ} {U : Set (Rd d)} (hU : IsOpen
     change f x - ε < f x ∧ f x < f x + ε
     constructor <;> linarith
   exact hc.isCompact.elim_finite_subcover V hVo hcover
-
 
 private theorem finite_oscillation_partition {d : ℕ} {U : Set (Rd d)} (hU : IsOpen U) {f ψ : Rd d → ℝ}
     (hf : ContinuousOn f U) (hc : HasCompactSupport ψ) (hψU : tsupport ψ ⊆ U)
@@ -91,7 +93,6 @@ private theorem finite_oscillation_partition {d : ℕ} {U : Set (Rd d)} (hU : Is
     (I := 𝓘(ℝ, Rd d)) (isClosed_tsupport ψ) V hVo hcover
   exact ⟨s, ρ, hρ⟩
 
-
 private theorem partition_test_sum {d : ℕ} {ι : Type*} [Fintype ι] {ψ : Rd d → ℝ}
     (ρ : SmoothPartitionOfUnity ι 𝓘(ℝ, Rd d) (Rd d) (tsupport ψ)) :
     (∑ i, fun x => ψ x * ρ i x) = ψ := by
@@ -101,7 +102,6 @@ private theorem partition_test_sum {d : ℕ} {ι : Type*} [Fintype ι] {ψ : Rd 
   by_cases hx : x ∈ tsupport ψ
   · rw [← Finset.mul_sum, ← finsum_eq_sum_of_fintype, ρ.sum_eq_one hx, mul_one]
   · simp [image_eq_zero_of_notMem_tsupport hx]
-
 
 private theorem estimate_of_approximate_estimates {d : ℕ} {U : Set (Rd d)} {u f ψ : Rd d → ℝ}
     (hf : ContinuousOn f U) (hψ : ContDiff ℝ ∞ ψ) (hc : HasCompactSupport ψ)
@@ -130,7 +130,6 @@ private theorem estimate_of_approximate_estimates {d : ℕ} {U : Set (Rd d)} {u 
     ring
   rw [hsplit, integral_add hI (hIψ.const_mul ε), integral_const_mul] at he
   nlinarith
-
 
 private theorem integrable_mul_test {d : ℕ} {U : Set (Rd d)} {g φ : Rd d → ℝ}
     (hg : ContinuousOn g U) (hφ : ContDiff ℝ ∞ φ) (hc : HasCompactSupport φ)
@@ -167,7 +166,6 @@ private theorem estimate_of_finite_sum {d : ℕ} {U : Set (Rd d)} {u f ψ : Rd d
     rw [← map_sum, hsum]
   have h := Finset.sum_le_sum (s := Finset.univ) (fun i _ => hbound i)
   simpa only [Finset.sum_neg_distrib, hleft, hright] using h
-
 
 /-- A viscosity subsolution of `-Δu = f` is a distributional subsolution. -/
 theorem neg_integral_mul_le_integral_mul_laplacian

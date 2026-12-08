@@ -1,7 +1,11 @@
-import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityTranslates
-import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityFinite
-import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityBoxes
-import RandomSandpile.Proofs.Sec7.DivisibleHomogenize
+module
+
+public import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityTranslates
+public import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityFinite
+public import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityBoxes
+public import RandomSandpile.Proofs.Sec7.DivisibleHomogenize
+
+@[expose] public section
 
 /-!
 # Lemma 7.6(3): the Hessian trace bound in `W`

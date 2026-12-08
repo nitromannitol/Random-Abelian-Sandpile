@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceFstarDilation
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceFstarDilation
+
+@[expose] public section
 
 /-!
 # Theorem 9.2, `F*`-variant, at one dimension

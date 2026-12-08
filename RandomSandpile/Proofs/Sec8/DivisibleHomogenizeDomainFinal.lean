@@ -1,8 +1,12 @@
-import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainCubes
-import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainGradient
-import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainBoundaryExit
-import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainErgodic
-import RandomSandpile.Proofs.Sec8.DivisibleTheorem
+module
+
+public import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainCubes
+public import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainGradient
+public import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainBoundaryExit
+public import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainErgodic
+public import RandomSandpile.Proofs.Sec8.DivisibleTheorem
+
+@[expose] public section
 
 /-! # Lemma 8.1 and Theorem 8.2 from the Lawler-Limic input
 

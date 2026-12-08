@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec9.SingleSource
-import RandomSandpile.Proofs.Sec9.SingleSourceMinPrinciple
-import RandomSandpile.Proofs.Sec7.FlatTilted
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSource
+public import RandomSandpile.Proofs.Sec9.SingleSourceMinPrinciple
+public import RandomSandpile.Proofs.Sec7.FlatTilted
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 with the `μ*`-operator `F*` (no flatness, no density assumption)

@@ -1,4 +1,8 @@
-import RandomSandpile.Steps.Sec3.Burning
+module
+
+public import RandomSandpile.Steps.Sec3.Burning
+
+@[expose] public section
 
 /-!
 # Steps of Proposition 3.4 (a sandpile in which every site has toppled is recurrent)

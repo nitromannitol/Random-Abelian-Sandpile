@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeRadial
+module
+
+public import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeRadial
+
+@[expose] public section
 
 /-!
 # Discrete subharmonicity of `|z - w|^{-4d}` away from `w`

@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Steps
-import RandomSandpile.Proofs.Sec9.SingleSourceCompactness
-import RandomSandpile.Proofs.Sec9.OpenBoundaryComparison
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Steps
+public import RandomSandpile.Proofs.Sec9.SingleSourceCompactness
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryComparison
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: assembly

@@ -1,4 +1,8 @@
-import RandomSandpile.Steps.Sec9.RecurrentIdentificationFinite
+module
+
+public import RandomSandpile.Steps.Sec9.RecurrentIdentificationFinite
+
+@[expose] public section
 
 /-! # Distinguishing the operators at the zero background -/
 

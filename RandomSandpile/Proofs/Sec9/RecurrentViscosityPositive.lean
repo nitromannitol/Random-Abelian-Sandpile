@@ -1,9 +1,13 @@
-import RandomSandpile.Proofs.Sec9.RecurrentInteriorMax
-import RandomSandpile.Proofs.Sec9.RecurrentOperatorBasic
-import RandomSandpile.Proofs.Sec9.OpenBoundaryVisc
-import RandomSandpile.Proofs.Sec9.RecurrentCorrectorEquicontinuity
-import RandomSandpile.Proofs.Sec9.RecurrentCompactnessAssembly
-import RandomSandpile.Steps.Sec9.RecurrentComparison
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentInteriorMax
+public import RandomSandpile.Proofs.Sec9.RecurrentOperatorBasic
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryVisc
+public import RandomSandpile.Proofs.Sec9.RecurrentCorrectorEquicontinuity
+public import RandomSandpile.Proofs.Sec9.RecurrentCompactnessAssembly
+public import RandomSandpile.Steps.Sec9.RecurrentComparison
+
+@[expose] public section
 
 /-! # Viscosity inequalities on the positivity set -/
 

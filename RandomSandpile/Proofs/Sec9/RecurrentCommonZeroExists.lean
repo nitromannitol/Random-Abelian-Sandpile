@@ -1,7 +1,11 @@
-import RandomSandpile.Proofs.Sec9.RecurrentLipschitz
-import RandomSandpile.Proofs.Sec9.RecurrentSeparation
-import RandomSandpile.Proofs.Sec6.EffectiveOperatorBasicFinal
-import RandomSandpile.Proofs.Sec5.SubadditiveErgodicFinal
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentLipschitz
+public import RandomSandpile.Proofs.Sec9.RecurrentSeparation
+public import RandomSandpile.Proofs.Sec6.EffectiveOperatorBasicFinal
+public import RandomSandpile.Proofs.Sec5.SubadditiveErgodicFinal
+
+@[expose] public section
 
 /-! Existence of a common zero of the recurrent curvature densities. -/
 

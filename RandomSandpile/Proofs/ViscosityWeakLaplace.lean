@@ -1,9 +1,13 @@
-import RandomSandpile.Proofs.PegdenSmart
-import LatticeProb.Analysis.HessianAndViscosityEstimates.ViscositySubharmonic
-import LatticeProb.Analysis.HessianAndViscosityEstimates.ViscositySubMean
-import LatticeProb.Analysis.HessianAndViscosityEstimates.SubMeanValueDistribution
-import LatticeProb.Analysis.HessianAndViscosityEstimates.BoundedLaplacianDensity
-import Mathlib.Analysis.Calculus.BumpFunction.Normed
+module
+
+public import RandomSandpile.Proofs.PegdenSmart
+public import LatticeProb.Analysis.HessianAndViscosityEstimates.ViscositySubharmonic
+public import LatticeProb.Analysis.HessianAndViscosityEstimates.ViscositySubMean
+public import LatticeProb.Analysis.HessianAndViscosityEstimates.SubMeanValueDistribution
+public import LatticeProb.Analysis.HessianAndViscosityEstimates.BoundedLaplacianDensity
+public import Mathlib.Analysis.Calculus.BumpFunction.Normed
+
+@[expose] public section
 
 /-!
 # Viscosity solutions of `|Δu| ≤ K` are weak solutions of `Δu = s` with `|s| ≤ K`

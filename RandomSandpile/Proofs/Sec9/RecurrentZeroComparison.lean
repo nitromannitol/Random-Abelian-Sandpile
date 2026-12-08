@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec9.RecurrentOperatorBasic
-import RandomSandpile.Proofs.Sec7.FlatTiltedZero
-import RandomSandpile.Steps.Sec9.RecurrentZeroBackground
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentOperatorBasic
+public import RandomSandpile.Proofs.Sec7.FlatTiltedZero
+public import RandomSandpile.Steps.Sec9.RecurrentZeroBackground
+
+@[expose] public section
 
 /-! # Distinguishing the recurrent operator on low backgrounds -/
 

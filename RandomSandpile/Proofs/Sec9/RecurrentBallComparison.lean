@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentContactComparison
-import RandomSandpile.Steps.Sec7.Flat
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentContactComparison
+public import RandomSandpile.Steps.Sec7.Flat
+
+@[expose] public section
 
 /-! Quantitative recurrent comparison on lattice balls. -/
 

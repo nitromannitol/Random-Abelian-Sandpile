@@ -1,5 +1,9 @@
-import RandomSandpile.Draft.Section9Recurrent
-import RandomSandpile.Proofs.Sec9.SingleSource
+module
+
+public import RandomSandpile.Draft.Section9Recurrent
+public import RandomSandpile.Proofs.Sec9.SingleSource
+
+@[expose] public section
 
 /-! # Reduction of C13 to recurrent compactness and comparison steps
 

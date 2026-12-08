@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentShift
-import RandomSandpile.Proofs.Sec9.SingleSourceFstarLattice
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentShift
+public import RandomSandpile.Proofs.Sec9.SingleSourceFstarLattice
+
+@[expose] public section
 
 /-! Recurrent comparison after rounding a real affine function. -/
 

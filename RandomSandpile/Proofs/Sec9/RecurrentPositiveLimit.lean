@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentOdometerExhaustion
-import RandomSandpile.Steps.Sec9.RecurrentComparison
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentOdometerExhaustion
+public import RandomSandpile.Steps.Sec9.RecurrentComparison
+
+@[expose] public section
 
 /-! # Recurrent odometers on compact subsets of the positivity set -/
 

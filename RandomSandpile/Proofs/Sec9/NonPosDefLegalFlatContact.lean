@@ -1,7 +1,11 @@
-import RandomSandpile.Proofs.Sec9.NonPosDefLegalFlatSteps
-import RandomSandpile.Proofs.FinalSteps
-import RandomSandpile.Proofs.Sec3.LeastAction
-import RandomSandpile.Infra.ConcaveEnvelope
+module
+
+public import RandomSandpile.Proofs.Sec9.NonPosDefLegalFlatSteps
+public import RandomSandpile.Proofs.FinalSteps
+public import RandomSandpile.Proofs.Sec3.LeastAction
+public import RandomSandpile.Infra.ConcaveEnvelope
+
+@[expose] public section
 
 /-!
 # Operator fact (11): contact bend and least-action comparison

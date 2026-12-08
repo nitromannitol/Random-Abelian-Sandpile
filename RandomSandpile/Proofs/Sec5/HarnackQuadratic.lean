@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec5.HarnackQuadraticBox
+module
+
+public import RandomSandpile.Proofs.Sec5.HarnackQuadraticBox
+
+@[expose] public section
 
 /-! # Proposition 5.2 (quadratic growth from the discrete Harnack inequality)
 

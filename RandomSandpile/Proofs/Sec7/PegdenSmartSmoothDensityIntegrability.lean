@@ -1,4 +1,8 @@
-import RandomSandpile.Inputs.PegdenSmartProp25
+module
+
+public import RandomSandpile.Inputs.PegdenSmartProp25
+
+@[expose] public section
 
 /-!
 # Integrability of smooth test pairings

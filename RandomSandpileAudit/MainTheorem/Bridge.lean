@@ -1,7 +1,11 @@
-import Mathlib
-import RandomSandpile.Proofs.FinalSteps
-import RandomSandpile.Proofs.Sec7.PegdenSmartAdapter
-import RandomSandpileAudit.MainTheorem.SolutionBasic
+module
+
+public import Mathlib
+public import RandomSandpile.Proofs.FinalSteps
+public import RandomSandpile.Proofs.Sec7.PegdenSmartAdapter
+public import RandomSandpileAudit.MainTheorem.SolutionBasic
+
+@[expose] public section
 
 /-!
 # Bridge: the restated main statement is the library's

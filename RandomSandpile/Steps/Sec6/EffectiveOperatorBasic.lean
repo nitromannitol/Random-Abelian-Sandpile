@@ -1,7 +1,11 @@
-import RandomSandpile.Draft.Section6
-import RandomSandpile.Steps.Sec6.MuMonotone
-import RandomSandpile.Steps.Sec6.MuLipschitz
-import RandomSandpile.Proofs.Sec5.MuBounded
+module
+
+public import RandomSandpile.Draft.Section6
+public import RandomSandpile.Steps.Sec6.MuMonotone
+public import RandomSandpile.Steps.Sec6.MuLipschitz
+public import RandomSandpile.Proofs.Sec5.MuBounded
+
+@[expose] public section
 
 /-! # Carving of Lemma 6.4 (`EffectiveOperatorBasicStmt`)
 

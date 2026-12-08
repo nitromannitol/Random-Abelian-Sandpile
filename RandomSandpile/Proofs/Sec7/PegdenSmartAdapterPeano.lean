@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec7.MainTheoremUniqueness
-import RandomSandpile.Infra.Touching
+module
+
+public import RandomSandpile.Proofs.Sec7.MainTheoremUniqueness
+public import RandomSandpile.Infra.Touching
+
+@[expose] public section
 
 /-!
 # Second-order Peano expansions: algebra

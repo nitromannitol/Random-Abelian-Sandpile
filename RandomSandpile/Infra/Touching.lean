@@ -1,5 +1,9 @@
-import RandomSandpile.Inputs.Proposed
-import RandomSandpile.Inputs.Alexandrov
+module
+
+public import RandomSandpile.Inputs.Proposed
+public import RandomSandpile.Inputs.Alexandrov
+
+@[expose] public section
 
 /-!
 # The touching lemma of Pegden and Smart (Prop 2.5): decomposition

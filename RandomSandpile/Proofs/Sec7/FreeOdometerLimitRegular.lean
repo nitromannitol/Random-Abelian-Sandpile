@@ -1,9 +1,13 @@
-import RandomSandpile.Proofs.Sec7.MainTheoremUInterior
-import RandomSandpile.Proofs.Sec7.LimitObstacleGamma
-import RandomSandpile.Proofs.Sec7.MainTheoremViscEff
-import RandomSandpile.Proofs.Sec7.MainTheoremUniqueness
-import RandomSandpile.Proofs.Sec5.MuBounded
-import RandomSandpile.Steps.Sec7.PegdenSmartRegularity
+module
+
+public import RandomSandpile.Proofs.Sec7.MainTheoremUInterior
+public import RandomSandpile.Proofs.Sec7.LimitObstacleGamma
+public import RandomSandpile.Proofs.Sec7.MainTheoremViscEff
+public import RandomSandpile.Proofs.Sec7.MainTheoremUniqueness
+public import RandomSandpile.Proofs.Sec5.MuBounded
+public import RandomSandpile.Steps.Sec7.PegdenSmartRegularity
+
+@[expose] public section
 
 /-! # Regularity of the limits of rescaled free odometers
 

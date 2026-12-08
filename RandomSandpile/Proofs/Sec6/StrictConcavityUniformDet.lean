@@ -1,4 +1,8 @@
-import RandomSandpile.Defs.Lattice
+module
+
+public import RandomSandpile.Defs.Lattice
+
+@[expose] public section
 
 /-! # Step L2-C, part 3: the Jacobian of a Lipschitz map with large images of balls
 

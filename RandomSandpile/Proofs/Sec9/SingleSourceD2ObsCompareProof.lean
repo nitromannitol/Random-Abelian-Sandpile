@@ -1,7 +1,11 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2PerronEnvelope
-import RandomSandpile.Proofs.Sec9.SingleSourceD2ObsCompare
-import RandomSandpile.Proofs.Sec9.OpenBoundaryComparison
-import RandomSandpile.Infra.SupConvolution
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2PerronEnvelope
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2ObsCompare
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryComparison
+public import RandomSandpile.Infra.SupConvolution
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: comparison for the obstacle problem from Alexandrov's theorem

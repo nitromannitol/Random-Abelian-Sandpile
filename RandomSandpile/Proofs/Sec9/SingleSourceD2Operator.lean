@@ -1,9 +1,13 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Super
-import RandomSandpile.Proofs.Sec9.SingleSourceD2TraceLower
-import RandomSandpile.Proofs.Sec5.ABP
-import RandomSandpile.Proofs.Sec6.StrictConcavityNearMax
-import RandomSandpile.Proofs.Sec6.StrictConcavityBall
-import RandomSandpile.Proofs.Sec3.Burning
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Super
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2TraceLower
+public import RandomSandpile.Proofs.Sec5.ABP
+public import RandomSandpile.Proofs.Sec6.StrictConcavityNearMax
+public import RandomSandpile.Proofs.Sec6.StrictConcavityBall
+public import RandomSandpile.Proofs.Sec3.Burning
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: `F̄ ≤ F*`

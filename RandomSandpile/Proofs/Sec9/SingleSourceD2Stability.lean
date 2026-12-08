@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Approx
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Approx
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: stability of supersolutions

@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2ViscWeakRep
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2ViscWeakRep
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: a radial test function for dyadic averages

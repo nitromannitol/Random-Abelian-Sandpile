@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec7.PegdenSmartLocalTestHessianEntry
-import RandomSandpile.Proofs.Sec7.PegdenSmartAdapterWeak
+module
+
+public import RandomSandpile.Proofs.Sec7.PegdenSmartLocalTestHessianEntry
+public import RandomSandpile.Proofs.Sec7.PegdenSmartAdapterWeak
+
+@[expose] public section
 
 /-! # Support of the Hessian of a zero-extended local test
 

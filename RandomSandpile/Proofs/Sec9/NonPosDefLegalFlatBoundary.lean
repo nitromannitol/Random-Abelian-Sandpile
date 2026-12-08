@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.NonPosDefLegalFlatGeom3
-import RandomSandpile.Proofs.Sec9.NonPosDefLegalFlat
+module
+
+public import RandomSandpile.Proofs.Sec9.NonPosDefLegalFlatGeom3
+public import RandomSandpile.Proofs.Sec9.NonPosDefLegalFlat
+
+@[expose] public section
 
 /-!
 # Operator fact (11): the boundary minimum estimate

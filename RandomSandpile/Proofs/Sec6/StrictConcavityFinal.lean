@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec6.StrictConcavitySemiconvex
-import RandomSandpile.Proofs.Sec6.StrictConcavityUniform
-import RandomSandpile.Proofs.Sec5.SubadditiveErgodic
+module
+
+public import RandomSandpile.Proofs.Sec6.StrictConcavitySemiconvex
+public import RandomSandpile.Proofs.Sec6.StrictConcavityUniform
+public import RandomSandpile.Proofs.Sec5.SubadditiveErgodic
+
+@[expose] public section
 
 /-! # Lemmas 6.2' and 6.3 from Lemma 5.5
 

@@ -1,4 +1,8 @@
-import RandomSandpile.Draft.Section7
+module
+
+public import RandomSandpile.Draft.Section7
+
+@[expose] public section
 
 /-!
 # Steps of Lemma 7.1 (one-dimensional toppling)

@@ -1,5 +1,9 @@
-import RandomSandpile.Draft.Section9PartialV2
-import RandomSandpile.Proofs.Sec7.FlatTiltedZero
+module
+
+public import RandomSandpile.Draft.Section9PartialV2
+public import RandomSandpile.Proofs.Sec7.FlatTiltedZero
+
+@[expose] public section
 
 /-!
 # Section 9, version 2: relation to the flatness hypothesis

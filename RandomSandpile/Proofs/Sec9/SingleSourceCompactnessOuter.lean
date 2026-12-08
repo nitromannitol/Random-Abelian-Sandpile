@@ -1,7 +1,11 @@
-import LatticeProb.Sandpile.RadiusConsequences
-import RandomSandpile.Infra.Rossin
-import RandomSandpile.Proofs.Sec9.SingleSource
-import RandomSandpile.Proofs.Sec9.SingleSourceCompactnessSteps
+module
+
+public import LatticeProb.Sandpile.RadiusConsequences
+public import RandomSandpile.Infra.Rossin
+public import RandomSandpile.Proofs.Sec9.SingleSource
+public import RandomSandpile.Proofs.Sec9.SingleSourceCompactnessSteps
+
+@[expose] public section
 
 /-! # Theorem 9.2: the outer bound `SSOuterBoundStmt` from Fey-Levine-Peres
 

@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2ViscWeakGe
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2ViscWeakGe
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: from distributional Laplacian bounds to a weak Laplacian (part 3)

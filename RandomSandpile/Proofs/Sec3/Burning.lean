@@ -1,6 +1,10 @@
-import RandomSandpile.Steps.Sec3.Burning
-import RandomSandpile.Proofs.Sec3.LeastAction
-import LatticeProb.Sandpile.LeastAction
+module
+
+public import RandomSandpile.Steps.Sec3.Burning
+public import RandomSandpile.Proofs.Sec3.LeastAction
+public import LatticeProb.Sandpile.LeastAction
+
+@[expose] public section
 
 /-!
 # Proof of Proposition 3.3 (burning: maximum and comparison principles)

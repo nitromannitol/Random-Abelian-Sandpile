@@ -1,5 +1,9 @@
-import RandomSandpile.Infra.SubadditiveCentredBoxes
-import RandomSandpile.Proofs.Sec5.SubadditiveErgodic
+module
+
+public import RandomSandpile.Infra.SubadditiveCentredBoxes
+public import RandomSandpile.Proofs.Sec5.SubadditiveErgodic
+
+@[expose] public section
 
 /-!
 # Proposition 5.3 and Lemma 5.5

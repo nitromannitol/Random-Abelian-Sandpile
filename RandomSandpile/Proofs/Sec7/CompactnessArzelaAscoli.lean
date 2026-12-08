@@ -1,4 +1,8 @@
-import RandomSandpile.Defs.Lattice
+module
+
+public import RandomSandpile.Defs.Lattice
+
+@[expose] public section
 
 /-!
 # Arzelà–Ascoli for asymptotically equicontinuous sequences (Step S4 of Lemma 7.2)

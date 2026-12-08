@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec9.RecurrentNoForbidden
-import RandomSandpile.Steps.Sec5.MuConvergence
-import RandomSandpile.Proofs.Sec5.MuBounded
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentNoForbidden
+public import RandomSandpile.Steps.Sec5.MuConvergence
+public import RandomSandpile.Proofs.Sec5.MuBounded
+
+@[expose] public section
 
 /-! Subadditivity and locality of recurrent upper gradient measures. -/
 

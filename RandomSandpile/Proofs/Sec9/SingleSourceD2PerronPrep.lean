@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2BarrierLe
-import RandomSandpile.Proofs.Sec9.SingleSourceD2ObsCompare
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2BarrierLe
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2ObsCompare
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: ingredients of Perron's method on annuli

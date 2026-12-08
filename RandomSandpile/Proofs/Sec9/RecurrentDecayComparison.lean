@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec9.RecurrentLimitDecay
-import RandomSandpile.Proofs.Sec9.RecurrentOperatorBasic
-import RandomSandpile.Proofs.Sec9.SingleSourceLimitMinimal
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentLimitDecay
+public import RandomSandpile.Proofs.Sec9.RecurrentOperatorBasic
+public import RandomSandpile.Proofs.Sec9.SingleSourceLimitMinimal
+
+@[expose] public section
 
 /-! # Punctured-domain comparison under vanishing tails
 

@@ -1,4 +1,8 @@
-import RandomSandpile.Defs.Green
+module
+
+public import RandomSandpile.Defs.Green
+
+@[expose] public section
 
 /-!
 # The random divisible sandpile (Section 8)

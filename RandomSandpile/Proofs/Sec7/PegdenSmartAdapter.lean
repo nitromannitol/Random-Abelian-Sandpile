@@ -1,7 +1,11 @@
-import RandomSandpile.Proofs.Sec7.PegdenSmartAdapterWeak
-import RandomSandpile.Proofs.Sec7.PegdenSmartRestrictedWeakSubtraction
-import RandomSandpile.Proofs.Sec7.PegdenSmartAdapterVisc
-import RandomSandpile.Inputs.Proposed
+module
+
+public import RandomSandpile.Proofs.Sec7.PegdenSmartAdapterWeak
+public import RandomSandpile.Proofs.Sec7.PegdenSmartRestrictedWeakSubtraction
+public import RandomSandpile.Proofs.Sec7.PegdenSmartAdapterVisc
+public import RandomSandpile.Inputs.Proposed
+
+@[expose] public section
 
 /-!
 # `PegdenSmartTouchingStmt` from Pegden-Smart's Propositions 2.4 and 2.5

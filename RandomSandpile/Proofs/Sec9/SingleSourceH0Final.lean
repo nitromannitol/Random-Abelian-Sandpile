@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceH0Main
-import RandomSandpile.Proofs.Sec9.SingleSourceH0HighStable
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceH0Main
+public import RandomSandpile.Proofs.Sec9.SingleSourceH0HighStable
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 with `H(0) = 0`: final statements

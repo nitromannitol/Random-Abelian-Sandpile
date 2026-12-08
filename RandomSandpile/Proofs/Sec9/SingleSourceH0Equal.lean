@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceH0Operator
-import RandomSandpile.Proofs.Sec9.SingleSourceThresholdZero
-import RandomSandpile.Proofs.Sec9.SingleSourceFlatnessStar
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceH0Operator
+public import RandomSandpile.Proofs.Sec9.SingleSourceThresholdZero
+public import RandomSandpile.Proofs.Sec9.SingleSourceFlatnessStar
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 for `d ≥ 3` with `H(0) = 0`: `F̄ = F*`

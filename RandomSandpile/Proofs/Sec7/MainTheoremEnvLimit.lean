@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec7.MainTheoremEnv
+module
+
+public import RandomSandpile.Proofs.Sec7.MainTheoremEnv
+
+@[expose] public section
 
 /-!
 # Theorem 1.1, step: `EnvWeakStarStmt`

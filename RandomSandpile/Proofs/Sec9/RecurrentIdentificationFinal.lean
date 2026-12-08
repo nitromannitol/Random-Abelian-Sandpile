@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentIdentificationClosed
-import RandomSandpile.Proofs.Sec9.RecurrentCommonZero
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentIdentificationClosed
+public import RandomSandpile.Proofs.Sec9.RecurrentCommonZero
+
+@[expose] public section
 
 /-! Identification of the recurrent effective operator on recurrent backgrounds. -/
 

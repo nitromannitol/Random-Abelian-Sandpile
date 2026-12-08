@@ -1,7 +1,11 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceFlatness
-import RandomSandpile.Proofs.Sec7.FlatTiltedZero
-import RandomSandpile.Steps.Sec9.OpenBoundary
-import RandomSandpile.Proofs.Sec9.SingleSourceCompactnessSteps
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceFlatness
+public import RandomSandpile.Proofs.Sec7.FlatTiltedZero
+public import RandomSandpile.Steps.Sec9.OpenBoundary
+public import RandomSandpile.Proofs.Sec9.SingleSourceCompactnessSteps
+
+@[expose] public section
 
 /-!
 # The operator `F*(M) = sup {l : μ*(l, M) > 0}` and the minimality step

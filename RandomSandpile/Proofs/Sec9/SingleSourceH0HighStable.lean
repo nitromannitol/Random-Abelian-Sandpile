@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceThresholdZero
-import RandomSandpile.Proofs.Sec5.MuBounded
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceThresholdZero
+public import RandomSandpile.Proofs.Sec5.MuBounded
+
+@[expose] public section
 
 /-!
 # `H(0) = 0` for the high stable backgrounds `d ≤ η ≤ 2d - 2`

@@ -1,8 +1,12 @@
-import Mathlib
-import RandomSandpile.Proofs.FinalSteps
-import RandomSandpile.Proofs.Sec7.PegdenSmartAdapter
-import RandomSandpileAudit.MainTheorem.SolutionBasic
-import RandomSandpileAudit.MainTheorem.Bridge
+module
+
+public import Mathlib
+public import RandomSandpile.Proofs.FinalSteps
+public import RandomSandpile.Proofs.Sec7.PegdenSmartAdapter
+public import RandomSandpileAudit.MainTheorem.SolutionBasic
+public import RandomSandpileAudit.MainTheorem.Bridge
+
+@[expose] public section
 
 /-!
 # Solution: the main theorem from the library

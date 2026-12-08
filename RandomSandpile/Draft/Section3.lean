@@ -1,4 +1,8 @@
-import RandomSandpile.Defs.Toppling
+module
+
+public import RandomSandpile.Defs.Toppling
+
+@[expose] public section
 
 /-!
 # Section 3: the discrete sandpile PDE (Propositions 3.1-3.4)

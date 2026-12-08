@@ -1,5 +1,9 @@
-import RandomSandpile.Steps.Sec7.DivisibleHomogenize
-import RandomSandpile.Proofs.Sec7.OdometerLowerBound
+module
+
+public import RandomSandpile.Steps.Sec7.DivisibleHomogenize
+public import RandomSandpile.Proofs.Sec7.OdometerLowerBound
+
+@[expose] public section
 
 /-!
 # Proofs of the Green potential bounds `GreenBallExitTimeStmt` and `GreenBallBoundaryLayerStmt`

@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentMonotone
-import RandomSandpile.Steps.Sec6.MuLipschitz
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentMonotone
+public import RandomSandpile.Steps.Sec6.MuLipschitz
+
+@[expose] public section
 
 /-! Finite-volume curvature shift for recurrent competitors. -/
 

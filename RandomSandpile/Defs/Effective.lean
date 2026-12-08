@@ -1,5 +1,9 @@
-import RandomSandpile.Defs.Mu
-import RandomSandpile.Defs.Environment
+module
+
+public import RandomSandpile.Defs.Mu
+public import RandomSandpile.Defs.Environment
+
+@[expose] public section
 
 /-! # The deterministic limits `μ(l, M)`, `μ*(l, M)` and the effective operators `F̄_η`, `F̄_0`
 

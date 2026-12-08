@@ -1,15 +1,19 @@
-import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianLpReduction
-import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianLpCover
-import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianLpScale
-import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianLpL2
-import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianLpEnergy
-import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianLpIdentity
-import RandomSandpile.Proofs.HessianAdapterL6
-import RandomSandpile.Proofs.HessianAdapterL7
-import RandomSandpile.Proofs.HessianAdapterL8
-import RandomSandpile.Proofs.HessianAdapterL9
-import RandomSandpile.Proofs.HessianAdapterL10
-import RandomSandpile.Proofs.HessianAdapterL11
+module
+
+public import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianLpReduction
+public import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianLpCover
+public import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianLpScale
+public import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianLpL2
+public import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianLpEnergy
+public import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianLpIdentity
+public import RandomSandpile.Proofs.HessianAdapterL6
+public import RandomSandpile.Proofs.HessianAdapterL7
+public import RandomSandpile.Proofs.HessianAdapterL8
+public import RandomSandpile.Proofs.HessianAdapterL9
+public import RandomSandpile.Proofs.HessianAdapterL10
+public import RandomSandpile.Proofs.HessianAdapterL11
+
+@[expose] public section
 
 /-!
 # The Hessian Lᵖ estimate

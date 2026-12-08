@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Equicont
-import RandomSandpile.Inputs.CrandallIshiiLions
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Equicont
+public import RandomSandpile.Inputs.CrandallIshiiLions
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: jets and test functions

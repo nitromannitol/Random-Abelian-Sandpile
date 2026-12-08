@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2FamilyPrep
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Stability
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Ascoli
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2FamilyPrep
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Stability
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Ascoli
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: the regularized family

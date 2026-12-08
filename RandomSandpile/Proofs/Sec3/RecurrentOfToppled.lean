@@ -1,5 +1,9 @@
-import RandomSandpile.Steps.Sec3.RecurrentOfToppled
-import RandomSandpile.Proofs.Sec3.Burning
+module
+
+public import RandomSandpile.Steps.Sec3.RecurrentOfToppled
+public import RandomSandpile.Proofs.Sec3.Burning
+
+@[expose] public section
 
 /-!
 # Proof of Proposition 3.4 (a sandpile in which every site has toppled is recurrent)

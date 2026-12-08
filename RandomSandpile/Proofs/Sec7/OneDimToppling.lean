@@ -1,4 +1,8 @@
-import RandomSandpile.Steps.Sec7.OneDimToppling
+module
+
+public import RandomSandpile.Steps.Sec7.OneDimToppling
+
+@[expose] public section
 
 /-!
 # Proof of Lemma 7.1 (one-dimensional toppling)

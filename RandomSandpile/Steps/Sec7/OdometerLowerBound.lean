@@ -1,5 +1,9 @@
-import RandomSandpile.Draft.Section7
-import RandomSandpile.Steps.Sec3.LeastAction
+module
+
+public import RandomSandpile.Draft.Section7
+public import RandomSandpile.Steps.Sec3.LeastAction
+
+@[expose] public section
 
 /-!
 # Steps of Lemma 7.4 (a lower bound on the odometer)

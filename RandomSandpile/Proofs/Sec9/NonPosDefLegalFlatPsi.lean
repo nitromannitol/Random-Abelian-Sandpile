@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.NonPosDefLegalFlatStable
+module
+
+public import RandomSandpile.Proofs.Sec9.NonPosDefLegalFlatStable
+
+@[expose] public section
 
 /-!
 # Operator fact (11): the integer concave correction `ψ_s`

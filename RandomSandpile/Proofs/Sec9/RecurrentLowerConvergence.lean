@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec9.RecurrentConvergence
-import RandomSandpile.Proofs.Sec9.RecurrentMuStar
-import RandomSandpile.Steps.Sec6.MuLipschitz
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentConvergence
+public import RandomSandpile.Proofs.Sec9.RecurrentMuStar
+public import RandomSandpile.Steps.Sec6.MuLipschitz
+
+@[expose] public section
 
 /-! The recurrent lower density agrees with the standard lower density. -/
 

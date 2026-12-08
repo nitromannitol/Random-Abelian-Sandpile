@@ -1,5 +1,9 @@
-import RandomSandpile.Draft.Section5
-import RandomSandpile.Proofs.Sec5.MuBounded
+module
+
+public import RandomSandpile.Draft.Section5
+public import RandomSandpile.Proofs.Sec5.MuBounded
+
+@[expose] public section
 
 /-! # Lemma 5.5 (almost sure convergence of `μ` and `μ*`): proof steps
 

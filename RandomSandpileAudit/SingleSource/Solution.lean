@@ -1,7 +1,11 @@
-import Mathlib
-import RandomSandpile.Assembly.Main
-import RandomSandpileAudit.SingleSource.SolutionBasic
-import RandomSandpileAudit.SingleSource.Bridge
+module
+
+public import Mathlib
+public import RandomSandpile.Assembly.Main
+public import RandomSandpileAudit.SingleSource.SolutionBasic
+public import RandomSandpileAudit.SingleSource.Bridge
+
+@[expose] public section
 
 /-!
 # Solution: the recurrent single-source theorem (Theorem 9.2, corrected)

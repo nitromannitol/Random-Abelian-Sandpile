@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentMassUniform
-import RandomSandpile.Proofs.Sec6.MuLipschitzShell
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentMassUniform
+public import RandomSandpile.Proofs.Sec6.MuLipschitzShell
+
+@[expose] public section
 
 /-! Annular mass bounds for recurrent perturbed functions. -/
 

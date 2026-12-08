@@ -1,4 +1,8 @@
-import RandomSandpile.Defs.Green
+module
+
+public import RandomSandpile.Defs.Green
+
+@[expose] public section
 
 /-!
 # Symmetry of the killed Green's function and the Poisson equation in the second variable

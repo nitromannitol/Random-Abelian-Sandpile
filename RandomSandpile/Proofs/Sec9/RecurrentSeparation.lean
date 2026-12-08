@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec9.RecurrentSeparationFinite
-import RandomSandpile.Proofs.Sec9.RecurrentContact
-import RandomSandpile.Proofs.Sec5.HarnackQuadratic
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentSeparationFinite
+public import RandomSandpile.Proofs.Sec9.RecurrentContact
+public import RandomSandpile.Proofs.Sec5.HarnackQuadratic
+
+@[expose] public section
 
 /-! Separation of the recurrent upper and lower curvature densities. -/
 

@@ -1,5 +1,9 @@
-import RandomSandpile.Inputs.Proposed
-import LatticeProb.Walk.HarmonicDifference.Estimate
+module
+
+public import RandomSandpile.Inputs.Proposed
+public import LatticeProb.Walk.HarmonicDifference.Estimate
+
+@[expose] public section
 
 /-! # Harmonic difference estimate
 

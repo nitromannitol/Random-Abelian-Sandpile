@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec7.PegdenSmartSmoothPairingRestriction
+module
+
+public import RandomSandpile.Proofs.Sec7.PegdenSmartSmoothPairingRestriction
+
+@[expose] public section
 
 /-!
 # Subtraction of weak solutions with locally bounded densities

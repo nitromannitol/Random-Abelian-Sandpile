@@ -1,12 +1,16 @@
-import RandomSandpile.Proofs.Sec7.Compactness
-import RandomSandpile.Proofs.Sec7.MainTheoremUniqueness
-import RandomSandpile.Proofs.Sec7.MainTheoremSandpile
-import RandomSandpile.Proofs.Sec7.MainTheoremViscEff
-import RandomSandpile.Proofs.Sec7.MainTheoremLap
-import RandomSandpile.Proofs.Sec7.MainTheoremWeakStar
-import RandomSandpile.Proofs.Sec7.MainTheoremEnvLimit
-import RandomSandpile.Proofs.Sec7.LimitObstacle
-import RandomSandpile.Proofs.Sec7.PegdenSmartRegularity
+module
+
+public import RandomSandpile.Proofs.Sec7.Compactness
+public import RandomSandpile.Proofs.Sec7.MainTheoremUniqueness
+public import RandomSandpile.Proofs.Sec7.MainTheoremSandpile
+public import RandomSandpile.Proofs.Sec7.MainTheoremViscEff
+public import RandomSandpile.Proofs.Sec7.MainTheoremLap
+public import RandomSandpile.Proofs.Sec7.MainTheoremWeakStar
+public import RandomSandpile.Proofs.Sec7.MainTheoremEnvLimit
+public import RandomSandpile.Proofs.Sec7.LimitObstacle
+public import RandomSandpile.Proofs.Sec7.PegdenSmartRegularity
+
+@[expose] public section
 
 /-!
 # Theorem 1.1 from the steps

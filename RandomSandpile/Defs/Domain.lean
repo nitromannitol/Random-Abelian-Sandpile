@@ -1,4 +1,8 @@
-import RandomSandpile.Defs.Lattice
+module
+
+public import RandomSandpile.Defs.Lattice
+
+@[expose] public section
 
 /-!
 # Bounded Lipschitz domains

@@ -1,4 +1,8 @@
-import RandomSandpile.Steps.Sec5.MuConvergence
+module
+
+public import RandomSandpile.Steps.Sec5.MuConvergence
+
+@[expose] public section
 
 /-!
 # Lemma 5.5, Steps 4-5: the unit ball is a Lipschitz domain; `nW ∩ ℤ^d` is finite

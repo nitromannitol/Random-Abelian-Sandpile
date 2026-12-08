@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec6.StrictConcavityCompact
+module
+
+public import RandomSandpile.Proofs.Sec6.StrictConcavityCompact
+
+@[expose] public section
 
 /-! # Lemma 6.2', step L2-0: basic properties of limits of rescaled envelopes
 

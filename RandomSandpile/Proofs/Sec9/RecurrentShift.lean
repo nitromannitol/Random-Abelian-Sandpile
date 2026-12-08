@@ -1,6 +1,10 @@
-import RandomSandpile.Defs.Recurrent
-import RandomSandpile.Steps.Sec3.Burning
-import RandomSandpile.Proofs.Sec3.Burning
+module
+
+public import RandomSandpile.Defs.Recurrent
+public import RandomSandpile.Steps.Sec3.Burning
+public import RandomSandpile.Proofs.Sec3.Burning
+
+@[expose] public section
 
 /-! Recurrent comparison is invariant under adding an integer harmonic function. -/
 

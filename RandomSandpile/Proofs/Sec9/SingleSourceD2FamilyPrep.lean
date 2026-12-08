@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Perron
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Perron
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: tools for shrinking the source circle

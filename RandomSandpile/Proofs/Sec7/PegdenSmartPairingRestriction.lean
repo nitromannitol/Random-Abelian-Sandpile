@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec7.PegdenSmartAdapterWeak
-import RandomSandpile.Proofs.Sec7.PegdenSmartDensityTestIntegrability
+module
+
+public import RandomSandpile.Proofs.Sec7.PegdenSmartAdapterWeak
+public import RandomSandpile.Proofs.Sec7.PegdenSmartDensityTestIntegrability
+
+@[expose] public section
 
 /-!
 # Restriction of weak-solution pairings

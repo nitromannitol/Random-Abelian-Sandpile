@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentMu
-import RandomSandpile.Steps.Sec9.RecurrentIdentificationFinite
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentMu
+public import RandomSandpile.Steps.Sec9.RecurrentIdentificationFinite
+
+@[expose] public section
 
 /-! Recurrent backgrounds identify the finite-volume upper gradient measures. -/
 

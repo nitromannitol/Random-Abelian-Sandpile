@@ -1,8 +1,12 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceFstarDilation
-import RandomSandpile.Proofs.Sec9.SingleSourceD2StarDim
-import RandomSandpile.Draft.Section9
-import RandomSandpile.Inputs.PegdenSmartProp25
-import RandomSandpile.Inputs.CrandallIshiiLions
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceFstarDilation
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2StarDim
+public import RandomSandpile.Draft.Section9
+public import RandomSandpile.Inputs.PegdenSmartProp25
+public import RandomSandpile.Inputs.CrandallIshiiLions
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: step statements and the top-level reduction

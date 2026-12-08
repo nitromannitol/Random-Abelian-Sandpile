@@ -1,4 +1,8 @@
-import RandomSandpile.Steps.Sec6.StrictConcavity
+module
+
+public import RandomSandpile.Steps.Sec6.StrictConcavity
+
+@[expose] public section
 
 /-! # Lemma 6.2 (`β`-dependent form): proofs of the steps
 

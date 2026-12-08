@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentBound
-import RandomSandpile.Proofs.Sec9.StabLift
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentBound
+public import RandomSandpile.Proofs.Sec9.StabLift
+
+@[expose] public section
 
 /-! Finite-volume lower gradient measures for recurrent perturbations. -/
 

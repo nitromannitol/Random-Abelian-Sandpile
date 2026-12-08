@@ -1,9 +1,13 @@
-import RandomSandpile.Assembly.Main
-import RandomSandpile.Assembly.FeyLevinePeresTerminal
-import RandomSandpile.Assembly.OpenOdometer
-import RandomSandpile.Proofs.Sec7.PegdenSmartTouchingTrace
-import RandomSandpile.Proofs.PegdenSmartProp25
-import RandomSandpile.Proofs.IshiiLaplacian
+module
+
+public import RandomSandpile.Assembly.Main
+public import RandomSandpile.Assembly.FeyLevinePeresTerminal
+public import RandomSandpile.Assembly.OpenOdometer
+public import RandomSandpile.Proofs.Sec7.PegdenSmartTouchingTrace
+public import RandomSandpile.Proofs.PegdenSmartProp25
+public import RandomSandpile.Proofs.IshiiLaplacian
+
+@[expose] public section
 
 /-! The axiom report of every numbered result of the paper and selected cited results;
 `scripts/check_axioms.py` checks it.

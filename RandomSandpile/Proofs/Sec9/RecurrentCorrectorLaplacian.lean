@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec9.RecurrentCompactnessLap
-import RandomSandpile.Proofs.Sec9.RecurrentCorrectorBoxBoundary
-import RandomSandpile.Proofs.Sec9.OpenBoundaryCompactness
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentCompactnessLap
+public import RandomSandpile.Proofs.Sec9.RecurrentCorrectorBoxBoundary
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryCompactness
+
+@[expose] public section
 
 /-! # The discrete Poisson equation for recurrent correctors -/
 

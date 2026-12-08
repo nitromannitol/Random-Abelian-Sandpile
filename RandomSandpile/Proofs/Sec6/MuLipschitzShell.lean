@@ -1,7 +1,11 @@
-import RandomSandpile.Proofs.Sec6.StrictConcavity
-import RandomSandpile.Proofs.Sec5.MuConvergenceRestrict
-import RandomSandpile.Proofs.Sec6.MuLipschitz
-import RandomSandpile.Proofs.Sec6.MuLipschitzAnnulus
+module
+
+public import RandomSandpile.Proofs.Sec6.StrictConcavity
+public import RandomSandpile.Proofs.Sec5.MuConvergenceRestrict
+public import RandomSandpile.Proofs.Sec6.MuLipschitz
+public import RandomSandpile.Proofs.Sec6.MuLipschitzAnnulus
+
+@[expose] public section
 
 /-! # The shell estimate from Lemma 5.5
 

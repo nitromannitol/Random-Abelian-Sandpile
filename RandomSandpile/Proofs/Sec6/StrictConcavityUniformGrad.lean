@@ -1,4 +1,8 @@
-import RandomSandpile.Steps.Sec6.StrictConcavity
+module
+
+public import RandomSandpile.Steps.Sec6.StrictConcavity
+
+@[expose] public section
 
 /-! # Step L2-C, part 1: the limit is `C^{1,1}`
 

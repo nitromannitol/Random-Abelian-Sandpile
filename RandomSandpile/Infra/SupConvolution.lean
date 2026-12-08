@@ -1,6 +1,10 @@
-import RandomSandpile.Defs.Viscosity
-import Mathlib.Analysis.Convex.Function
-import Mathlib.Analysis.InnerProductSpace.Calculus
+module
+
+public import RandomSandpile.Defs.Viscosity
+public import Mathlib.Analysis.Convex.Function
+public import Mathlib.Analysis.InnerProductSpace.Calculus
+
+@[expose] public section
 
 /-!
 # Sup-convolutions (Jensen; Crandall-Ishii-Lions, *User's guide*, §5)

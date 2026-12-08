@@ -1,7 +1,11 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceFlatnessStar
-import RandomSandpile.Proofs.Sec9.OpenBoundaryComparison
-import RandomSandpile.Proofs.Sec6.EffectiveOperatorBasicFinal
-import RandomSandpile.Proofs.Sec5.SubadditiveErgodicFinal
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceFlatnessStar
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryComparison
+public import RandomSandpile.Proofs.Sec6.EffectiveOperatorBasicFinal
+public import RandomSandpile.Proofs.Sec5.SubadditiveErgodicFinal
+
+@[expose] public section
 
 /-!
 # Theorem 9.2: minimality of the single-source limits

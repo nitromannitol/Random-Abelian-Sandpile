@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Operator
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Operator
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: flatness at critical matrices

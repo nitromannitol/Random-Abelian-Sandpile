@@ -1,6 +1,10 @@
-import RandomSandpile.Steps.Sec5.MongeAmpereRep
-import RandomSandpile.Infra.ConcaveEnvelope
-import RandomSandpile.Proofs.Sec6.MuMonotone
+module
+
+public import RandomSandpile.Steps.Sec5.MongeAmpereRep
+public import RandomSandpile.Infra.ConcaveEnvelope
+public import RandomSandpile.Proofs.Sec6.MuMonotone
+
+@[expose] public section
 
 /-! # Lemma 5.3 (the Monge-Ampère measure of the concave envelope): proofs of the steps
 

@@ -1,5 +1,9 @@
-import RandomSandpile.Draft.Section9
-import RandomSandpile.Defs.Effective
+module
+
+public import RandomSandpile.Draft.Section9
+public import RandomSandpile.Defs.Effective
+
+@[expose] public section
 
 /-! # Partial variant of Theorem 9.2: flatness of `F̄_η` as an extra hypothesis
 

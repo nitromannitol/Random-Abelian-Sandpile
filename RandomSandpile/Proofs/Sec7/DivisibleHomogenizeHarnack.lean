@@ -1,8 +1,12 @@
-import RandomSandpile.Steps.Sec7.DivisibleHomogenize
-import RandomSandpile.Inputs.Proposed
-import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeSymm
-import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeCore
-import LatticeProb.Walk.Harnack.SmallR
+module
+
+public import RandomSandpile.Steps.Sec7.DivisibleHomogenize
+public import RandomSandpile.Inputs.Proposed
+public import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeSymm
+public import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeCore
+public import LatticeProb.Walk.Harnack.SmallR
+
+@[expose] public section
 
 /-!
 # The gradient bound for the killed Green's function (Lemma 7.3)

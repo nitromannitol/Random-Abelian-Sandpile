@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.NonPosDefLegalFlatGeom2
-import RandomSandpile.Proofs.Sec3.Burning
+module
+
+public import RandomSandpile.Proofs.Sec9.NonPosDefLegalFlatGeom2
+public import RandomSandpile.Proofs.Sec3.Burning
+
+@[expose] public section
 
 noncomputable section
 

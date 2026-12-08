@@ -1,4 +1,8 @@
-import RandomSandpile.Draft.Section5
+module
+
+public import RandomSandpile.Draft.Section5
+
+@[expose] public section
 
 /-! # Lemma 5.1 (stabilizing-legal): steps and reduction
 

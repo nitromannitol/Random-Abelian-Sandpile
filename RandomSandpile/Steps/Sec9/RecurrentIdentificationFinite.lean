@@ -1,4 +1,8 @@
-import RandomSandpile.Steps.Sec9.RecurrentIdentification
+module
+
+public import RandomSandpile.Steps.Sec9.RecurrentIdentification
+
+@[expose] public section
 
 /-! # Finite-volume reduction for operator identification -/
 

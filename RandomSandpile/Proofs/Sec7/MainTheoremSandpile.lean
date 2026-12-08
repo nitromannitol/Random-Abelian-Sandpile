@@ -1,5 +1,9 @@
-import RandomSandpile.Steps.Sec7.MainTheorem
-import RandomSandpile.Steps.Sec7.Compactness
+module
+
+public import RandomSandpile.Steps.Sec7.MainTheorem
+public import RandomSandpile.Steps.Sec7.Compactness
+
+@[expose] public section
 
 /-!
 # Theorem 1.1: the sandpile claims from their sub-steps

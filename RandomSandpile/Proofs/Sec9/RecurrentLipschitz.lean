@@ -1,7 +1,11 @@
-import RandomSandpile.Proofs.Sec9.RecurrentLipschitzFinite
-import RandomSandpile.Proofs.Sec9.RecurrentBending
-import RandomSandpile.Proofs.Sec9.RecurrentShell
-import RandomSandpile.Proofs.Sec6.MuLipschitz
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentLipschitzFinite
+public import RandomSandpile.Proofs.Sec9.RecurrentBending
+public import RandomSandpile.Proofs.Sec9.RecurrentShell
+public import RandomSandpile.Proofs.Sec6.MuLipschitz
+
+@[expose] public section
 
 /-! Continuity of the recurrent upper curvature density. -/
 

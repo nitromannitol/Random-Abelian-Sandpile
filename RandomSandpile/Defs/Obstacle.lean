@@ -1,5 +1,9 @@
-import RandomSandpile.Defs.Effective
-import RandomSandpile.Defs.Viscosity
+module
+
+public import RandomSandpile.Defs.Effective
+public import RandomSandpile.Defs.Viscosity
+
+@[expose] public section
 
 /-!
 # The obstacle problems of Theorems 1.1 and 9.2

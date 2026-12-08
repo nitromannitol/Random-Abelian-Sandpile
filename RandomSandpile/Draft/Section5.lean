@@ -1,6 +1,10 @@
-import RandomSandpile.Defs.Effective
-import RandomSandpile.Defs.Domain
-import RandomSandpile.Defs.Subadditive
+module
+
+public import RandomSandpile.Defs.Effective
+public import RandomSandpile.Defs.Domain
+public import RandomSandpile.Defs.Subadditive
+
+@[expose] public section
 
 /-! # Section 5: the monotone quantities `μ` and `μ*` — statements
 

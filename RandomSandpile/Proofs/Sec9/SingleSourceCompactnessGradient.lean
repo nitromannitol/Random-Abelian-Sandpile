@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceCompactnessGreen
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceCompactnessGreen
+
+@[expose] public section
 
 /-! # Theorem 9.2: gradient bound for `v_n - n g`
 

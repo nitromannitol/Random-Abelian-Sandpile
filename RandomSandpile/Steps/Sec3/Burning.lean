@@ -1,4 +1,8 @@
-import RandomSandpile.Steps.Sec3.LeastAction
+module
+
+public import RandomSandpile.Steps.Sec3.LeastAction
+
+@[expose] public section
 
 /-!
 # Steps of Proposition 3.3 (burning: maximum and comparison principles)

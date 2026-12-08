@@ -1,6 +1,10 @@
-import RandomSandpile.Steps.Sec9.SingleSource
-import RandomSandpile.Proofs.Sec6.EffectiveOperatorBasicFinal
-import RandomSandpile.Proofs.Sec5.SubadditiveErgodicFinal
+module
+
+public import RandomSandpile.Steps.Sec9.SingleSource
+public import RandomSandpile.Proofs.Sec6.EffectiveOperatorBasicFinal
+public import RandomSandpile.Proofs.Sec5.SubadditiveErgodicFinal
+
+@[expose] public section
 
 /-!
 # Flatness of `F̄_η` is a property of the line `M + ℝ I`

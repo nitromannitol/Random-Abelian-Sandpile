@@ -1,7 +1,11 @@
-import RandomSandpile.Proofs.Sec9.OpenBoundary
-import RandomSandpile.Proofs.Sec5.ABP
-import RandomSandpile.Infra.SubadditiveLipschitz
-import RandomSandpile.Defs.Divisible
+module
+
+public import RandomSandpile.Proofs.Sec9.OpenBoundary
+public import RandomSandpile.Proofs.Sec5.ABP
+public import RandomSandpile.Infra.SubadditiveLipschitz
+public import RandomSandpile.Defs.Divisible
+
+@[expose] public section
 
 /-! # Interior maximum principles: the deterministic core
 

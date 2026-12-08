@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec6.StrictConcavityLimit
+module
+
+public import RandomSandpile.Proofs.Sec6.StrictConcavityLimit
+
+@[expose] public section
 
 /-! # Lemma 6.2', step L2-B: slope mass of limits of rescaled envelopes
 

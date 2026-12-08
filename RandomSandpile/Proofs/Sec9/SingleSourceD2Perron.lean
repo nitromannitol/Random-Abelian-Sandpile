@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2PerronPrep
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2PerronPrep
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: Perron's method on annuli

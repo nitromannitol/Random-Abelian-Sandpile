@@ -1,4 +1,8 @@
-import RandomSandpile.Steps.Sec5.ABP
+module
+
+public import RandomSandpile.Steps.Sec5.ABP
+
+@[expose] public section
 
 /-! # Lemma 5.2 (the discrete Alexandroff-Bakelman-Pucci estimate): proofs of the steps
 

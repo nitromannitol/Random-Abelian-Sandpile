@@ -1,7 +1,11 @@
-import RandomSandpile.Proofs.Sec9.RecurrentLowerConvergence
-import RandomSandpile.Proofs.Sec9.RecurrentMu
-import RandomSandpile.Proofs.Sec6.MuMonotone
-import RandomSandpile.Steps.Sec6.EffectiveOperatorBasic
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentLowerConvergence
+public import RandomSandpile.Proofs.Sec9.RecurrentMu
+public import RandomSandpile.Proofs.Sec6.MuMonotone
+public import RandomSandpile.Steps.Sec6.EffectiveOperatorBasic
+
+@[expose] public section
 
 /-! Monotonicity of recurrent gradient measures in the scalar curvature. -/
 

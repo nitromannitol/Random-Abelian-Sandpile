@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentPositiveLimit
-import RandomSandpile.Proofs.Sec9.OpenBoundaryMaxPrinciple
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentPositiveLimit
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryMaxPrinciple
+
+@[expose] public section
 
 /-! # Recurrent gradient bounds on the positivity set -/
 

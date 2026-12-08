@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.RecurrentCorrectorOscillation
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentCorrectorOscillation
+
+@[expose] public section
 
 /-! # Transfer of recurrent corrector oscillation estimates -/
 

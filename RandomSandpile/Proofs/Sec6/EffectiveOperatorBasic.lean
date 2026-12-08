@@ -1,5 +1,9 @@
-import RandomSandpile.Steps.Sec6.EffectiveOperatorBasic
-import RandomSandpile.Proofs.Sec6.MuMonotone
+module
+
+public import RandomSandpile.Steps.Sec6.EffectiveOperatorBasic
+public import RandomSandpile.Proofs.Sec6.MuMonotone
+
+@[expose] public section
 
 /-! # Lemma 6.4: the deterministic steps
 

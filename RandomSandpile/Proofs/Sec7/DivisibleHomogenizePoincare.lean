@@ -1,4 +1,8 @@
-import LatticeProb.Lattice.Site
+module
+
+public import LatticeProb.Lattice.Site
+
+@[expose] public section
 
 /-!
 Discrete L¹ Poincaré inequality on lattice boxes, used for the rearrangement error of Lemma 7.3

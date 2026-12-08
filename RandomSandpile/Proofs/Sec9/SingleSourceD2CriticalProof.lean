@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2CriticalGeom
-import RandomSandpile.Proofs.Sec6.StrictConcavityFinal
-import RandomSandpile.Proofs.Sec6.MuLipschitzShell
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2CriticalGeom
+public import RandomSandpile.Proofs.Sec6.StrictConcavityFinal
+public import RandomSandpile.Proofs.Sec6.MuLipschitzShell
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: flatness at critical matrices

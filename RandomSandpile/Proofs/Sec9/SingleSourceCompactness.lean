@@ -1,9 +1,13 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceCompactnessAA
-import RandomSandpile.Proofs.Sec9.SingleSourceCompactnessOuter
-import RandomSandpile.Proofs.Sec9.SingleSourceCompactnessGradient
-import RandomSandpile.Proofs.Sec9.SingleSourceCompactnessErr
-import RandomSandpile.Proofs.Sec5.MuBounded
-import RandomSandpile.Proofs.Sec9.OpenBoundaryLapLipschitz
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceCompactnessAA
+public import RandomSandpile.Proofs.Sec9.SingleSourceCompactnessOuter
+public import RandomSandpile.Proofs.Sec9.SingleSourceCompactnessGradient
+public import RandomSandpile.Proofs.Sec9.SingleSourceCompactnessErr
+public import RandomSandpile.Proofs.Sec5.MuBounded
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryLapLipschitz
+
+@[expose] public section
 
 /-! # Theorem 9.2: `SSCompactnessStmt` from Fey-Levine-Peres 2010, Theorem 1.1
 

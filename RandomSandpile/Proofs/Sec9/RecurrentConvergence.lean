@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentStationary
-import RandomSandpile.Proofs.Sec5.SubadditiveErgodicFinal
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentStationary
+public import RandomSandpile.Proofs.Sec5.SubadditiveErgodicFinal
+
+@[expose] public section
 
 /-! The subadditive ergodic limit of the recurrent upper measure. -/
 

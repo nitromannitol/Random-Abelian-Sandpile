@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec9.OpenBoundaryComparisonJensen
-import RandomSandpile.Steps.Sec9.OpenBoundary
-import RandomSandpile.Inputs.Alexandrov
+module
+
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryComparisonJensen
+public import RandomSandpile.Steps.Sec9.OpenBoundary
+public import RandomSandpile.Inputs.Alexandrov
+
+@[expose] public section
 
 /-! # Theorem 9.1, step: the Crandall-Ishii-Lions comparison principle
 

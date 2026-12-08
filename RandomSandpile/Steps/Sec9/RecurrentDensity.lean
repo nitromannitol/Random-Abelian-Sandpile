@@ -1,5 +1,9 @@
-import RandomSandpile.Steps.Sec9.RecurrentViscosity
-import RandomSandpile.Steps.Sec5.ABP
+module
+
+public import RandomSandpile.Steps.Sec9.RecurrentViscosity
+public import RandomSandpile.Steps.Sec5.ABP
+
+@[expose] public section
 
 /-! # From finite-volume recurrentization to limiting lower density -/
 

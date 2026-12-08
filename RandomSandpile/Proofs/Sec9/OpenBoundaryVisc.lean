@@ -1,5 +1,9 @@
-import RandomSandpile.Steps.Sec9.OpenBoundary
-import RandomSandpile.Proofs.Sec7.MainTheoremViscEff
+module
+
+public import RandomSandpile.Steps.Sec9.OpenBoundary
+public import RandomSandpile.Proofs.Sec7.MainTheoremViscEff
+
+@[expose] public section
 
 /-!
 # Theorem 9.1, steps: open-boundary limits are viscosity solutions

@@ -1,7 +1,11 @@
-import RandomSandpile.Proofs.HessianAdapterDefs
-import PDEFoundation.Analysis.LocalDivergenceIBP
-import PDEFoundation.Analysis.IteratedCoordDeriv
-import PDEFoundation.Measure.BallVolume
+module
+
+public import RandomSandpile.Proofs.HessianAdapterDefs
+public import PDEFoundation.Analysis.LocalDivergenceIBP
+public import PDEFoundation.Analysis.IteratedCoordDeriv
+public import PDEFoundation.Measure.BallVolume
+
+@[expose] public section
 
 /-!
 # Smooth equations for coordinate derivatives

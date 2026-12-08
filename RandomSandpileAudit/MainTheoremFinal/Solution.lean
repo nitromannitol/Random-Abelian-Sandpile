@@ -1,7 +1,11 @@
-import Mathlib
-import RandomSandpile.Assembly.Main
-import RandomSandpileAudit.MainTheorem.SolutionBasic
-import RandomSandpileAudit.MainTheorem.Bridge
+module
+
+public import Mathlib
+public import RandomSandpile.Assembly.Main
+public import RandomSandpileAudit.MainTheorem.SolutionBasic
+public import RandomSandpileAudit.MainTheorem.Bridge
+
+@[expose] public section
 
 /-!
 # Solution: the main theorem with no literature input

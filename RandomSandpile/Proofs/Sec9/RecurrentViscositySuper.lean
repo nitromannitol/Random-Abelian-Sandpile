@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.RecurrentInteriorMin
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentInteriorMin
+
+@[expose] public section
 
 /-! # Recurrent viscosity supersolution -/
 

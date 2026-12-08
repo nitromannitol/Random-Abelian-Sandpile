@@ -1,4 +1,8 @@
-import RandomSandpile.Draft.Section6
+module
+
+public import RandomSandpile.Draft.Section6
+
+@[expose] public section
 
 /-! # Lemma 6.1 (monotonicity of `μ` and `μ*` in `l`): proof steps
 

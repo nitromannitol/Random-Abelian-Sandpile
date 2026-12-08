@@ -1,5 +1,9 @@
-import RandomSandpile.Defs.Mu
-import RandomSandpile.Draft.Section5
+module
+
+public import RandomSandpile.Defs.Mu
+public import RandomSandpile.Draft.Section5
+
+@[expose] public section
 
 /-!
 # The discrete concave envelope

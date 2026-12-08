@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec9.RecurrentABP
-import RandomSandpile.Proofs.Sec9.RecurrentBound
-import RandomSandpile.Proofs.Sec9.SingleSourceH0Operator
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentABP
+public import RandomSandpile.Proofs.Sec9.RecurrentBound
+public import RandomSandpile.Proofs.Sec9.SingleSourceH0Operator
+
+@[expose] public section
 
 /-! The fixed-boundary estimate for recurrent curvature measures. -/
 

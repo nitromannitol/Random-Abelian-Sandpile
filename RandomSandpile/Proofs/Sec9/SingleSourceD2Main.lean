@@ -1,21 +1,25 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Lower
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Loop
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Label
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Rays
-import RandomSandpile.Proofs.Sec9.SingleSourceD2TraceLower
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Operator
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Critical
-import RandomSandpile.Proofs.Sec9.SingleSourceD2CriticalProof
-import RandomSandpile.Proofs.Sec9.SingleSourceD2WeakLap
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Approx
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Dilation
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Stability
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Ascoli
-import RandomSandpile.Proofs.Sec9.SingleSourceD2ViscWeakRep
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Equicont
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Family
-import RandomSandpile.Proofs.Sec9.SingleSourceD2SubStar
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Lower
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Loop
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Label
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Rays
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2TraceLower
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Operator
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Critical
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2CriticalProof
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2WeakLap
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Approx
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Dilation
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Stability
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Ascoli
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2ViscWeakRep
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Equicont
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Family
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2SubStar
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: assembly from the steps

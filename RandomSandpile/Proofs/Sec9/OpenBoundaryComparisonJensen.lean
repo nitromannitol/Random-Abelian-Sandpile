@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.OpenBoundaryComparisonTouch
-import RandomSandpile.Proofs.Sec6.StrictConcavityUniformDet
+module
+
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryComparisonTouch
+public import RandomSandpile.Proofs.Sec6.StrictConcavityUniformDet
+
+@[expose] public section
 
 /-! # Comparison principle (Theorem 9.1): Jensen's lemma
 

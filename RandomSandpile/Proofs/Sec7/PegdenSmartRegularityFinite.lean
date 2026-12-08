@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityTrace
-import RandomSandpile.Steps.Sec7.OdometerLowerBound
+module
+
+public import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityTrace
+public import RandomSandpile.Steps.Sec7.OdometerLowerBound
+
+@[expose] public section
 
 /-!
 # Finitely supported sandpiles on `ℤ^d` are stabilizable; the free odometer is finite

@@ -1,4 +1,8 @@
-import RandomSandpile.Draft.Section5
+module
+
+public import RandomSandpile.Draft.Section5
+
+@[expose] public section
 
 /-! # Proposition 5.2 (quadratic growth from the discrete Harnack inequality): proof steps
 

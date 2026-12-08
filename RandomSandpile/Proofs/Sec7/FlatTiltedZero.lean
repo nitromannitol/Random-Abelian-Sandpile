@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec7.FlatTilted
-import RandomSandpile.Proofs.Sec6.EffectiveOperatorBasicPos
+module
+
+public import RandomSandpile.Proofs.Sec7.FlatTilted
+public import RandomSandpile.Proofs.Sec6.EffectiveOperatorBasicPos
+
+@[expose] public section
 
 /-!
 # `F̄_η` is not flat for backgrounds `η ≤ d - 1`

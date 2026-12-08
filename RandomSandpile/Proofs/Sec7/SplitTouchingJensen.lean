@@ -1,8 +1,12 @@
-import RandomSandpile.Proofs.Sec9.OpenBoundaryComparison
-import RandomSandpile.Proofs.Sec9.OpenBoundaryMaxPrinciple
-import RandomSandpile.Proofs.Sec7.MainTheoremUniqueness
-import RandomSandpile.Proofs.Sec7.LimitObstacleGamma
-import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityTranslates
+module
+
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryComparison
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryMaxPrinciple
+public import RandomSandpile.Proofs.Sec7.MainTheoremUniqueness
+public import RandomSandpile.Proofs.Sec7.LimitObstacleGamma
+public import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityTranslates
+
+@[expose] public section
 
 /-! # Jensen's lemma with a measure bound
 

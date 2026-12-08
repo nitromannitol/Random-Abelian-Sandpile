@@ -1,8 +1,12 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Super
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Lower
-import RandomSandpile.Proofs.Sec9.SingleSourceD2CriticalGeom
-import RandomSandpile.Proofs.Sec7.LimitObstacleGamma
-import RandomSandpile.Proofs.Sec7.MainTheoremLap
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Super
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Lower
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2CriticalGeom
+public import RandomSandpile.Proofs.Sec7.LimitObstacleGamma
+public import RandomSandpile.Proofs.Sec7.MainTheoremLap
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: regularized source solutions, decomposed

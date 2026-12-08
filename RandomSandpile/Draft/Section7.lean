@@ -1,8 +1,12 @@
-import RandomSandpile.Defs.Effective
-import RandomSandpile.Defs.Odometer
-import RandomSandpile.Defs.Green
-import RandomSandpile.Defs.Viscosity
-import RandomSandpile.Defs.Domain
+module
+
+public import RandomSandpile.Defs.Effective
+public import RandomSandpile.Defs.Odometer
+public import RandomSandpile.Defs.Green
+public import RandomSandpile.Defs.Viscosity
+public import RandomSandpile.Defs.Domain
+
+@[expose] public section
 
 /-! # Statements of Section 7: the proof of Theorem 1.1
 

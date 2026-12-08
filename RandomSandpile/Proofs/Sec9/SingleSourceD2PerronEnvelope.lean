@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Perron
-import RandomSandpile.Proofs.Sec7.SplitTouchingJensen
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Perron
+public import RandomSandpile.Proofs.Sec7.SplitTouchingJensen
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: the upper envelope of a family of subsolutions

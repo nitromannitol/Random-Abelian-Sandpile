@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.OpenBoundaryVanish
-import RandomSandpile.Steps.Sec9.SingleSource
+module
+
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryVanish
+public import RandomSandpile.Steps.Sec9.SingleSource
+
+@[expose] public section
 
 /-! # Theorem 9.2, step: vanishing ranges of `μ`, `μ*` under flatness
 

@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentCorrectorTransfer
-import RandomSandpile.Proofs.Sec9.RecurrentCompactnessEventuallyCorrector
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentCorrectorTransfer
+public import RandomSandpile.Proofs.Sec9.RecurrentCompactnessEventuallyCorrector
+
+@[expose] public section
 
 /-! # Asymptotic equicontinuity of recurrent correctors -/
 

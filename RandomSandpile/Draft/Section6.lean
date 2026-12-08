@@ -1,4 +1,8 @@
-import RandomSandpile.Defs.Effective
+module
+
+public import RandomSandpile.Defs.Effective
+
+@[expose] public section
 
 /-! # Statements of Section 6: the effective equation
 

@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentOperatorShift
-import RandomSandpile.Proofs.Sec6.EffectiveOperatorBasic
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentOperatorShift
+public import RandomSandpile.Proofs.Sec6.EffectiveOperatorBasic
+
+@[expose] public section
 
 /-! Matrix monotonicity of finite-volume recurrent curvature measures. -/
 

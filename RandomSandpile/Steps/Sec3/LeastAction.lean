@@ -1,4 +1,8 @@
-import RandomSandpile.Draft.Section3
+module
+
+public import RandomSandpile.Draft.Section3
+
+@[expose] public section
 
 /-!
 # Steps of Proposition 3.1 (least action principle)

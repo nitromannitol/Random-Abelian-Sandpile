@@ -1,12 +1,16 @@
-import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeCore
-import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeGreen
-import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeErgodic
-import RandomSandpile.Proofs.Sec7.DivisibleHomogenizePoincare
-import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeLatticeSum
-import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeHarnack
-import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeGradient
-import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeReflect
-import RandomSandpile.Infra.SubadditiveCubes
+module
+
+public import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeCore
+public import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeGreen
+public import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeErgodic
+public import RandomSandpile.Proofs.Sec7.DivisibleHomogenizePoincare
+public import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeLatticeSum
+public import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeHarnack
+public import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeGradient
+public import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeReflect
+public import RandomSandpile.Infra.SubadditiveCubes
+
+@[expose] public section
 
 /-!
 # Lemma 7.3 (`divisible_homogenize`) from its two inputs

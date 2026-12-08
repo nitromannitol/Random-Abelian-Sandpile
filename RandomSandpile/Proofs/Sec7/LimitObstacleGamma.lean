@@ -1,7 +1,11 @@
-import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityTrace
-import RandomSandpile.Proofs.Sec7.MainTheoremViscEff
-import RandomSandpile.Infra.SupConvolution
-import RandomSandpile.Infra.Touching
+module
+
+public import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityTrace
+public import RandomSandpile.Proofs.Sec7.MainTheoremViscEff
+public import RandomSandpile.Infra.SupConvolution
+public import RandomSandpile.Infra.Touching
+
+@[expose] public section
 
 /-!
 # Integer superharmonic matrices and the single-source operator `F̄_0`

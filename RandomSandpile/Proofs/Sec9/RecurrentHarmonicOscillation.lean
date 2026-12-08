@@ -1,5 +1,9 @@
-import LatticeProb.Walk.Harnack
-import Mathlib.Tactic
+module
+
+public import LatticeProb.Walk.Harnack
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-! # Oscillation contraction for lattice harmonic functions -/
 

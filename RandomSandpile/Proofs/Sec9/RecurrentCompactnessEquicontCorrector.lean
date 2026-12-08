@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentCompactnessLap
-import RandomSandpile.Proofs.Sec9.RecurrentCompactnessEquicontAA
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentCompactnessLap
+public import RandomSandpile.Proofs.Sec9.RecurrentCompactnessEquicontAA
+
+@[expose] public section
 
 /-! # Compactness from local estimates on the single-source corrector
 

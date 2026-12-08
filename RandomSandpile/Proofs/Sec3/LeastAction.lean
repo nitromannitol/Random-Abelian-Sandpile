@@ -1,5 +1,9 @@
-import RandomSandpile.Steps.Sec3.LeastAction
-import RandomSandpile.Defs.Odometer
+module
+
+public import RandomSandpile.Steps.Sec3.LeastAction
+public import RandomSandpile.Defs.Odometer
+
+@[expose] public section
 
 /-!
 # Proof of Proposition 3.1 (least action principle)

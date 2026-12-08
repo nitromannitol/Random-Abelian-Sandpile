@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec5.MuConvergenceRestrict
-import RandomSandpile.Proofs.Sec5.MuConvergenceStationary
-import RandomSandpile.Proofs.Sec5.MuConvergenceBall
+module
+
+public import RandomSandpile.Proofs.Sec5.MuConvergenceRestrict
+public import RandomSandpile.Proofs.Sec5.MuConvergenceStationary
+public import RandomSandpile.Proofs.Sec5.MuConvergenceBall
+
+@[expose] public section
 
 /-!
 # Proof of Lemma 5.5 (almost sure convergence of `μ` and `μ*`) from Proposition 5.3

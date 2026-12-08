@@ -1,4 +1,8 @@
-import RandomSandpile.Defs.Toppling
+module
+
+public import RandomSandpile.Defs.Toppling
+
+@[expose] public section
 
 /-! # Perturbed sub/supersolutions, the monotone quantities `μ`, `μ*`, and concave envelopes
 

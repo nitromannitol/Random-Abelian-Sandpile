@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Label
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Label
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: lift changes of logarithms

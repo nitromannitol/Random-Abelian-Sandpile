@@ -1,6 +1,10 @@
-import RandomSandpile.Steps.Sec6.MuLipschitz
-import RandomSandpile.Steps.Sec7.Flat
-import RandomSandpile.Infra.ConcaveEnvelope
+module
+
+public import RandomSandpile.Steps.Sec6.MuLipschitz
+public import RandomSandpile.Steps.Sec7.Flat
+public import RandomSandpile.Infra.ConcaveEnvelope
+
+@[expose] public section
 
 /-! # Lemma 6.2 (strict concavity of near-maximizers): proof steps
 

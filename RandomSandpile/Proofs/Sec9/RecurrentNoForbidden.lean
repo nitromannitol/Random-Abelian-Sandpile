@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.RecurrentMuEquality
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentMuEquality
+
+@[expose] public section
 
 /-! Recurrent comparison and forbidden subconfigurations. -/
 

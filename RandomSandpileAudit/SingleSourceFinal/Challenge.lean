@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Comparator challenge: the recurrent single-source theorem (Theorem 9.2, corrected) with no literature input

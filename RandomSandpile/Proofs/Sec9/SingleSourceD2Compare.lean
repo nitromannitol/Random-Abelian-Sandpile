@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Loop
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Loop
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: comparison with equation quadratics

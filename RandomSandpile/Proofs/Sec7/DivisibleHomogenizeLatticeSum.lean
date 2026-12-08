@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeCore
+module
+
+public import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeCore
+
+@[expose] public section
 
 /-!
 # The summed (difference) estimate of Lemma 7.3 from the pointwise one

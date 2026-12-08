@@ -1,7 +1,11 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2TraceBounds
-import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityTrace
-import RandomSandpile.Proofs.Sec7.FlatBarrier
-import RandomSandpile.Steps.Sec5.ABP
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2TraceBounds
+public import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityTrace
+public import RandomSandpile.Proofs.Sec7.FlatBarrier
+public import RandomSandpile.Steps.Sec5.ABP
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: `f ≥ -2` for `F*`

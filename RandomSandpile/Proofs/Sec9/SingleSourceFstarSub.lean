@@ -1,9 +1,13 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceFstarPeano
-import RandomSandpile.Proofs.Sec9.SingleSourceFstarDilation
-import RandomSandpile.Proofs.Sec7.LimitTraceInterior
-import RandomSandpile.Proofs.Sec7.SplitTouchingJensen
-import RandomSandpile.Proofs.Sec5.SubadditiveErgodicFinal
-import RandomSandpile.Proofs.Sec9.OpenBoundaryComparison
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceFstarPeano
+public import RandomSandpile.Proofs.Sec9.SingleSourceFstarDilation
+public import RandomSandpile.Proofs.Sec7.LimitTraceInterior
+public import RandomSandpile.Proofs.Sec7.SplitTouchingJensen
+public import RandomSandpile.Proofs.Sec5.SubadditiveErgodicFinal
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryComparison
+
+@[expose] public section
 
 /-!
 # Theorem 9.2, `F*`-variant: the subsolution step and the theorem

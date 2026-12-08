@@ -1,6 +1,10 @@
-import Mathlib
-import RandomSandpile.Assembly.Main
-import RandomSandpileAudit.SingleSource.SolutionBasic
+module
+
+public import Mathlib
+public import RandomSandpile.Assembly.Main
+public import RandomSandpileAudit.SingleSource.SolutionBasic
+
+@[expose] public section
 
 /-!
 # Bridge: the audit vocabulary is the library's

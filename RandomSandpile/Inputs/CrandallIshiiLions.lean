@@ -1,4 +1,8 @@
-import RandomSandpile.Defs.Viscosity
+module
+
+public import RandomSandpile.Defs.Viscosity
+
+@[expose] public section
 
 /-! # Crandall-Ishii-Lions, *User's guide*: Theorem 3.2, Theorem 4.1, Lemma 6.1
 

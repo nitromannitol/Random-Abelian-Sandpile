@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.PegdenSmartProp24
-import LatticeProb.Analysis.HessianAndViscosityEstimates.PegdenSmartProp24Printed
-import RandomSandpile.Proofs.BilinearMatrix
+module
+
+public import RandomSandpile.Proofs.PegdenSmartProp24
+public import LatticeProb.Analysis.HessianAndViscosityEstimates.PegdenSmartProp24Printed
+public import RandomSandpile.Proofs.BilinearMatrix
+
+@[expose] public section
 
 /-!
 # Trace identities at Pegden–Smart contact points

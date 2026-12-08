@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec7.LimitTraceInterior
-import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityTranslates
+module
+
+public import RandomSandpile.Proofs.Sec7.LimitTraceInterior
+public import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityTranslates
+
+@[expose] public section
 
 /-! # Theorem 1.1, step: the supersolution property outside `W̄`
 

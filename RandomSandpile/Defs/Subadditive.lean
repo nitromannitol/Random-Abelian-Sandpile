@@ -1,4 +1,8 @@
-import RandomSandpile.Defs.Environment
+module
+
+public import RandomSandpile.Defs.Environment
+
+@[expose] public section
 
 /-! # Subadditive set functions and subadditive processes
 

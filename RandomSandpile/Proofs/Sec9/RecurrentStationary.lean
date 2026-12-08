@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentSubadditive
-import RandomSandpile.Proofs.Sec5.MuConvergenceStationary
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentSubadditive
+public import RandomSandpile.Proofs.Sec5.MuConvergenceStationary
+
+@[expose] public section
 
 /-! Translation stationarity of the recurrent upper gradient measure. -/
 

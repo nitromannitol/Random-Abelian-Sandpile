@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec7.PegdenSmartAdapterPeano
-import RandomSandpile.Proofs.Sec9.SingleSourceLimitMinimal
-import RandomSandpile.Proofs.Sec7.LimitObstacleGamma
+module
+
+public import RandomSandpile.Proofs.Sec7.PegdenSmartAdapterPeano
+public import RandomSandpile.Proofs.Sec9.SingleSourceLimitMinimal
+public import RandomSandpile.Proofs.Sec7.LimitObstacleGamma
+
+@[expose] public section
 
 /-!
 # Viscosity bounds `|Δu| ≤ K` under quadratic shifts and affine changes

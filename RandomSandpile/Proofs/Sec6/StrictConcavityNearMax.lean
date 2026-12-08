@@ -1,9 +1,13 @@
-import RandomSandpile.Steps.Sec6.StrictConcavity
-import RandomSandpile.Proofs.Sec6.MuLipschitzShell
-import RandomSandpile.Proofs.Sec5.StabilizingLegal
-import RandomSandpile.Proofs.Sec3.LeastAction
-import RandomSandpile.Proofs.Sec6.StrictConcavityBall
-import RandomSandpile.Proofs.Sec6.MuLipschitzAnnulusOff
+module
+
+public import RandomSandpile.Steps.Sec6.StrictConcavity
+public import RandomSandpile.Proofs.Sec6.MuLipschitzShell
+public import RandomSandpile.Proofs.Sec5.StabilizingLegal
+public import RandomSandpile.Proofs.Sec3.LeastAction
+public import RandomSandpile.Proofs.Sec6.StrictConcavityBall
+public import RandomSandpile.Proofs.Sec6.MuLipschitzAnnulusOff
+
+@[expose] public section
 
 /-! # Lemma 6.2': the probabilistic step `NearMaxSequenceStmt`
 

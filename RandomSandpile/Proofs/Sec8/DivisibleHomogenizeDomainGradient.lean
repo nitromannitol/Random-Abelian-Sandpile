@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainExit
-import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeHarnack
-import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeGradient
+module
+
+public import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainExit
+public import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeHarnack
+public import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeGradient
+
+@[expose] public section
 
 /-!
 # Lemma 8.1: the interior difference estimate on `W_n`

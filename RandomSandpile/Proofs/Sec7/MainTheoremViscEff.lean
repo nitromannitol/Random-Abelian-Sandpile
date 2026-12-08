@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec7.MainTheoremUniqueness
+module
+
+public import RandomSandpile.Proofs.Sec7.MainTheoremUniqueness
+
+@[expose] public section
 
 /-!
 # Theorem 1.1, step: the limit is a viscosity supersolution of `F̄_η(D²v) ≥ 0` in `W`

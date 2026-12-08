@@ -1,5 +1,9 @@
-import RandomSandpile.Infra.SubadditiveCentred
-import LatticeProb.Prob.AkcogluKrengelAE.RectangleErgodicAll
+module
+
+public import RandomSandpile.Infra.SubadditiveCentred
+public import LatticeProb.Prob.AkcogluKrengelAE.RectangleErgodicAll
+
+@[expose] public section
 
 /-! # The subadditive ergodic theorem on every box with rational corners
 
@@ -551,7 +555,6 @@ theorem tendsto_rectBox_div_pow_centred {C : ℝ} {g : Set (Site d) → ℝ}
             rw [hbd_def]
             ring
         _ ≤ g ↑(rectBox p q N) / (N : ℝ) ^ d := div_le_div_of_nonneg_right hlow hNpos.le
-
 
 end CentredBoxes
 

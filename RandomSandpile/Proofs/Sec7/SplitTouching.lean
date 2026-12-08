@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec7.SplitTouchingJensen
-import RandomSandpile.Proofs.Sec7.LimitObstacle
+module
+
+public import RandomSandpile.Proofs.Sec7.SplitTouchingJensen
+public import RandomSandpile.Proofs.Sec7.LimitObstacle
+
+@[expose] public section
 
 /-! # `SplitTouchingStmt` from Alexandrov's theorem
 

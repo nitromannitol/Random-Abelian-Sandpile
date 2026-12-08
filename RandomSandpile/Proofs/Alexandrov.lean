@@ -1,5 +1,9 @@
-import RandomSandpile.Inputs.Alexandrov
-import LatticeProb.Analysis.HessianAndViscosityEstimates.Alexandrov
+module
+
+public import RandomSandpile.Inputs.Alexandrov
+public import LatticeProb.Analysis.HessianAndViscosityEstimates.Alexandrov
+
+@[expose] public section
 
 /-! # Alexandrov's theorem, proved
 

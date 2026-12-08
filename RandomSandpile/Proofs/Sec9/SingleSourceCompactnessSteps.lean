@@ -1,4 +1,8 @@
-import RandomSandpile.Steps.Sec9.SingleSource
+module
+
+public import RandomSandpile.Steps.Sec9.SingleSource
+
+@[expose] public section
 
 /-! # Theorem 9.2: decomposition of `SSCompactnessStmt`
 

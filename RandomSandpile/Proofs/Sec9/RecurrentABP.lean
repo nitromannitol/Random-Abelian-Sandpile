@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec5.ABP
-import RandomSandpile.Defs.Recurrent
+module
+
+public import RandomSandpile.Proofs.Sec5.ABP
+public import RandomSandpile.Defs.Recurrent
+
+@[expose] public section
 
 /-! The discrete Alexandroff-Bakelman-Pucci estimates for recurrent perturbations. -/
 

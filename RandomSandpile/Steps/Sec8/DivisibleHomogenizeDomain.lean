@@ -1,5 +1,9 @@
-import RandomSandpile.Draft.Section8
-import RandomSandpile.Steps.Sec7.DivisibleHomogenize
+module
+
+public import RandomSandpile.Draft.Section8
+public import RandomSandpile.Steps.Sec7.DivisibleHomogenize
+
+@[expose] public section
 
 /-!
 # Steps of Lemma 8.1 (homogenization of the Green potentials on `W_n`)

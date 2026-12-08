@@ -1,4 +1,8 @@
-import RandomSandpile.Steps.Sec6.MuMonotone
+module
+
+public import RandomSandpile.Steps.Sec6.MuMonotone
+
+@[expose] public section
 
 /-! # Lemma 6.1 (monotonicity of `μ` and `μ*` in `l`): proofs of the steps
 

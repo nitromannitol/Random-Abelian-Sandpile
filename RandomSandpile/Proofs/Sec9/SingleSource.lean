@@ -1,6 +1,10 @@
-import RandomSandpile.Steps.Sec9.SingleSource
-import RandomSandpile.Proofs.Sec7.MainTheoremViscEff
-import RandomSandpile.Proofs.Sec7.Compactness
+module
+
+public import RandomSandpile.Steps.Sec9.SingleSource
+public import RandomSandpile.Proofs.Sec7.MainTheoremViscEff
+public import RandomSandpile.Proofs.Sec7.Compactness
+
+@[expose] public section
 
 /-!
 # Theorem 9.2, partial variant, from its steps

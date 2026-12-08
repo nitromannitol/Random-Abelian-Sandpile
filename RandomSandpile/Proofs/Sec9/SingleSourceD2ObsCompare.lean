@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Jets
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Jets
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: comparison for the obstacle Dirichlet problem

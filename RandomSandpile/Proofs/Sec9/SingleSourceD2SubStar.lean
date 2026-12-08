@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2StarDim
-import RandomSandpile.Proofs.Sec9.SingleSourceD2WeakLap
-import RandomSandpile.Proofs.Sec9.SingleSourceD2PS25
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2StarDim
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2WeakLap
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2PS25
+
+@[expose] public section
 
 /-!
 # Step in dimension two from Pegden-Smart's Proposition 2.5

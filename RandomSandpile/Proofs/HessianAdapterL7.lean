@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.HessianAdapterDefs
+module
+
+public import RandomSandpile.Proofs.HessianAdapterDefs
+
+@[expose] public section
 
 /-!
 # The `L^p` row estimate from the ERL `L^p` estimate

@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.RecurrentMass
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentMass
+
+@[expose] public section
 
 /-! Simultaneous subdomain mass bounds on a common full-probability event. -/
 

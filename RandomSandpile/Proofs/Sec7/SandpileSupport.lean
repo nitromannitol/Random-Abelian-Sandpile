@@ -1,5 +1,9 @@
-import RandomSandpile.Draft.Section1Partial
-import RandomSandpile.Proofs.Sec7.MainTheorem
+module
+
+public import RandomSandpile.Draft.Section1Partial
+public import RandomSandpile.Proofs.Sec7.MainTheorem
+
+@[expose] public section
 
 /-!
 # Theorem 1.1 with the support radius chosen after the law

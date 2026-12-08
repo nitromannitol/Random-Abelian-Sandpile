@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentCorrectorEquicontinuity
-import RandomSandpile.Proofs.Sec9.RecurrentReducedAssembly
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentCorrectorEquicontinuity
+public import RandomSandpile.Proofs.Sec9.RecurrentReducedAssembly
+
+@[expose] public section
 
 /-! # Recurrent single-source convergence reduced to viscosity inequalities -/
 

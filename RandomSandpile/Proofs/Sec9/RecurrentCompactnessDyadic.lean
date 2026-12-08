@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentCompactnessEquicontCorrector
-import RandomSandpile.Proofs.Sec9.RecurrentOscillationIteration
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentCompactnessEquicontCorrector
+public import RandomSandpile.Proofs.Sec9.RecurrentOscillationIteration
+
+@[expose] public section
 
 /-! # From dyadic oscillation estimates to corrector compactness -/
 

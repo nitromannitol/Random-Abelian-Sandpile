@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.RecurrentViscosityPositive
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentViscosityPositive
+
+@[expose] public section
 
 /-! # Interior minimum principle away from the source -/
 

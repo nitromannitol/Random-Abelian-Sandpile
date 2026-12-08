@@ -1,7 +1,11 @@
-import RandomSandpile.Proofs.Sec6.StrictConcavityUniformGrad
-import RandomSandpile.Proofs.Sec6.StrictConcavityUniformLinAlg
-import RandomSandpile.Proofs.Sec6.StrictConcavityUniformDet
-import RandomSandpile.Proofs.Sec6.StrictConcavityUniformSegment
+module
+
+public import RandomSandpile.Proofs.Sec6.StrictConcavityUniformGrad
+public import RandomSandpile.Proofs.Sec6.StrictConcavityUniformLinAlg
+public import RandomSandpile.Proofs.Sec6.StrictConcavityUniformDet
+public import RandomSandpile.Proofs.Sec6.StrictConcavityUniformSegment
+
+@[expose] public section
 
 /-! # Step L2-C (`ConcaveUniformConcavityStmt`): uniform concavity of the limit
 

@@ -1,6 +1,10 @@
-import Mathlib
-import LatticeProb.Sandpile.Toppling
-import LatticeProb.Graph.Boundary
+module
+
+public import Mathlib
+public import LatticeProb.Sandpile.Toppling
+public import LatticeProb.Graph.Boundary
+
+@[expose] public section
 
 /-!
 # The lattice `ℤ^d` and the continuum `ℝ^d`: notation of Section 1.1

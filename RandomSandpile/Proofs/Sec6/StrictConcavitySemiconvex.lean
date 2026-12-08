@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec6.StrictConcavitySlope
-import RandomSandpile.Proofs.Sec5.HarnackQuadratic
+module
+
+public import RandomSandpile.Proofs.Sec6.StrictConcavitySlope
+public import RandomSandpile.Proofs.Sec5.HarnackQuadratic
+
+@[expose] public section
 
 /-! # Lemma 6.2', step L2-A: the `C^{1,1}` bound for limits of rescaled envelopes
 

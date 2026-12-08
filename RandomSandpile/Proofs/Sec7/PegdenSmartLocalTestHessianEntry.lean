@@ -1,7 +1,11 @@
-import RandomSandpile.Defs.Viscosity
-import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
-import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
-import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
+module
+
+public import RandomSandpile.Defs.Viscosity
+public import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
+public import Mathlib.Geometry.Manifold.ContMDiff.NormedSpace
+public import Mathlib.Geometry.Manifold.MFDeriv.NormedSpace
+
+@[expose] public section
 
 /-! # Hessian entries of zero-extended smooth functions
 
@@ -62,7 +66,6 @@ private theorem zeroExtension (g : U → ℝ)
   · rw [h, mvfderiv_eq_fderiv, ContinuousLinearMap.comp_assoc, inclusionDerivative U x]
     ext v
     rfl
-
 
 end LocalTestFirstDerivative
 

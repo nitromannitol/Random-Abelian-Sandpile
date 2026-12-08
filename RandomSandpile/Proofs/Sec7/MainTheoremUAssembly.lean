@@ -1,9 +1,13 @@
-import RandomSandpile.Proofs.Sec7.MainTheoremUExteriorSub
-import RandomSandpile.Proofs.Sec7.MainTheorem
-import RandomSandpile.Proofs.Sec7.SandpileSupport
-import RandomSandpile.Proofs.Sec9.OpenBoundaryVanish
-import RandomSandpile.Proofs.Sec5.SubadditiveErgodicFinal
-import RandomSandpile.Proofs.Sec7.SplitTouching
+module
+
+public import RandomSandpile.Proofs.Sec7.MainTheoremUExteriorSub
+public import RandomSandpile.Proofs.Sec7.MainTheorem
+public import RandomSandpile.Proofs.Sec7.SandpileSupport
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryVanish
+public import RandomSandpile.Proofs.Sec5.SubadditiveErgodicFinal
+public import RandomSandpile.Proofs.Sec7.SplitTouching
+
+@[expose] public section
 
 /-! # Theorem 1.1 from the literature inputs
 

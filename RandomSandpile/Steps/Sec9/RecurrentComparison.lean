@@ -1,4 +1,8 @@
-import RandomSandpile.Steps.Sec9.RecurrentViscosity
+module
+
+public import RandomSandpile.Steps.Sec9.RecurrentViscosity
+
+@[expose] public section
 
 /-! # The positivity-set and far-field comparison steps for C13 -/
 

@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceFlatnessStar
-import RandomSandpile.Proofs.Sec7.LimitObstacleGamma
-import RandomSandpile.Proofs.Sec5.MuBounded
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceFlatnessStar
+public import RandomSandpile.Proofs.Sec7.LimitObstacleGamma
+public import RandomSandpile.Proofs.Sec5.MuBounded
+
+@[expose] public section
 
 /-!
 # Theorem 9.2, `F*`-variant: the finite comparison at a contact point

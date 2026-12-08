@@ -1,5 +1,9 @@
-import RandomSandpile.Steps.Sec8.DivisibleHomogenizeDomain
-import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeRadial
+module
+
+public import RandomSandpile.Steps.Sec8.DivisibleHomogenizeDomain
+public import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeRadial
+
+@[expose] public section
 
 /-!
 # Lemma 8.1: exit time, weighted occupation and the boundary layer by the maximum principle

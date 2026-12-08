@@ -1,7 +1,11 @@
-import RandomSandpile.Proofs.Sec7.FlatBarrier
-import RandomSandpile.Proofs.Sec3.Abelian
-import RandomSandpile.Proofs.Sec3.RecurrentOfToppled
-import RandomSandpile.Proofs.Sec5.MuConvergenceRestrict
+module
+
+public import RandomSandpile.Proofs.Sec7.FlatBarrier
+public import RandomSandpile.Proofs.Sec3.Abelian
+public import RandomSandpile.Proofs.Sec3.RecurrentOfToppled
+public import RandomSandpile.Proofs.Sec5.MuConvergenceRestrict
+
+@[expose] public section
 
 /-! # Lemma 7.5 (`flat`): proof of the deterministic step
 

@@ -1,4 +1,8 @@
-import RandomSandpile.Steps.Sec7.MainTheorem
+module
+
+public import RandomSandpile.Steps.Sec7.MainTheorem
+
+@[expose] public section
 
 /-!
 # Theorem 1.1: the comparison of subsequential limits from its sub-steps

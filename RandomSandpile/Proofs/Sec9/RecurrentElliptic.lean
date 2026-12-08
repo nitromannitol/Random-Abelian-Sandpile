@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentMatrixMonotone
-import RandomSandpile.Proofs.Sec9.RecurrentMonotone
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentMatrixMonotone
+public import RandomSandpile.Proofs.Sec9.RecurrentMonotone
+
+@[expose] public section
 
 /-! Degenerate ellipticity of the recurrent effective operator. -/
 

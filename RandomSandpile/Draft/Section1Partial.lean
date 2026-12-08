@@ -1,4 +1,8 @@
-import RandomSandpile.Draft.Section1
+module
+
+public import RandomSandpile.Draft.Section1
+
+@[expose] public section
 
 /-! # Weaker variant of Theorem 1.1: the support radius chosen after the law
 

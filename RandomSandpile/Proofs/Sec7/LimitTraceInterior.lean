@@ -1,7 +1,11 @@
-import RandomSandpile.Proofs.Sec7.FreeOdometerLimitRegular
-import RandomSandpile.Proofs.Sec7.LimitObstacle
-import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityHessianTrace
-import RandomSandpile.Infra.SupConvolution
+module
+
+public import RandomSandpile.Proofs.Sec7.FreeOdometerLimitRegular
+public import RandomSandpile.Proofs.Sec7.LimitObstacle
+public import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityHessianTrace
+public import RandomSandpile.Infra.SupConvolution
+
+@[expose] public section
 
 /-! # Theorem 1.1: the trace bound in `W` at quadratics touching from below
 

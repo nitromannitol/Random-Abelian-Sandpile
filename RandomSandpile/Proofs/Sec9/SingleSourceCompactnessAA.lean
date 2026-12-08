@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec7.CompactnessArzelaAscoli
+module
+
+public import RandomSandpile.Proofs.Sec7.CompactnessArzelaAscoli
+
+@[expose] public section
 
 /-! # Theorem 9.2: Arzelà–Ascoli with bounds on every ball
 

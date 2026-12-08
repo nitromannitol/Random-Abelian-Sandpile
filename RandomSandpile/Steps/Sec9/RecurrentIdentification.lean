@@ -1,6 +1,10 @@
-import RandomSandpile.Steps.Sec9.RecurrentHomogenization
-import RandomSandpile.Proofs.Sec6.MuMonotone
-import RandomSandpile.Steps.Sec6.EffectiveOperatorBasic
+module
+
+public import RandomSandpile.Steps.Sec9.RecurrentHomogenization
+public import RandomSandpile.Proofs.Sec6.MuMonotone
+public import RandomSandpile.Steps.Sec6.EffectiveOperatorBasic
+
+@[expose] public section
 
 /-! # Identification of the recurrent and original effective operators -/
 

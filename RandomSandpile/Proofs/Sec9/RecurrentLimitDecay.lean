@@ -1,5 +1,9 @@
-import RandomSandpile.Steps.Sec9.RecurrentComparison
-import RandomSandpile.Proofs.Sec9.SingleSourceFlatnessStar
+module
+
+public import RandomSandpile.Steps.Sec9.RecurrentComparison
+public import RandomSandpile.Proofs.Sec9.SingleSourceFlatnessStar
+
+@[expose] public section
 
 /-! # Vanishing at infinity for recurrent single-source limits -/
 

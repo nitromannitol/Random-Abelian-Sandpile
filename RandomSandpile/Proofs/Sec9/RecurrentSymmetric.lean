@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentLowerConvergence
-import RandomSandpile.Proofs.Sec6.MuLipschitzShell
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentLowerConvergence
+public import RandomSandpile.Proofs.Sec6.MuLipschitzShell
+
+@[expose] public section
 
 /-! Recurrent curvature measures depend only on the symmetric matrix part. -/
 

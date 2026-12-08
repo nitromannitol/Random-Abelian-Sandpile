@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentShell
-import RandomSandpile.Proofs.Sec6.StrictConcavity
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentShell
+public import RandomSandpile.Proofs.Sec6.StrictConcavity
+
+@[expose] public section
 
 /-! Positive contact mass in the center of a lattice ball. -/
 

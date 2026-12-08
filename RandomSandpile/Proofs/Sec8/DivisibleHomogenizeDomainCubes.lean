@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainExit
-import RandomSandpile.Proofs.Sec7.DivisibleHomogenize
+module
+
+public import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainExit
+public import RandomSandpile.Proofs.Sec7.DivisibleHomogenize
+
+@[expose] public section
 
 /-!
 # Lemma 8.1: the cube decomposition on `W_n`
@@ -152,7 +156,6 @@ theorem arith_exit_dom {R n D : ℝ} (hR : 0 ≤ R) (hn : 1 ≤ n) (hD : 1 ≤ D
   have h3 : (R * n + 1) ^ 2 / (2 * D) ≤ (R * n + 1) ^ 2 :=
     div_le_self (by positivity) (by linarith)
   nlinarith
-
 
 /-- The points within `s₀ ≤ s` of a point outside the interior `I` lie within `t + s` of
 `ℤ^d ∖ A`, if every point outside `I` lies within `t` of `ℤ^d ∖ A`. -/

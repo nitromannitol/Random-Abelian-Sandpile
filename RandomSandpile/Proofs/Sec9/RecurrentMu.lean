@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec9.RecurrentMuStar
-import RandomSandpile.Proofs.Sec6.StrictConcavityNearMax
-import RandomSandpile.Proofs.Sec5.StabilizingLegal
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentMuStar
+public import RandomSandpile.Proofs.Sec6.StrictConcavityNearMax
+public import RandomSandpile.Proofs.Sec5.StabilizingLegal
+
+@[expose] public section
 
 /-! Recurrent perturbations are represented by locally legal topplings. -/
 

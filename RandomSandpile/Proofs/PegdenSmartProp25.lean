@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.PegdenSmartProp24
+module
+
+public import RandomSandpile.Proofs.PegdenSmartProp24
+
+@[expose] public section
 
 /-! # Boundary-relative Pegden–Smart Proposition 2.5
 

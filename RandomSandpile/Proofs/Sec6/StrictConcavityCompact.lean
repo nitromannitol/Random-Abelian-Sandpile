@@ -1,8 +1,12 @@
-import RandomSandpile.Steps.Sec6.StrictConcavity
-import RandomSandpile.Proofs.Sec6.StrictConcavityHarnack
-import RandomSandpile.Proofs.Sec6.StrictConcavityAscoli
-import RandomSandpile.Proofs.Sec6.StrictConcavityCross
-import RandomSandpile.Proofs.Sec6.StrictConcavityNearMax
+module
+
+public import RandomSandpile.Steps.Sec6.StrictConcavity
+public import RandomSandpile.Proofs.Sec6.StrictConcavityHarnack
+public import RandomSandpile.Proofs.Sec6.StrictConcavityAscoli
+public import RandomSandpile.Proofs.Sec6.StrictConcavityCross
+public import RandomSandpile.Proofs.Sec6.StrictConcavityNearMax
+
+@[expose] public section
 
 /-! # Lemma 6.2', step N2a-1: compactness of the rescaled envelopes
 

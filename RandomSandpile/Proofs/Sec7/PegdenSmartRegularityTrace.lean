@@ -1,6 +1,10 @@
-import RandomSandpile.Steps.Sec7.PegdenSmartRegularity
-import RandomSandpile.Infra.Rossin
-import RandomSandpile.Proofs.Sec5.MuBounded
+module
+
+public import RandomSandpile.Steps.Sec7.PegdenSmartRegularity
+public import RandomSandpile.Infra.Rossin
+public import RandomSandpile.Proofs.Sec5.MuBounded
+
+@[expose] public section
 
 /-!
 # Lemma 7.6(3): matrices of trace less than `d` are integer superharmonic

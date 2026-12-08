@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityHessianTrace
+module
+
+public import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityHessianTrace
+
+@[expose] public section
 
 /-!
 # Lemma 7.6 (regularity; Pegden-Smart): assembly

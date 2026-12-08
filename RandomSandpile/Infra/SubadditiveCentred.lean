@@ -1,5 +1,9 @@
-import RandomSandpile.Infra.SubadditiveCubes
-import LatticeProb.Prob.AkcogluKrengelAE.RectangleErgodicAllFlip
+module
+
+public import RandomSandpile.Infra.SubadditiveCubes
+public import LatticeProb.Prob.AkcogluKrengelAE.RectangleErgodicAllFlip
+
+@[expose] public section
 
 /-! # The subadditive ergodic theorem along centred cubes
 
@@ -273,7 +277,6 @@ theorem ae_eventually_le_centredCube (hd : 1 ≤ d) (E : RandomEnvironment d)
   ring
 
 end Upper
-
 
 /-! ### A discrete Vitali covering lemma -/
 
@@ -582,7 +585,6 @@ theorem covering_le {C : ℝ} {g : Set (Site d) → ℝ} (hg : g ∈ subadditive
 
 end Covering
 
-
 /-! ### The lower bound -/
 
 section Lower
@@ -733,7 +735,6 @@ theorem covering_integral_le (E : RandomEnvironment d) (hf : IsSubadditiveProces
   linarith
 
 end Lower
-
 
 /-! ### Limits and the almost sure lower bound -/
 

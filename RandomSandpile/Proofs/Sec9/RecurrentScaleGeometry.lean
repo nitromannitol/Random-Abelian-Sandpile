@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentPositiveMass
-import RandomSandpile.Proofs.Sec9.SingleSourceMinPrinciple
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentPositiveMass
+public import RandomSandpile.Proofs.Sec9.SingleSourceMinPrinciple
+
+@[expose] public section
 
 /-! # Integer-scale domains inside single-source positivity regions -/
 

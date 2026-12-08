@@ -1,5 +1,9 @@
-import RandomSandpile.Draft.Section9Partial
-import RandomSandpile.Defs.Effective
+module
+
+public import RandomSandpile.Draft.Section9Partial
+public import RandomSandpile.Defs.Effective
+
+@[expose] public section
 
 /-! # Section 9: a weaker hypothesis for the partial results
 

@@ -1,5 +1,9 @@
-import RandomSandpile.Defs.Divisible
-import RandomSandpile.Defs.Domain
+module
+
+public import RandomSandpile.Defs.Divisible
+public import RandomSandpile.Defs.Domain
+
+@[expose] public section
 
 /-! # Section 8: convergence of the random divisible sandpile — statements
 

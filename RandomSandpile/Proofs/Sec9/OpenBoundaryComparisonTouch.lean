@@ -1,5 +1,9 @@
-import RandomSandpile.Infra.SupConvolution
-import RandomSandpile.Infra.Touching
+module
+
+public import RandomSandpile.Infra.SupConvolution
+public import RandomSandpile.Infra.Touching
+
+@[expose] public section
 
 /-! # Comparison principle (Theorem 9.1): touching by paraboloids
 

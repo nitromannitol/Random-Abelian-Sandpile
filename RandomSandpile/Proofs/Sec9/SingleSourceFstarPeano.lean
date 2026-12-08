@@ -1,7 +1,11 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceFstarScale
-import RandomSandpile.Proofs.Sec6.MuLipschitzShell
-import RandomSandpile.Proofs.Sec6.StrictConcavitySlope
-import RandomSandpile.Proofs.Sec7.LimitObstacle
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceFstarScale
+public import RandomSandpile.Proofs.Sec6.MuLipschitzShell
+public import RandomSandpile.Proofs.Sec6.StrictConcavitySlope
+public import RandomSandpile.Proofs.Sec7.LimitObstacle
+
+@[expose] public section
 
 /-!
 # Theorem 9.2, `F*`-variant: `F*(D²u) ≤ 0` at Peano points

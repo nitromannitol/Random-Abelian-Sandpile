@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec5.HarnackQuadratic
-import RandomSandpile.Steps.Sec6.MuLipschitz
+module
+
+public import RandomSandpile.Proofs.Sec5.HarnackQuadratic
+public import RandomSandpile.Steps.Sec6.MuLipschitz
+
+@[expose] public section
 
 /-! # A Harnack chain for nonnegative functions with bounded Laplacian
 

@@ -1,5 +1,9 @@
-import RandomSandpile.Defs.Odometer
-import RandomSandpile.Defs.Green
+module
+
+public import RandomSandpile.Defs.Odometer
+public import RandomSandpile.Defs.Green
+
+@[expose] public section
 
 /-!
 # A quadratic barrier confining the free odometer to a box

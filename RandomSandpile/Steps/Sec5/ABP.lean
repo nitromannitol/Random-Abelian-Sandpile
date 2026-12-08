@@ -1,5 +1,9 @@
-import RandomSandpile.Draft.Section5
-import RandomSandpile.Infra.ConcaveEnvelope
+module
+
+public import RandomSandpile.Draft.Section5
+public import RandomSandpile.Infra.ConcaveEnvelope
+
+@[expose] public section
 
 /-! # Lemma 5.2 (the discrete Alexandroff-Bakelman-Pucci estimate): proof steps
 

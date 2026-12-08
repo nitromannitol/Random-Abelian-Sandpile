@@ -1,8 +1,12 @@
-import RandomSandpile.Proofs.Sec6.EffectiveOperatorBasicFinal
-import RandomSandpile.Proofs.Sec7.Flat
-import RandomSandpile.Proofs.Sec7.OdometerLowerBound
-import RandomSandpile.Proofs.Sec7.DivisibleHomogenize
-import RandomSandpile.Steps.Sec9.OpenBoundary
+module
+
+public import RandomSandpile.Proofs.Sec6.EffectiveOperatorBasicFinal
+public import RandomSandpile.Proofs.Sec7.Flat
+public import RandomSandpile.Proofs.Sec7.OdometerLowerBound
+public import RandomSandpile.Proofs.Sec7.DivisibleHomogenize
+public import RandomSandpile.Steps.Sec9.OpenBoundary
+
+@[expose] public section
 
 /-! # Theorem 9.1 steps and: the shift identity and the vanishing ranges
 

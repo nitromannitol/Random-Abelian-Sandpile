@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.HessianAdapterDefs
+module
+
+public import RandomSandpile.Proofs.HessianAdapterDefs
+
+@[expose] public section
 
 /-!
 # The identity-coefficient Calderón–Zygmund estimate

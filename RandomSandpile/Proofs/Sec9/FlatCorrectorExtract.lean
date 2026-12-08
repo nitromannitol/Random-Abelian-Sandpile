@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.NonPosDefLegalFlatFinal
+module
+
+public import RandomSandpile.Proofs.Sec9.NonPosDefLegalFlatFinal
+
+@[expose] public section
 
 /-!
 # Operator fact (11): correctors from `μ̄(0, M) = μ̄*(0, M) = 0`

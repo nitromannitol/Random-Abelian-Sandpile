@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec7.MainTheoremSandpile
-import RandomSandpile.Proofs.Sec7.MainTheoremViscEff
+module
+
+public import RandomSandpile.Proofs.Sec7.MainTheoremSandpile
+public import RandomSandpile.Proofs.Sec7.MainTheoremViscEff
+
+@[expose] public section
 
 /-!
 # Theorem 1.1, step: summation by parts for the rescaled Laplacian

@@ -1,5 +1,9 @@
-import RandomSandpile.Draft.Section9
-import RandomSandpile.Steps.Sec7.MainTheorem
+module
+
+public import RandomSandpile.Draft.Section9
+public import RandomSandpile.Steps.Sec7.MainTheorem
+
+@[expose] public section
 
 /-!
 # Theorem 9.1 (sandpiles with the open boundary condition): the decomposition

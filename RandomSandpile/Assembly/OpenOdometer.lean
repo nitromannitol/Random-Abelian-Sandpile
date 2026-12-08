@@ -1,4 +1,8 @@
-import RandomSandpile.Assembly.Main
+module
+
+public import RandomSandpile.Assembly.Main
+
+@[expose] public section
 
 /-!
 # The open-boundary odometer

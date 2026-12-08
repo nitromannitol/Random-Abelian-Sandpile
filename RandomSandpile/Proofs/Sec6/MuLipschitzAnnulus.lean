@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec5.MuConvergenceBall
+module
+
+public import RandomSandpile.Proofs.Sec5.MuConvergenceBall
+
+@[expose] public section
 
 /-!
 # An open annulus is a bounded Lipschitz domain

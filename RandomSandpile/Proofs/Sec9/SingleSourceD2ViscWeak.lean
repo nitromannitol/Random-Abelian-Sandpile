@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Approx
-import RandomSandpile.Proofs.Sec9.SingleSourceD2WeakLap
-import RandomSandpile.Proofs.Sec9.OpenBoundaryComparison
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Approx
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2WeakLap
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryComparison
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: viscosity Laplacian bounds in distributions

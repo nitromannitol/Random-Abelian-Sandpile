@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.NonPosDefLegalFlatContact
+module
+
+public import RandomSandpile.Proofs.Sec9.NonPosDefLegalFlatContact
+
+@[expose] public section
 
 /-!
 # Operator fact (11) from the steps

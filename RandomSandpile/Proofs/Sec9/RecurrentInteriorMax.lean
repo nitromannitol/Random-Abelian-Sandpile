@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec9.RecurrentScaleGeometry
-import RandomSandpile.Proofs.Sec9.SingleSourceMinPrinciple
-import RandomSandpile.Proofs.Sec9.RecurrentConvergence
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentScaleGeometry
+public import RandomSandpile.Proofs.Sec9.SingleSourceMinPrinciple
+public import RandomSandpile.Proofs.Sec9.RecurrentConvergence
+
+@[expose] public section
 
 /-! # Interior maximum principle on the positive set -/
 

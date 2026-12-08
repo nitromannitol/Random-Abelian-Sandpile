@@ -1,4 +1,8 @@
-import RandomSandpile.Steps.Sec9.RecurrentDensity
+module
+
+public import RandomSandpile.Steps.Sec9.RecurrentDensity
+
+@[expose] public section
 
 /-! # Finite recurrentization and recurrent effective-operator properties -/
 

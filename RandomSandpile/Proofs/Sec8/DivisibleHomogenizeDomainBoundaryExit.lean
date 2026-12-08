@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainExit
-import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainGeometry
-import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainBarrier
+module
+
+public import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainExit
+public import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainGeometry
+public import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainBarrier
+
+@[expose] public section
 
 /-!
 # Exit time near the boundary of `W_n` (`GreenDomainBoundaryExitStmt`)

@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec9.OpenBoundaryMaxPrinciple
-import RandomSandpile.Proofs.Sec9.SingleSource
-import RandomSandpile.Proofs.Sec7.MainTheoremUInterior
+module
+
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryMaxPrinciple
+public import RandomSandpile.Proofs.Sec9.SingleSource
+public import RandomSandpile.Proofs.Sec7.MainTheoremUInterior
+
+@[expose] public section
 
 /-! # Theorem 9.2, step: the minimum principle off the origin
 
@@ -187,8 +191,6 @@ theorem principle_generic_on (hd : 1 ≤ d) {σ : ℝ} {Q v : Rd d → ℝ} (hQ 
       ((hQ.tendsto y).comp hYlim')).const_mul σ).add herr0
   rw [add_zero] at hR
   exact le_of_tendsto_of_tendsto hL hR (Eventually.of_forall fun j => hres (kj j) (Nat.le_add_left _ _))
-
-
 
 /-- The fundamental solution is continuous off the origin. -/
 theorem continuousOn_fundamentalSolution (d : ℕ) :

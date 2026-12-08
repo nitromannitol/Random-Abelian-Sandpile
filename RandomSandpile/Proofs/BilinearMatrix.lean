@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.PegdenSmart
-import Mathlib.Analysis.InnerProductSpace.Trace
+module
+
+public import RandomSandpile.Proofs.PegdenSmart
+public import Mathlib.Analysis.InnerProductSpace.Trace
+
+@[expose] public section
 
 /-! # Symmetric bilinear forms and matrices
 

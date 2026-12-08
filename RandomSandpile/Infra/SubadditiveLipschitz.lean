@@ -1,7 +1,11 @@
-import RandomSandpile.Infra.SubadditiveCubes
-import RandomSandpile.Draft.Section5
-import Mathlib.Algebra.Module.ZLattice.Covolume
-import Mathlib.MeasureTheory.Integral.Indicator
+module
+
+public import RandomSandpile.Infra.SubadditiveCubes
+public import RandomSandpile.Draft.Section5
+public import Mathlib.Algebra.Module.ZLattice.Covolume
+public import Mathlib.MeasureTheory.Integral.Indicator
+
+@[expose] public section
 
 /-!
 # The subadditive ergodic theorem on bounded Lipschitz domains

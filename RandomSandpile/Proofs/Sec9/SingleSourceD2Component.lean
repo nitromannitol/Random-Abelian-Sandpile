@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Compare
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Compare
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: Lemma 2.1, the component bound

@@ -1,8 +1,12 @@
-import RandomSandpile.Proofs.Sec9.OpenBoundaryMaxPrincipleCore
-import RandomSandpile.Proofs.Sec3.LeastAction
-import RandomSandpile.Proofs.Sec5.MuConvergenceRestrict
-import RandomSandpile.Proofs.Sec6.StrictConcavityBall
-import RandomSandpile.Proofs.Sec6.StrictConcavity
+module
+
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryMaxPrincipleCore
+public import RandomSandpile.Proofs.Sec3.LeastAction
+public import RandomSandpile.Proofs.Sec5.MuConvergenceRestrict
+public import RandomSandpile.Proofs.Sec6.StrictConcavityBall
+public import RandomSandpile.Proofs.Sec6.StrictConcavity
+
+@[expose] public section
 
 /-! # Theorem 9.1, steps and: interior maximum and minimum principles
 

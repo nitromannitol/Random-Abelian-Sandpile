@@ -1,4 +1,8 @@
-import RandomSandpile.Defs.Effective
+module
+
+public import RandomSandpile.Defs.Effective
+
+@[expose] public section
 
 /-! # Recurrent curvature quantities of correction C13
 

@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentNoForbidden
-import RandomSandpile.Proofs.Sec9.RecurrentSubadditive
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentNoForbidden
+public import RandomSandpile.Proofs.Sec9.RecurrentSubadditive
+
+@[expose] public section
 
 /-! # Recurrent comparison after legal topplings -/
 

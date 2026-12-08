@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceCompactness
-import RandomSandpile.Draft.Section9Recurrent
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceCompactness
+public import RandomSandpile.Draft.Section9Recurrent
+
+@[expose] public section
 
 /-! # Uniform Laplacian bound for finite single-source odometers -/
 

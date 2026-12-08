@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityTrace
+module
+
+public import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityTrace
+
+@[expose] public section
 
 /-!
 # Tent-product weights on `ℤ^d`

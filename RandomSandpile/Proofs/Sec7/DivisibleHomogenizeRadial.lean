@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeGreen
+module
+
+public import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeGreen
+
+@[expose] public section
 
 /-!
 # Proof of the weighted occupation bound `GreenBallWeightedSumStmt`

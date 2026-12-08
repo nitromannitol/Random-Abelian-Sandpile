@@ -1,6 +1,10 @@
-import RandomSandpile.Defs.Subadditive
-import LatticeProb.Prob.AkcogluKrengelAE.Assembly
-import LatticeProb.Prob.AkcogluKrengelAE.BoxTiling
+module
+
+public import RandomSandpile.Defs.Subadditive
+public import LatticeProb.Prob.AkcogluKrengelAE.Assembly
+public import LatticeProb.Prob.AkcogluKrengelAE.BoxTiling
+
+@[expose] public section
 
 /-! # The subadditive ergodic theorem on cubes and on rational boxes
 

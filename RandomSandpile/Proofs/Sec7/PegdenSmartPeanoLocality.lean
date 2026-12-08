@@ -1,4 +1,8 @@
-import RandomSandpile.Defs.Viscosity
+module
+
+public import RandomSandpile.Defs.Viscosity
+
+@[expose] public section
 
 /-! # Locality of second-order Peano expansions
 

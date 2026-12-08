@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec6.MuLipschitzAnnulus
+module
+
+public import RandomSandpile.Proofs.Sec6.MuLipschitzAnnulus
+
+@[expose] public section
 
 /-!
 # An off-centre annulus is a bounded Lipschitz domain

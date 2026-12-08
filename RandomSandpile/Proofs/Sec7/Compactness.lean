@@ -1,7 +1,11 @@
-import RandomSandpile.Steps.Sec7.Compactness
-import RandomSandpile.Proofs.Sec7.OneDimToppling
-import RandomSandpile.Proofs.Sec7.CompactnessGradient
-import RandomSandpile.Proofs.Sec7.CompactnessArzelaAscoli
+module
+
+public import RandomSandpile.Steps.Sec7.Compactness
+public import RandomSandpile.Proofs.Sec7.OneDimToppling
+public import RandomSandpile.Proofs.Sec7.CompactnessGradient
+public import RandomSandpile.Proofs.Sec7.CompactnessArzelaAscoli
+
+@[expose] public section
 
 /-!
 # Proofs of the steps, of Lemma 7.2

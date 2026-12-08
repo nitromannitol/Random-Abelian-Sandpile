@@ -1,7 +1,11 @@
-import RandomSandpile.Proofs.Sec9.RecurrentToppledComparison
-import RandomSandpile.Proofs.Sec9.OpenBoundaryMaxPrinciple
-import LatticeProb.Sandpile.RadiusConsequences
-import Mathlib.Data.Set.FiniteExhaustion
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentToppledComparison
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryMaxPrinciple
+public import LatticeProb.Sandpile.RadiusConsequences
+public import Mathlib.Data.Set.FiniteExhaustion
+
+@[expose] public section
 
 /-! # Legal exhaustion of a globally stabilizing odometer -/
 

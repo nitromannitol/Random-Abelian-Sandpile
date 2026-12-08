@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Lower
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Lower
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: the planar steps of Theorem 4.1

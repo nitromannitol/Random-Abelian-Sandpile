@@ -1,4 +1,8 @@
-import RandomSandpile.Steps.Sec7.DivisibleHomogenize
+module
+
+public import RandomSandpile.Steps.Sec7.DivisibleHomogenize
+
+@[expose] public section
 
 /-!
 # Deterministic homogenization of the Green potential (Lemma 7.3)

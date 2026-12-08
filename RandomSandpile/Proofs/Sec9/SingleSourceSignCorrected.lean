@@ -1,11 +1,15 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Main
-import RandomSandpile.Proofs.Sec9.SingleSourceD2PerronProof
-import RandomSandpile.Proofs.Sec9.SingleSourceD2ObsCompareProof
-import RandomSandpile.Proofs.Alexandrov
-import RandomSandpile.Proofs.PegdenSmart
-import RandomSandpile.Proofs.PegdenSmartProp24
-import RandomSandpile.Proofs.ViscosityWeakLaplace
-import LatticeProb.Sandpile.FeyLevinePeresRadiusProved
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Main
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2PerronProof
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2ObsCompareProof
+public import RandomSandpile.Proofs.Alexandrov
+public import RandomSandpile.Proofs.PegdenSmart
+public import RandomSandpile.Proofs.PegdenSmartProp24
+public import RandomSandpile.Proofs.ViscosityWeakLaplace
+public import LatticeProb.Sandpile.FeyLevinePeresRadiusProved
+
+@[expose] public section
 
 /-!
 # The single-source theorem with the original operator in dimension two

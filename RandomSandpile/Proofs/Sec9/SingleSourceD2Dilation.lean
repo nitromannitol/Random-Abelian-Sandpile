@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Approx
-import RandomSandpile.Proofs.Sec9.SingleSourceFstarDilation
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Approx
+public import RandomSandpile.Proofs.Sec9.SingleSourceFstarDilation
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: leastness by dilation

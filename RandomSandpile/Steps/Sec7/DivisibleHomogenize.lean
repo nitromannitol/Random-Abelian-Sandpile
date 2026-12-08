@@ -1,6 +1,10 @@
-import RandomSandpile.Draft.Section7
-import RandomSandpile.Steps.Sec7.OdometerLowerBound
-import LatticeProb.Prob.AkcogluKrengelAE.RectangleErgodic
+module
+
+public import RandomSandpile.Draft.Section7
+public import RandomSandpile.Steps.Sec7.OdometerLowerBound
+public import LatticeProb.Prob.AkcogluKrengelAE.RectangleErgodic
+
+@[expose] public section
 
 /-!
 # Steps of Lemma 7.3 (homogenization of the Green potentials on balls)

@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainExit
-import RandomSandpile.Proofs.Sec9.OpenBoundaryLapLipschitz
-import LatticeProb.Walk.GreenTwoSided.UpperBound
+module
+
+public import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainExit
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryLapLipschitz
+public import LatticeProb.Walk.GreenTwoSided.UpperBound
+
+@[expose] public section
 
 /-!
 # The Green mass of a thin layer around `∂W` inside a larger box

@@ -1,4 +1,8 @@
-import RandomSandpile.Draft.Section8
+module
+
+public import RandomSandpile.Draft.Section8
+
+@[expose] public section
 
 /-!
 # Steps of Proposition 8.1 (least action principle for the divisible sandpile)

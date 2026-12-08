@@ -1,8 +1,12 @@
-import RandomSandpile.Proofs.Sec9.RecurrentCompactnessLap
-import RandomSandpile.Proofs.Sec9.RecurrentCompactnessEventuallyAA
-import RandomSandpile.Proofs.Sec9.RecurrentCompactnessAnchor
-import RandomSandpile.Steps.Sec9.Recurrent
-import LatticeProb.Prob.KolmogorovChentsovContinuity.KolmogorovPi
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentCompactnessLap
+public import RandomSandpile.Proofs.Sec9.RecurrentCompactnessEventuallyAA
+public import RandomSandpile.Proofs.Sec9.RecurrentCompactnessAnchor
+public import RandomSandpile.Steps.Sec9.Recurrent
+public import LatticeProb.Prob.KolmogorovChentsovContinuity.KolmogorovPi
+
+@[expose] public section
 
 /-! # Compactness from local estimates on the single-source corrector
 

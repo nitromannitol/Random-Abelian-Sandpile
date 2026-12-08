@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2ViscWeak
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2ViscWeak
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: `Δu ≥ -C` in distributions

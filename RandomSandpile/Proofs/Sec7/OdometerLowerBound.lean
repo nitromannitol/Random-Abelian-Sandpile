@@ -1,5 +1,9 @@
-import RandomSandpile.Steps.Sec7.OdometerLowerBound
-import RandomSandpile.Proofs.Sec5.MuBounded
+module
+
+public import RandomSandpile.Steps.Sec7.OdometerLowerBound
+public import RandomSandpile.Proofs.Sec5.MuBounded
+
+@[expose] public section
 
 /-!
 # Proofs of the steps of Lemma 7.4 (a lower bound on the odometer)

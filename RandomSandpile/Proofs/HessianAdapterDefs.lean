@@ -1,4 +1,8 @@
-import CZStatements.Identity
+module
+
+public import CZStatements.Identity
+
+@[expose] public section
 
 /-!
 # Coordinate definitions for the Hessian estimate

@@ -1,7 +1,11 @@
-import LatticeProb.Walk.GreenAndPotential.PotentialKernelAsymptoticsProved
-import RandomSandpile.Proofs.Sec9.SingleSourceCompactnessSteps
-import RandomSandpile.Proofs.Sec7.CompactnessGradient
-import RandomSandpile.Steps.Sec5.ABP
+module
+
+public import LatticeProb.Walk.GreenAndPotential.PotentialKernelAsymptoticsProved
+public import RandomSandpile.Proofs.Sec9.SingleSourceCompactnessSteps
+public import RandomSandpile.Proofs.Sec7.CompactnessGradient
+public import RandomSandpile.Steps.Sec5.ABP
+
+@[expose] public section
 
 /-! # Theorem 9.2: the lattice fundamental solution (`SSLatticeGreenStmt`)
 

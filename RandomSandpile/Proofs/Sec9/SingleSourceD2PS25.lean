@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Super
-import RandomSandpile.Proofs.Sec7.PegdenSmartAdapter
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Super
+public import RandomSandpile.Proofs.Sec7.PegdenSmartAdapter
+
+@[expose] public section
 
 /-!
 # Pegden-Smart Proposition 2.5 on a ball, paraboloid form

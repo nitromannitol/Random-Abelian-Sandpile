@@ -1,4 +1,8 @@
-import RandomSandpile.Steps.Sec5.MuConvergence
+module
+
+public import RandomSandpile.Steps.Sec5.MuConvergence
+
+@[expose] public section
 
 /-!
 # Lemma 5.5, Steps 1a, 1b and 3: restriction and locality of `𝓛(η, A)` and `𝓢(η, A)`

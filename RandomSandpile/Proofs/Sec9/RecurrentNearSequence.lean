@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.RecurrentMass
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentMass
+
+@[expose] public section
 
 /-! Almost-sure recurrent near-maximizers on expanding lattice balls. -/
 
@@ -53,7 +57,6 @@ theorem recurrent_upper_nearMax_sequence (hd : 2 ≤ d) (E : RandomEnvironment d
   have h1' := (lt_div_iff₀ hNpos).1 h1
   refine (ENNReal.ofReal_le_ofReal ?_).trans (hvol n)
   nlinarith
-
 
 /-- Recurrent near-maximizers can be selected with asymptotically maximal lower mass. -/
 theorem recurrent_lower_nearMax_sequence (hd : 2 ≤ d) (E : RandomEnvironment d)

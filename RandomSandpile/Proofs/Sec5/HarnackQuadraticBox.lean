@@ -1,5 +1,9 @@
-import RandomSandpile.Steps.Sec5.HarnackQuadratic
-import LatticeProb.Walk.Harnack
+module
+
+public import RandomSandpile.Steps.Sec5.HarnackQuadratic
+public import LatticeProb.Walk.Harnack
+
+@[expose] public section
 
 /-! # Proposition 5.2: the Harnack inequality for functions with bounded Laplacian on boxes
 

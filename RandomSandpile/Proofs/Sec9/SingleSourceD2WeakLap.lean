@@ -1,10 +1,14 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Steps
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Algebra
-import RandomSandpile.Proofs.Sec7.MainTheoremLap
-import RandomSandpile.Proofs.Sec7.MainTheoremWeakStar
-import RandomSandpile.Proofs.Sec7.PegdenSmartAdapterWeak
-import RandomSandpile.Proofs.Sec9.SingleSourceFstarSub
-import RandomSandpile.Proofs.Sec9.SingleSourceLimitMinimalSub
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Steps
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Algebra
+public import RandomSandpile.Proofs.Sec7.MainTheoremLap
+public import RandomSandpile.Proofs.Sec7.MainTheoremWeakStar
+public import RandomSandpile.Proofs.Sec7.PegdenSmartAdapterWeak
+public import RandomSandpile.Proofs.Sec9.SingleSourceFstarSub
+public import RandomSandpile.Proofs.Sec9.SingleSourceLimitMinimalSub
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: weak Laplacian of the limits

@@ -1,5 +1,9 @@
-import RandomSandpile.Steps.Sec9.Recurrent
-import RandomSandpile.Proofs.Sec9.SingleSourceCompactnessOuter
+module
+
+public import RandomSandpile.Steps.Sec9.Recurrent
+public import RandomSandpile.Proofs.Sec9.SingleSourceCompactnessOuter
+
+@[expose] public section
 
 /-! # Vanishing tails from the Fey–Levine–Peres outer bound -/
 

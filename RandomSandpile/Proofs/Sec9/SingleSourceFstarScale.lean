@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceFstarLattice
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceFstarLattice
+
+@[expose] public section
 
 /-!
 # Theorem 9.2, `F*`-variant: the contradiction at one integer scale

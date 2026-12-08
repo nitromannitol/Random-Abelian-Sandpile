@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec7.MainTheoremUAssembly
+module
+
+public import RandomSandpile.Proofs.Sec7.MainTheoremUAssembly
+
+@[expose] public section
 
 /-!
 # Theorem 1.1 with the corrected support radius [C12]

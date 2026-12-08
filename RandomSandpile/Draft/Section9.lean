@@ -1,6 +1,10 @@
-import RandomSandpile.Defs.Obstacle
-import RandomSandpile.Defs.Odometer
-import RandomSandpile.Defs.Domain
+module
+
+public import RandomSandpile.Defs.Obstacle
+public import RandomSandpile.Defs.Odometer
+public import RandomSandpile.Defs.Domain
+
+@[expose] public section
 
 /-! # Statements of Section 9: extensions
 

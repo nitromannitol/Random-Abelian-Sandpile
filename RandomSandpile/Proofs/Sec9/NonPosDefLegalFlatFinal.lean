@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec9.NonPosDefLegalFlatBoundary
-import RandomSandpile.Proofs.Sec9.NonPosDefLegalFlatPsi
-import RandomSandpile.Proofs.Sec9.SingleSourceH0Final
+module
+
+public import RandomSandpile.Proofs.Sec9.NonPosDefLegalFlatBoundary
+public import RandomSandpile.Proofs.Sec9.NonPosDefLegalFlatPsi
+public import RandomSandpile.Proofs.Sec9.SingleSourceH0Final
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 with `H(0) = 0`: (11) reduced to the flat correctors

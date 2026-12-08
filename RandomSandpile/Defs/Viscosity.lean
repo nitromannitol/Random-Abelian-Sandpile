@@ -1,4 +1,8 @@
-import RandomSandpile.Defs.Lattice
+module
+
+public import RandomSandpile.Defs.Lattice
+
+@[expose] public section
 
 /-! # Viscosity-solution vocabulary (Sections 1, 7 and 9)
 

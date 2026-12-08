@@ -1,4 +1,8 @@
-import RandomSandpile.Steps.Sec9.Recurrent
+module
+
+public import RandomSandpile.Steps.Sec9.Recurrent
+
+@[expose] public section
 
 /-! # Recurrent viscosity and common-zero reductions -/
 

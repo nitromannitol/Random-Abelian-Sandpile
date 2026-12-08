@@ -1,8 +1,12 @@
-import RandomSandpile.Proofs.Sec7.ConfinementLayer
-import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainCubes
-import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainGradient
-import RandomSandpile.Proofs.Sec7.MainTheoremEnv
-import RandomSandpile.Inputs.LawlerLimicHarmonicDifference
+module
+
+public import RandomSandpile.Proofs.Sec7.ConfinementLayer
+public import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainCubes
+public import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainGradient
+public import RandomSandpile.Proofs.Sec7.MainTheoremEnv
+public import RandomSandpile.Inputs.LawlerLimicHarmonicDifference
+
+@[expose] public section
 
 /-!
 # Homogenization of the Green potential of `f 𝟙_{W_n}` in a box

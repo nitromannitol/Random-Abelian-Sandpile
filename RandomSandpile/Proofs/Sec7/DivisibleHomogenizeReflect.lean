@@ -1,5 +1,9 @@
-import RandomSandpile.Steps.Sec7.DivisibleHomogenize
-import LatticeProb.Prob.AkcogluKrengelAE.RectangleErgodicAllFlip
+module
+
+public import RandomSandpile.Steps.Sec7.DivisibleHomogenize
+public import LatticeProb.Prob.AkcogluKrengelAE.RectangleErgodicAllFlip
+
+@[expose] public section
 
 /-!
 # Lemma 7.3: `CubeErgodicStmt` from the rectangle ergodic theorem for `0 ≤ a`

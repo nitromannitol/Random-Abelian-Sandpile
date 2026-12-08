@@ -1,6 +1,10 @@
-import RandomSandpile.Defs.Viscosity
-import RandomSandpile.Defs.Odometer
-import Mathlib.MeasureTheory.Integral.Average
+module
+
+public import RandomSandpile.Defs.Viscosity
+public import RandomSandpile.Defs.Odometer
+public import Mathlib.MeasureTheory.Integral.Average
+
+@[expose] public section
 
 /-! # Proposed literature inputs
 

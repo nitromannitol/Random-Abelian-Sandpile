@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec9.RecurrentShift
-import RandomSandpile.Infra.ConcaveEnvelope
-import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityTranslates
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentShift
+public import RandomSandpile.Infra.ConcaveEnvelope
+public import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityTranslates
+
+@[expose] public section
 
 /-! A least signed fixed-boundary stabilizer satisfies recurrent comparison. -/
 

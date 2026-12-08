@@ -1,5 +1,9 @@
-import RandomSandpile.Defs.Odometer
-import LatticeProb.Sandpile.LeastAction
+module
+
+public import RandomSandpile.Defs.Odometer
+public import LatticeProb.Sandpile.LeastAction
+
+@[expose] public section
 
 /-!
 # Rossin's observation: periodic sandpiles of low density are stabilizable

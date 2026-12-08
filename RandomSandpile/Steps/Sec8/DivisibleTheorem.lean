@@ -1,4 +1,8 @@
-import RandomSandpile.Draft.Section8
+module
+
+public import RandomSandpile.Draft.Section8
+
+@[expose] public section
 
 /-!
 # Steps of Theorem 8.2 (convergence of the random divisible sandpile)

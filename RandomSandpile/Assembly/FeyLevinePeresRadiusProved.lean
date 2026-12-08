@@ -1,5 +1,9 @@
-import RandomSandpile.Assembly.Main
-import LatticeProb.Sandpile.FeyLevinePeresRadiusProved
+module
+
+public import RandomSandpile.Assembly.Main
+public import LatticeProb.Sandpile.FeyLevinePeresRadiusProved
+
+@[expose] public section
 
 /-!
 # The recurrent single-source theorem

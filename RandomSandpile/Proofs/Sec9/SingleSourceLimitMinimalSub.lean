@@ -1,7 +1,11 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceLimitMinimal
-import RandomSandpile.Proofs.Sec9.SingleSourceMinPrinciple
-import RandomSandpile.Proofs.Sec9.OpenBoundaryVisc
-import RandomSandpile.Proofs.FinalSingleSource
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceLimitMinimal
+public import RandomSandpile.Proofs.Sec9.SingleSourceMinPrinciple
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryVisc
+public import RandomSandpile.Proofs.FinalSingleSource
+
+@[expose] public section
 
 /-!
 # Theorem 9.2: the single-source limits are subsolutions

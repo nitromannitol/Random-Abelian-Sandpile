@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec7.PegdenSmartAdapterWeak
+module
+
+public import RandomSandpile.Proofs.Sec7.PegdenSmartAdapterWeak
+
+@[expose] public section
 
 /-! # Locality of weak solutions
 

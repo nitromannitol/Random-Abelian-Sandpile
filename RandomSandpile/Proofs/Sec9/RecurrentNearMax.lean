@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentMonotone
-import RandomSandpile.Proofs.Sec6.StrictConcavityNearMax
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentMonotone
+public import RandomSandpile.Proofs.Sec6.StrictConcavityNearMax
+
+@[expose] public section
 
 /-! Selection and Laplacian bounds for recurrent near-maximizers. -/
 

@@ -1,10 +1,14 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Steps
-import RandomSandpile.Proofs.Sec9.SingleSourceMinPrinciple
-import RandomSandpile.Proofs.Sec5.SubadditiveErgodicFinal
-import RandomSandpile.Proofs.Sec6.EffectiveOperatorBasicFinal
-import RandomSandpile.Proofs.Sec7.MainTheoremViscEff
-import RandomSandpile.Infra.Touching
-import RandomSandpile.Infra.SupConvolution
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Steps
+public import RandomSandpile.Proofs.Sec9.SingleSourceMinPrinciple
+public import RandomSandpile.Proofs.Sec5.SubadditiveErgodicFinal
+public import RandomSandpile.Proofs.Sec6.EffectiveOperatorBasicFinal
+public import RandomSandpile.Proofs.Sec7.MainTheoremViscEff
+public import RandomSandpile.Infra.Touching
+public import RandomSandpile.Infra.SupConvolution
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: the supersolution step

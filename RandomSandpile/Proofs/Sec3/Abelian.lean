@@ -1,5 +1,9 @@
-import RandomSandpile.Steps.Sec3.Abelian
-import RandomSandpile.Proofs.Sec3.Burning
+module
+
+public import RandomSandpile.Steps.Sec3.Abelian
+public import RandomSandpile.Proofs.Sec3.Burning
+
+@[expose] public section
 
 /-!
 # Proof of Proposition 3.2 (Abelian decomposition)

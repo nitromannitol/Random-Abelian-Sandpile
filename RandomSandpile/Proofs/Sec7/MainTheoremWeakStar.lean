@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec7.MainTheoremSandpile
+module
+
+public import RandomSandpile.Proofs.Sec7.MainTheoremSandpile
+
+@[expose] public section
 
 /-!
 # Theorem 1.1, step: weak-* limits in `L^∞`

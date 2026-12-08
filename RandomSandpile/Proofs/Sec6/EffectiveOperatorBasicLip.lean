@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec6.StrictConcavityFinal
-import RandomSandpile.Steps.Sec6.EffectiveOperatorBasic
+module
+
+public import RandomSandpile.Proofs.Sec6.StrictConcavityFinal
+public import RandomSandpile.Steps.Sec6.EffectiveOperatorBasic
+
+@[expose] public section
 
 /-! # Lemma 6.3 with a constant uniform for `l` in bounded sets (`MuLipschitzLocStmt`)
 

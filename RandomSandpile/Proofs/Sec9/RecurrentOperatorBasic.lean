@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentElliptic
-import RandomSandpile.Proofs.Sec9.RecurrentSymmetric
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentElliptic
+public import RandomSandpile.Proofs.Sec9.RecurrentSymmetric
+
+@[expose] public section
 
 /-! Continuity, ellipticity and trace shift of the recurrent effective operator. -/
 

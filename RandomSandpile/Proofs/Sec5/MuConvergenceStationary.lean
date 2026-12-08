@@ -1,4 +1,8 @@
-import RandomSandpile.Steps.Sec5.MuConvergence
+module
+
+public import RandomSandpile.Steps.Sec5.MuConvergence
+
+@[expose] public section
 
 /-!
 # Lemma 5.5, Step 2: stationarity of `μ` and `μ*` under translation
@@ -55,7 +59,6 @@ theorem mem_dClosure_vadd {y z : Site d} {A : Set (Site d)} :
     z ∈ dClosure (y +ᵥ A) ↔ z - y ∈ dClosure A := by
   simp only [dClosure_eq, Set.mem_union, mem_vadd_set_sub, mem_bdry_vadd]
 
-
 theorem isTopplingFn_transl {A : Set (Site d)} {u : Site d → ℤ} (y : Site d)
     (hu : IsTopplingFn A u) : IsTopplingFn (y +ᵥ A) (transl y u) :=
   ⟨fun _ => hu.1 _, fun _ hz => hu.2 _ (fun h => hz (mem_dClosure_vadd.2 h))⟩
@@ -88,7 +91,6 @@ theorem transl_mem_stabilizing {η : Site d → ℤ} {A : Set (Site d)} {v : Sit
   have h := hv.2 _ (mem_vadd_set_sub.1 hx)
   rw [lap_transl]
   simpa using h
-
 
 /-! ### The parabola changes by an affine function under translation -/
 
@@ -125,7 +127,6 @@ theorem parabola_transl (l : ℝ) (M : Matrix (Fin d) (Fin d) ℝ) (y : Site d) 
     (M *ᵥ WithLp.ofLp (toE y) + Mᵀ *ᵥ WithLp.ofLp (toE y))), qlZ l y + qMZ M y, fun z => ?_⟩
   simp only [qlZ, qMZ, toE_add, ql_add, qM_add, inner_add_left]
   ring
-
 
 /-! ### Translation of supergradient and subgradient sets -/
 
@@ -204,7 +205,6 @@ theorem volume_subGradSet_vadd {w w' : Site d → ℝ} {y : Site d} {A : Set (Si
     volume (subGradSet w' (y +ᵥ A)) = volume (subGradSet w A) := by
   rw [subGradSet_vadd hw]
   exact measure_preimage_add_right _ _ _
-
 
 /-! ### Stationarity -/
 

@@ -1,5 +1,9 @@
-import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianLpReduction
-import RandomSandpile.Proofs.HessianAdapterDefs
+module
+
+public import LatticeProb.Analysis.HessianAndViscosityEstimates.HessianLpReduction
+public import RandomSandpile.Proofs.HessianAdapterDefs
+
+@[expose] public section
 
 /-!
 # Coordinate transport for the Hessian estimate

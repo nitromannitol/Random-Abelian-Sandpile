@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Critical
-import RandomSandpile.Proofs.Sec3.RecurrentOfToppled
-import RandomSandpile.Proofs.Sec5.StabilizingLegal
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Critical
+public import RandomSandpile.Proofs.Sec3.RecurrentOfToppled
+public import RandomSandpile.Proofs.Sec5.StabilizingLegal
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: the recurrent minimum principle

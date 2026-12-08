@@ -1,7 +1,11 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Recurrent
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Lower
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Loop
-import RandomSandpile.Proofs.Sec7.Flat
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Recurrent
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Lower
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Loop
+public import RandomSandpile.Proofs.Sec7.Flat
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: lattice tools for flatness at critical matrices

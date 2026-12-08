@@ -1,5 +1,9 @@
-import RandomSandpile.Defs.Toppling
-import LatticeProb.Sandpile.LeastAction
+module
+
+public import RandomSandpile.Defs.Toppling
+public import LatticeProb.Sandpile.LeastAction
+
+@[expose] public section
 
 /-!
 # Odometers and stabilized sandpiles (Theorem 1.1, Lemma 7.4, Theorems 9.1 and 9.2)

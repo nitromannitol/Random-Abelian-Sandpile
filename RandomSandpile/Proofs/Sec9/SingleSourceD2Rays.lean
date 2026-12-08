@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceD2Winding
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceD2Winding
+
+@[expose] public section
 
 /-!
 # Theorem 9.2 in dimension two: the alternating-rays lemma

@@ -1,4 +1,8 @@
-import RandomSandpile.Steps.Sec8.DivisibleHomogenizeDomain
+module
+
+public import RandomSandpile.Steps.Sec8.DivisibleHomogenizeDomain
+
+@[expose] public section
 
 /-!
 # Uniform exterior ball condition for Lipschitz domains

@@ -1,5 +1,9 @@
-import RandomSandpile.Inputs.PegdenSmartProp25
-import LatticeProb.Analysis.HessianAndViscosityEstimates.PegdenSmart
+module
+
+public import RandomSandpile.Inputs.PegdenSmartProp25
+public import LatticeProb.Analysis.HessianAndViscosityEstimates.PegdenSmart
+
+@[expose] public section
 
 /-! # Pegden-Smart, Proposition 2.5, from Proposition 2.4
 

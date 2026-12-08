@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentLowerGap
-import RandomSandpile.Proofs.Sec9.RecurrentBallComparison
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentLowerGap
+public import RandomSandpile.Proofs.Sec9.RecurrentBallComparison
+
+@[expose] public section
 
 /-! Lower contact gaps between nearby central lattice sites. -/
 

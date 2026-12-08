@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentCompactnessAnchor
-import RandomSandpile.Proofs.Sec9.RecurrentPoissonBoundary
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentCompactnessAnchor
+public import RandomSandpile.Proofs.Sec9.RecurrentPoissonBoundary
+
+@[expose] public section
 
 /-! # Tail bounds on macroscopic corrector annuli -/
 

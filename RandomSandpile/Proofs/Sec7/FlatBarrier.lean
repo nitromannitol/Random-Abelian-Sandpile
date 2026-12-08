@@ -1,6 +1,10 @@
-import RandomSandpile.Steps.Sec7.Flat
-import RandomSandpile.Proofs.Sec3.Burning
-import RandomSandpile.Proofs.Sec5.HarnackQuadratic
+module
+
+public import RandomSandpile.Steps.Sec7.Flat
+public import RandomSandpile.Proofs.Sec3.Burning
+public import RandomSandpile.Proofs.Sec5.HarnackQuadratic
+
+@[expose] public section
 
 /-! # Lemma 7.5 (`flat`): deterministic tools
 

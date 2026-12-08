@@ -1,7 +1,11 @@
-import RandomSandpile.Proofs.Sec9.OpenBoundary
-import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainExit
-import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeGreen
-import RandomSandpile.Proofs.Sec7.CompactnessArzelaAscoli
+module
+
+public import RandomSandpile.Proofs.Sec9.OpenBoundary
+public import RandomSandpile.Proofs.Sec8.DivisibleHomogenizeDomainExit
+public import RandomSandpile.Proofs.Sec7.DivisibleHomogenizeGreen
+public import RandomSandpile.Proofs.Sec7.CompactnessArzelaAscoli
+
+@[expose] public section
 
 /-!
 # Theorem 9.1: compactness of the rescaled open odometers

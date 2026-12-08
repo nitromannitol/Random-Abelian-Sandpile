@@ -1,7 +1,11 @@
-import RandomSandpile.Proofs.Sec9.OpenBoundaryMaxPrinciple
-import RandomSandpile.Proofs.Sec7.Compactness
-import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityFinite
-import RandomSandpile.Steps.Sec7.MainTheorem
+module
+
+public import RandomSandpile.Proofs.Sec9.OpenBoundaryMaxPrinciple
+public import RandomSandpile.Proofs.Sec7.Compactness
+public import RandomSandpile.Proofs.Sec7.PegdenSmartRegularityFinite
+public import RandomSandpile.Steps.Sec7.MainTheorem
+
+@[expose] public section
 
 /-! # Theorem 1.1, steps and: interior maximum and minimum principles
 

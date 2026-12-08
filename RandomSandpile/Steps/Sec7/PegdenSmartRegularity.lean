@@ -1,5 +1,9 @@
-import RandomSandpile.Draft.Section7
-import RandomSandpile.Inputs.Proposed
+module
+
+public import RandomSandpile.Draft.Section7
+public import RandomSandpile.Inputs.Proposed
+
+@[expose] public section
 
 /-!
 # Steps of Lemma 7.6 (regularity of the limits; Pegden-Smart)

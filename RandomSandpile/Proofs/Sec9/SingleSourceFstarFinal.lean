@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceFstarSub
-import RandomSandpile.Proofs.Sec7.PegdenSmartAdapter
-import RandomSandpile.Inputs.PegdenSmartProp25
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceFstarSub
+public import RandomSandpile.Proofs.Sec7.PegdenSmartAdapter
+public import RandomSandpile.Inputs.PegdenSmartProp25
+
+@[expose] public section
 
 /-!
 # Theorem 9.2, `F*`-variant, from Pegden-Smart's Propositions 2.4-2.5

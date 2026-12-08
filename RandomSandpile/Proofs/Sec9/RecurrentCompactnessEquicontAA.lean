@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceCompactnessAA
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceCompactnessAA
+
+@[expose] public section
 
 /-! Local Arzelà–Ascoli for asymptotically equicontinuous sequences. -/
 

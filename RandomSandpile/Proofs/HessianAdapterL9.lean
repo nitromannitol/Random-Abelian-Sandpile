@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.HessianAdapterDefs
-import PDEFoundation.Sobolev.ClassicalOnOpenWeakGradient
+module
+
+public import RandomSandpile.Proofs.HessianAdapterDefs
+public import PDEFoundation.Sobolev.ClassicalOnOpenWeakGradient
+
+@[expose] public section
 
 /-!
 # Directional derivatives of smooth functions are `H¹` on the unit ball

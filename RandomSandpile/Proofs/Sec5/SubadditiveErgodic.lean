@@ -1,5 +1,9 @@
-import RandomSandpile.Infra.SubadditiveLipschitz
-import RandomSandpile.Proofs.Sec5.MuConvergence
+module
+
+public import RandomSandpile.Infra.SubadditiveLipschitz
+public import RandomSandpile.Proofs.Sec5.MuConvergence
+
+@[expose] public section
 
 /-!
 # Proposition 5.3 and Lemma 5.5 from the subadditive ergodic theorem on rational boxes

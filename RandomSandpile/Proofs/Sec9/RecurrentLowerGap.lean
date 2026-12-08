@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec6.StrictConcavitySemiconvex
-import RandomSandpile.Steps.Sec6.StrictConcavity
+module
+
+public import RandomSandpile.Proofs.Sec6.StrictConcavitySemiconvex
+public import RandomSandpile.Steps.Sec6.StrictConcavity
+
+@[expose] public section
 
 /-! Quadratic growth above a lower contact. -/
 

@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.RecurrentNearMax
-import RandomSandpile.Proofs.Sec9.RecurrentSymmetric
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentNearMax
+public import RandomSandpile.Proofs.Sec9.RecurrentSymmetric
+
+@[expose] public section
 
 /-! Subdomain bounds for the gradient mass of recurrent competitors. -/
 

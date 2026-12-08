@@ -1,4 +1,8 @@
-import RandomSandpile.Proofs.Sec9.RecurrentBallGap
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentBallGap
+
+@[expose] public section
 
 /-! Finite-volume estimate for separation of recurrent curvature densities. -/
 

@@ -1,5 +1,9 @@
-import RandomSandpile.Proofs.Sec9.SingleSourceCompactnessGreen
-import RandomSandpile.Proofs.Sec9.SingleSourceMinPrinciple
+module
+
+public import RandomSandpile.Proofs.Sec9.SingleSourceCompactnessGreen
+public import RandomSandpile.Proofs.Sec9.SingleSourceMinPrinciple
+
+@[expose] public section
 
 /-! # Theorem 9.2: the rescaled lattice fundamental solution converges to `G`
 

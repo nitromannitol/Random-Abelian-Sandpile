@@ -1,5 +1,9 @@
-import RandomSandpile.Steps.Sec8.DivisibleTheorem
-import RandomSandpile.Proofs.Sec8.DivisibleLeastAction
+module
+
+public import RandomSandpile.Steps.Sec8.DivisibleTheorem
+public import RandomSandpile.Proofs.Sec8.DivisibleLeastAction
+
+@[expose] public section
 
 /-!
 # Proofs of the steps of Theorem 8.2

@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec9.RecurrentCompactnessAscoli
-import RandomSandpile.Draft.Section9Recurrent
-import RandomSandpile.Proofs.Sec9.SingleSourceFlatnessStar
+module
+
+public import RandomSandpile.Proofs.Sec9.RecurrentCompactnessAscoli
+public import RandomSandpile.Draft.Section9Recurrent
+public import RandomSandpile.Proofs.Sec9.SingleSourceFlatnessStar
+
+@[expose] public section
 
 /-! # Vanishing tails provide a bounded corrector anchor -/
 

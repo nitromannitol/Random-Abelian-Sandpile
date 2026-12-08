@@ -1,6 +1,10 @@
-import RandomSandpile.Proofs.Sec7.MainTheoremSandpile
-import RandomSandpile.Proofs.Sec7.DivisibleHomogenize
-import RandomSandpile.Proofs.Sec7.MainTheoremWeakStar
+module
+
+public import RandomSandpile.Proofs.Sec7.MainTheoremSandpile
+public import RandomSandpile.Proofs.Sec7.DivisibleHomogenize
+public import RandomSandpile.Proofs.Sec7.MainTheoremWeakStar
+
+@[expose] public section
 
 /-!
 # Theorem 1.1, step: the rescaled environment converges weakly-* to `E η(0) 𝟙_W`
