@@ -34,7 +34,7 @@ sources:
       statements follow the corrected draft paper/random_piles-corrected.tex, whose corrections are
       marked in the source and listed in paper/CORRECTIONS.md; the unmodified arXiv source is
       paper/random_piles.tex.
-    license: "author's copyright; included by the author"
+    license: "Apache-2.0"
     author_endorsement: "participated"
   - title: "Measure Theory and Fine Properties of Functions"
     authors: ["Lawrence C. Evans", "Ronald F. Gariepy"]

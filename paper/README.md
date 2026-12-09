@@ -8,7 +8,8 @@ This directory holds the paper that the Lean development formalizes:
 > [doi:10.1214/21-AOP1528](https://doi.org/10.1214/21-AOP1528);
 > [arXiv:1909.07849](https://arxiv.org/abs/1909.07849).
 
-It is included by its author and is not covered by the Apache license of the Lean code.
+It is included by its author and is distributed with the repository under the Apache License 2.0
+([`LICENSE`](../LICENSE)).
 
 | File | Content |
 | --- | --- |

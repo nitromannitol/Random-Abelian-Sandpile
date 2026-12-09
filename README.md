@@ -324,5 +324,5 @@ The paper and the Lean development are by **Ahmed Bou-Rabee**. To cite the forma
 
 ## License
 
-The Lean development is licensed under the Apache License 2.0; see [`LICENSE`](LICENSE). The paper
-sources in [`paper/`](paper/) are included by their author and are not covered by the Apache license.
+The Lean library, software, documentation and included paper are distributed under the
+[Apache License 2.0](LICENSE). Cited third-party works and dependencies retain their own licenses.
