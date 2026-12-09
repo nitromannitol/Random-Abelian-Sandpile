@@ -39,27 +39,27 @@ sources:
   - title: "Measure Theory and Fine Properties of Functions"
     authors: ["Lawrence C. Evans", "Ronald F. Gariepy"]
     type: "book"
-    relationship: "cites"
+    relationship: "background"
     note: "CRC Press, 1992. Section 6.4, Theorem 1 (Alexandrov's theorem), p. 242, is proved in Lattice-Probability and used as a theorem."
   - title: "Random Walk: A Modern Introduction"
     authors: ["Gregory F. Lawler", "Vlada Limic"]
     type: "book"
-    relationship: "cites"
+    relationship: "background"
     note: "Cambridge University Press, 2010. The formalized harmonic difference estimate is proved for the simple random walk and used as a theorem."
   - title: "Convergence of the Abelian sandpile"
     authors: ["Wesley Pegden", "Charles K. Smart"]
     type: "paper"
-    relationship: "cites"
+    relationship: "background"
     note: "Duke Math. J. 162 (2013); arXiv:1105.0111v2. The formalized Proposition 2.4 and Proposition 2.5 derived from it are proved. The formalized Proposition 2.4 omits the source's almost-everywhere Laplacian trace identification."
   - title: "On the equivalence of two notions of weak solutions, viscosity solutions and distribution solutions"
     authors: ["Hitoshi Ishii"]
     type: "paper"
-    relationship: "cites"
+    relationship: "background"
     note: "Funkcialaj Ekvacioj 38 (1995), 101-120. Theorem 1 (p. 103), with the passage from the two distributional inequalities to a bounded density, on nonempty open sets, is proved and used as a theorem."
   - title: "Growth rates and explosions in sandpiles"
     authors: ["Anne Fey", "Lionel Levine", "Yuval Peres"]
     type: "paper"
-    relationship: "cites"
+    relationship: "background"
     note: "J. Stat. Phys. 138 (2010); arXiv:0901.3805v2. The radius bound of Theorem 1.1 (p. 4) is stated and proved in Lattice-Probability and used as a theorem."
 
 related_formalizations:
